@@ -108,12 +108,15 @@ button { font: inherit; color: inherit; }
   .first { display: flex; flex-direction: column; min-height: calc(100vh - 61px); min-height: calc(100svh - 61px); }
   .first > .title { width: 100%; }
   .first .explorer, .first .stage-wrap:not(.full) { flex: 1 1 auto; display: flex; flex-direction: column; }
-  .first .stage-wrap:not(.full) .stage, .first .explorer > .fallback { flex: 1 1 auto; height: 0; min-height: 400px; }
+  .first .stage-wrap:not(.full) .stage, .first .explorer > .fallback, .first .explorer > .film { flex: 1 1 auto; height: 0; min-height: 400px; }
 }
 
 /* ---------- photograph page: explorer ---------- */
 .explorer { position: relative; background: var(--stage); border-block: 1px solid var(--rule); }
 .explorer > .fallback { display: block; width: 100%; height: clamp(420px, 72vh, 900px); height: clamp(420px, 72svh, 900px); object-fit: cover; }
+/* A time-lapse in place of the explorer: the whole film, letterboxed on the stage colour. */
+.explorer > .film { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: var(--stage); }
+.still img { display: block; width: 100%; height: auto; background: var(--stage); }
 .stage-wrap { position: relative; }
 .stage { position: relative; height: clamp(420px, 72vh, 900px); height: clamp(420px, 72svh, 900px); overflow: hidden; background: var(--stage); touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
 .stage.dragging { cursor: grabbing; }

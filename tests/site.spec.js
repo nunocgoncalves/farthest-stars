@@ -50,11 +50,14 @@ const overlaps = (page, a, b) => page.evaluate(([a, b]) => {
 
 const fitsScreenWidth = page => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
 
+// A time-lapse (an .entry.film on the hub) has its own page with a film instead of the explorer, and nothing in the catalogue.
 test('the hub lists every photograph, newest first, with how many objects it marks, and each entry opens its page', async ({ page }) => {
   await page.goto('/');
-  const listed = await page.locator('.entry h2 a').evaluateAll(links => links.map(a => a.getAttribute('href')));
+  const numbers = await page.locator('.entry .side b').evaluateAll(bs => bs.map(b => Number(b.textContent.replace('No. ', ''))));
+  expect(numbers).toEqual([...numbers].sort((a, b) => b - a));
+  const listed = await page.locator('.entry:not(.film) h2 a').evaluateAll(links => links.map(a => a.getAttribute('href')));
   expect(listed).toEqual([...entries].sort((a, b) => b[1].no - a[1].no).map(([slug]) => `/${slug}/`));
-  const marked = await page.locator('.entry').evaluateAll(list => list.map(entry => [
+  const marked = await page.locator('.entry:not(.film)').evaluateAll(list => list.map(entry => [
     entry.querySelector('h2 a').getAttribute('href'),
     [...entry.querySelectorAll('.spec div')].find(row => row.querySelector('dt').textContent === 'Marked')?.querySelector('dd').textContent,
   ]));
@@ -64,6 +67,23 @@ test('the hub lists every photograph, newest first, with how many objects it mar
     await page.goto('/');
     await page.locator(`.entry h2 a[href="/${slug}/"]`).click();
     await expect(page.locator('h1')).toHaveText(photo.title);
+  }
+});
+
+test('each time-lapse on the hub opens its page, where the film plays and every version of it is served', async ({ page, request }) => {
+  await page.goto('/');
+  const films = await page.locator('.entry.film h2 a').evaluateAll(links => links.map(a => [a.getAttribute('href'), a.textContent]));
+  expect(films.length).toBeGreaterThan(0);
+  for (const [href, title] of films) {
+    await page.goto('/');
+    await page.locator(`.entry.film h2 a[href="${href}"]`).click();
+    await expect(page.locator('h1')).toHaveText(title);
+    const film = page.locator('video.film');
+    await expect.poll(() => film.evaluate(v => !v.error && v.readyState >= 2 && v.currentTime > 0), { timeout: 8000 }).toBe(true);
+    for (const src of await film.locator('source').evaluateAll(ss => ss.map(s => s.getAttribute('src')))) {
+      expect((await request.get(src)).status()).toBe(200);
+    }
+    expect(await fitsScreenWidth(page)).toBe(true);
   }
 });
 
