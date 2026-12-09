@@ -1,0 +1,633 @@
+{
+ "source": "Gaia DR3 gaia_source (teff_gspphot, vbroad), HATS copy at s3://stpubdata/gaia/gaia_dr3/public/hats (STScI)",
+ "summary": {
+  "researched": 92,
+  "with_gaia_id": 85,
+  "found": 85,
+  "teff_pairs": 13,
+  "teff_median_ratio": 1.0,
+  "teff_within_10pct": 13,
+  "teff_outliers": [],
+  "vsini_pairs": 19,
+  "vsini_spearman": 0.95,
+  "vsini_outliers": [
+   {
+    "hip": "116631",
+    "name": "\u03b9 And",
+    "gaia": 1925644949328127488,
+    "g": 4.25,
+    "vsini_researched": 70.0,
+    "vbroad_gaia": 95.8,
+    "vbroad_err": 3.2
+   }
+  ]
+ },
+ "stars": [
+  {
+   "hip": "5586",
+   "name": "\u03c4 Psc",
+   "gaia": 309966797615673856,
+   "g": 4.2,
+   "teff_researched": 4624.0,
+   "teff_gaia": 4631,
+   "teff_ratio": 1.002
+  },
+  {
+   "hip": "9977",
+   "name": "58 And",
+   "gaia": 332221252264204544,
+   "g": 4.75,
+   "vsini_researched": 133.0,
+   "vbroad_gaia": 161.2,
+   "vbroad_err": 2.6
+  },
+  {
+   "hip": "7918",
+   "name": "HR 483",
+   "gaia": 348515297330773120,
+   "g": 4.8,
+   "teff_researched": 5854.0,
+   "teff_gaia": 5778,
+   "teff_ratio": 0.987
+  },
+  {
+   "hip": "7513",
+   "name": "\u03c5 And",
+   "gaia": 348020482735930112,
+   "g": 3.97,
+   "teff_researched": 6096.0,
+   "teff_gaia": 6096,
+   "teff_ratio": 1.0,
+   "vsini_researched": 9.6,
+   "vbroad_gaia": 8.0,
+   "vbroad_err": 0.5
+  },
+  {
+   "hip": "7818",
+   "name": "\u03c4 And",
+   "gaia": 347218835681961344,
+   "g": 4.93
+  },
+  {
+   "hip": "10340",
+   "name": "60 And",
+   "gaia": 351761949008224512,
+   "g": 4.28
+  },
+  {
+   "hip": "4436",
+   "name": "\u03bc And",
+   "gaia": 364785939116867072,
+   "g": 3.84,
+   "teff_researched": 8320.0,
+   "teff_gaia": 7997,
+   "teff_ratio": 0.961,
+   "vsini_researched": 75.0,
+   "vbroad_gaia": 73.6,
+   "vbroad_err": 0.9
+  },
+  {
+   "hip": "2912",
+   "name": "\u03c0 And",
+   "gaia": 364936228611467520,
+   "g": 4.3
+  },
+  {
+   "hip": "3881",
+   "name": "\u03bd And",
+   "gaia": 375010813139050368,
+   "g": 4.49
+  },
+  {
+   "hip": "1473",
+   "name": "\u03c3 And",
+   "gaia": 378607281314502016,
+   "g": 4.5,
+   "vsini_researched": 123.0,
+   "vbroad_gaia": 135.0,
+   "vbroad_err": 1.8
+  },
+  {
+   "hip": "1366",
+   "name": "\u03b8 And",
+   "gaia": 379662675036095232,
+   "g": 4.56,
+   "vsini_researched": 102.0,
+   "vbroad_gaia": 85.9,
+   "vbroad_err": 1.2
+  },
+  {
+   "hip": "3414",
+   "name": "\u03c0 Cas",
+   "gaia": 390019868412760832,
+   "g": 4.92
+  },
+  {
+   "hip": "3504",
+   "name": "\u03bf Cas",
+   "gaia": 390548351252549760,
+   "g": 4.35
+  },
+  {
+   "hip": "6813",
+   "name": "\u03c9 And",
+   "gaia": 397372371388455424,
+   "g": 4.69,
+   "teff_researched": 6628.0,
+   "teff_gaia": 6485,
+   "teff_ratio": 0.978,
+   "vsini_researched": 57.1,
+   "vbroad_gaia": 51.2,
+   "vbroad_err": 5.6
+  },
+  {
+   "hip": "7607",
+   "name": "51 And",
+   "gaia": 399402894487590144,
+   "g": 3.21
+  },
+  {
+   "hip": "6411",
+   "name": "\u03be And",
+   "gaia": 398030875774246656,
+   "g": 4.57
+  },
+  {
+   "hip": "5434",
+   "name": "\u03c6 And",
+   "gaia": 401100815319187456,
+   "g": 4.48,
+   "vsini_researched": 75.0,
+   "vbroad_gaia": 74.1,
+   "vbroad_err": 7.9
+  },
+  {
+   "hip": "8068",
+   "name": "\u03c6 Per",
+   "gaia": 405987526029851264,
+   "g": 4.08
+  },
+  {
+   "hip": "5336",
+   "name": "\u03bc Cas",
+   "gaia": 411413822074322432,
+   "g": 4.95
+  },
+  {
+   "hip": "5542",
+   "name": "\u03b8 Cas",
+   "gaia": 411601907281189504,
+   "g": 4.29
+  },
+  {
+   "hip": "6242",
+   "name": "\u03c6 Cas",
+   "gaia": 413828761929696256,
+   "g": 4.74
+  },
+  {
+   "hip": "3801",
+   "name": "\u03bd Cas",
+   "gaia": 415024618257029888,
+   "g": 4.87
+  },
+  {
+   "hip": "3300",
+   "name": "\u03be Cas",
+   "gaia": 414844573229875712,
+   "g": 4.78
+  },
+  {
+   "hip": "3179",
+   "name": "\u03b1 Cas",
+   "gaia": 418551920284673408,
+   "g": 1.94
+  },
+  {
+   "hip": "2920",
+   "name": "\u03b6 Cas",
+   "gaia": 418001477279154304,
+   "g": 3.66
+  },
+  {
+   "hip": "3821",
+   "name": "\u03b7 Cas",
+   "gaia": 425040000962559616,
+   "g": 3.32
+  },
+  {
+   "hip": "2876",
+   "name": "HR 146",
+   "gaia": 425588485465026048,
+   "g": 5.7
+  },
+  {
+   "hip": "4151",
+   "name": "HR 244",
+   "gaia": 427322415301550208,
+   "g": 4.64,
+   "teff_researched": 5965.0,
+   "teff_gaia": 5986,
+   "teff_ratio": 1.004
+  },
+  {
+   "hip": "4422",
+   "name": "Ups-22 Cas",
+   "gaia": 425940947659705600,
+   "g": 4.35
+  },
+  {
+   "hip": "4292",
+   "name": "\u03c5\u00b9 Cas",
+   "gaia": 425955069515091456,
+   "g": 4.46
+  },
+  {
+   "hip": "3988",
+   "name": "HR 237",
+   "gaia": 427499264872921472,
+   "g": 5.19
+  },
+  {
+   "hip": "330",
+   "name": "9 Cas",
+   "gaia": 429929219935781248,
+   "g": 5.81
+  },
+  {
+   "hip": "2599",
+   "name": "\u03ba Cas",
+   "gaia": 430769040662018560,
+   "g": 4.12
+  },
+  {
+   "hip": "14632",
+   "name": "\u03b9 Per",
+   "gaia": 436648129327098496,
+   "g": 3.9,
+   "teff_researched": 5832.0,
+   "teff_gaia": 5874,
+   "teff_ratio": 1.007
+  },
+  {
+   "hip": "12777",
+   "name": "\u03b8 Per",
+   "gaia": 438829629114680704,
+   "g": 3.98,
+   "teff_researched": 6153.0,
+   "teff_gaia": 6281,
+   "teff_ratio": 1.021,
+   "vsini_researched": 8.0,
+   "vbroad_gaia": 8.3,
+   "vbroad_err": 0.5
+  },
+  {
+   "hip": "13531",
+   "name": "\u03c4 Per",
+   "gaia": 441161693272718336,
+   "g": 3.71
+  },
+  {
+   "hip": "14328",
+   "name": "\u03b3 Per",
+   "gaia": 447071293401293056,
+   "g": 2.65
+  },
+  {
+   "hip": "11313",
+   "name": "65 And",
+   "gaia": 451517958939484928,
+   "g": 4.12
+  },
+  {
+   "hip": "9505",
+   "name": "4 Per",
+   "gaia": 456370069393151360,
+   "g": 4.96,
+   "vsini_researched": 60.0,
+   "vbroad_gaia": 71.9,
+   "vbroad_err": 6.2
+  },
+  {
+   "hip": "11060",
+   "name": "9 Per",
+   "gaia": 457487413730043904,
+   "g": 5.06
+  },
+  {
+   "hip": "11279",
+   "name": "10 Per",
+   "gaia": 457628838413390336,
+   "g": 6.15,
+   "vsini_researched": 45.0,
+   "vbroad_gaia": 74.0,
+   "vbroad_err": 10.2
+  },
+  {
+   "hip": "10227",
+   "name": "5 Per",
+   "gaia": 506664136434780288,
+   "g": 6.28
+  },
+  {
+   "hip": "9990",
+   "name": "V472 Per (HR 618)",
+   "gaia": 506778691804372736,
+   "g": 5.48,
+   "vsini_researched": 30.0,
+   "vbroad_gaia": 27.8,
+   "vbroad_err": 2.4
+  },
+  {
+   "hip": "6686",
+   "name": "\u03b4 Cas",
+   "gaia": 510204838759030144,
+   "g": 2.68
+  },
+  {
+   "hip": "7294",
+   "name": "\u03c7 Cas",
+   "gaia": 509342237530006016,
+   "g": 4.41,
+   "teff_researched": 4746.0,
+   "teff_gaia": 5033,
+   "teff_ratio": 1.06
+  },
+  {
+   "hip": "8362",
+   "name": "HR 511",
+   "gaia": 512167948043650816,
+   "g": 5.41,
+   "teff_researched": 5396.0,
+   "teff_gaia": 5236,
+   "teff_ratio": 0.97
+  },
+  {
+   "hip": "8886",
+   "name": "\u03b5 Cas",
+   "gaia": 511974502720839040,
+   "g": 3.35
+  },
+  {
+   "hip": "11569",
+   "name": "\u03b9 Cas",
+   "gaia": 517650349234855424,
+   "g": 4.63
+  },
+  {
+   "hip": "8626",
+   "name": "HIP 8626 (HD 11092)",
+   "gaia": 518229693090250368,
+   "g": 5.55
+  },
+  {
+   "hip": "9480",
+   "name": "48 Cas",
+   "gaia": 522185735919412480,
+   "g": 4.57
+  },
+  {
+   "hip": "9009",
+   "name": "\u03c9 Cas",
+   "gaia": 521376186122882304,
+   "g": 4.94,
+   "vsini_researched": 30.0,
+   "vbroad_gaia": 31.7,
+   "vbroad_err": 1.8
+  },
+  {
+   "hip": "6692",
+   "name": "\u03c8 Cas",
+   "gaia": 531667443164972416,
+   "g": 4.44,
+   "teff_researched": 4442.0,
+   "teff_gaia": 4833,
+   "teff_ratio": 1.088,
+   "vsini_researched": 1.5,
+   "vbroad_gaia": 7.7,
+   "vbroad_err": 0.5
+  },
+  {
+   "hip": "116805",
+   "name": "\u03ba And",
+   "gaia": 1926476042681491712,
+   "g": 4.15
+  },
+  {
+   "hip": "116076",
+   "name": "14 And",
+   "gaia": 1920113512486282240,
+   "g": 4.92,
+   "vsini_researched": 1.63,
+   "vbroad_gaia": 8.9,
+   "vbroad_err": 0.7
+  },
+  {
+   "hip": "116631",
+   "name": "\u03b9 And",
+   "gaia": 1925644949328127488,
+   "g": 4.25,
+   "vsini_researched": 70.0,
+   "vbroad_gaia": 95.8,
+   "vbroad_err": 3.2
+  },
+  {
+   "hip": "112917",
+   "name": "15 Lac",
+   "gaia": 1934658092817644928,
+   "g": 4.27
+  },
+  {
+   "hip": "113726",
+   "name": "\u03bf And",
+   "gaia": 1931192500887330688,
+   "g": 3.58
+  },
+  {
+   "hip": "116584",
+   "name": "\u03bb And",
+   "gaia": 1939115478598580352,
+   "g": 3.4
+  },
+  {
+   "hip": "115022",
+   "name": "8 And",
+   "gaia": 1942705624581332224,
+   "g": 3.93
+  },
+  {
+   "hip": "117221",
+   "name": "\u03c8 And",
+   "gaia": 1938979585834537728,
+   "g": 4.65,
+   "vsini_researched": 6.5,
+   "vbroad_gaia": 11.8,
+   "vbroad_err": 0.4
+  },
+  {
+   "hip": "111944",
+   "name": "11 Lac",
+   "gaia": 1982252790090609152,
+   "g": 4.07
+  },
+  {
+   "hip": "113919",
+   "name": "3 And",
+   "gaia": 1985791121590368640,
+   "g": 4.34
+  },
+  {
+   "hip": "113288",
+   "name": "HR 8726 (V424 Lac)",
+   "gaia": 1985889115564260224,
+   "g": 4.22
+  },
+  {
+   "hip": "111169",
+   "name": "\u03b1 Lac",
+   "gaia": 1988193348344678656,
+   "g": 3.78,
+   "vsini_researched": 128.0,
+   "vbroad_gaia": 144.7,
+   "vbroad_err": 1.5
+  },
+  {
+   "hip": "114570",
+   "name": "7 And",
+   "gaia": 1990723839987250176,
+   "g": 4.44,
+   "teff_researched": 7380.0,
+   "teff_gaia": 7229,
+   "teff_ratio": 0.98,
+   "vsini_researched": 61.0,
+   "vbroad_gaia": 55.9,
+   "vbroad_err": 0.7
+  },
+  {
+   "hip": "118243",
+   "name": "\u03c3 Cas",
+   "gaia": 1993966432915818112,
+   "g": 7.3
+  },
+  {
+   "hip": "117301",
+   "name": "\u03c4 Cas",
+   "gaia": 1999333119114597632,
+   "g": 4.57,
+   "teff_researched": 4617.0,
+   "teff_gaia": 4599,
+   "teff_ratio": 0.996
+  },
+  {
+   "hip": "117863",
+   "name": "\u03c1 Cas",
+   "gaia": 1998148532777850880,
+   "g": 4.05
+  },
+  {
+   "hip": "117957",
+   "name": "V373 Cas (HR 9052)",
+   "gaia": 1998132418058968064,
+   "g": 5.93
+  },
+  {
+   "hip": "111674",
+   "name": "9 Lac",
+   "gaia": 2001858044491733888,
+   "g": 4.57,
+   "vsini_researched": 105.0,
+   "vbroad_gaia": 100.4,
+   "vbroad_err": 0.7
+  },
+  {
+   "hip": "114622",
+   "name": "HR 8832",
+   "gaia": 2009481748875806976,
+   "g": 5.23
+  },
+  {
+   "hip": "113561",
+   "name": "V509 Cas (HR 8752)",
+   "gaia": 2009856132592845568,
+   "g": 5.0
+  },
+  {
+   "hip": "116085",
+   "name": "HIP 116085",
+   "gaia": 2011251030583236352,
+   "g": 6.54
+  },
+  {
+   "hip": "115990",
+   "name": "AR Cas (HR 8926)",
+   "gaia": 2011150635728091648,
+   "g": 4.86
+  },
+  {
+   "hip": "117447",
+   "name": "6 Cas",
+   "gaia": 2012942564813958656,
+   "g": 5.29
+  },
+  {
+   "hip": "114104",
+   "name": "1 Cas",
+   "gaia": 2013382713057701248,
+   "g": 4.79
+  },
+  {
+   "hip": "115590",
+   "name": "4 Cas",
+   "gaia": 2016497560778585600,
+   "g": 4.16
+  },
+  {
+   "hip": "109857",
+   "name": "\u03b5 Cep",
+   "gaia": 2198483880690116480,
+   "g": 4.12
+  },
+  {
+   "hip": "109492",
+   "name": "\u03b6 Cep",
+   "gaia": 2199493438511811712,
+   "g": 2.87
+  },
+  {
+   "hip": "110991",
+   "name": "\u03b4 Cep",
+   "gaia": 2200153454733285248,
+   "g": 3.85
+  },
+  {
+   "hip": "110817",
+   "name": "26 Cep",
+   "gaia": 2206444069986109312,
+   "g": 5.39
+  },
+  {
+   "hip": "112724",
+   "name": "\u03b9 Cep",
+   "gaia": 2211820991085587584,
+   "g": 3.22
+  },
+  {
+   "hip": "115088",
+   "name": "\u03bf Cep",
+   "gaia": 2213911506286166400,
+   "g": 4.63
+  },
+  {
+   "hip": "108917",
+   "name": "\u03be Cep",
+   "gaia": 2218144110660778368,
+   "g": 4.32
+  },
+  {
+   "hip": "3092",
+   "name": "\u03b4 And",
+   "gaia": 2858629802998456576,
+   "g": 2.87
+  }
+ ]
+}

@@ -1,0 +1,661 @@
+[
+ {
+  "hip": 3821,
+  "designation": "η Cas",
+  "proper": "Achird",
+  "identity_check": "SIMBAD (Harvard mirror): * eta Cas = HD 4614 = HR 219 = HIP 3821 = GJ 34 A = NAME Achird; Gaia DR3 425040000962559616 (component A).",
+  "spectral_type": "G0V SB (HYG)",
+  "v_mag": 3.46,
+  "parallax_mas": 168.8322,
+  "parallax_err_mas": 0.1663,
+  "parallax_source": "Gaia DR3 (component A; B has 168.7186±0.0216 mas)",
+  "distance_ly": 19.32,
+  "distance_ly_err": 0.02,
+  "distance_method": "parallax",
+  "teff_k": null,
+  "radius_rsun": 1.0336,
+  "radius_err": 0.0027,
+  "mass_msun": 1.0258,
+  "luminosity_lsun": 1.2321,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 5400,
+  "multiplicity": "Visual binary with a fainter orange (K7 V) dwarf companion, η Cas B (0.55 M☉); orbit P = 472.2 ± 1.1 yr, a = 70.55 ± 0.15 AU, e = 0.494 (Giovinazzi et al. 2025, AJ 170, 52)",
+  "variability": null,
+  "planets": "None confirmed. An 868-day radial-velocity signal (possible planet, ≥~22 Earth masses) was noted by Giovinazzi et al. 2025 but may be a false positive; a 2025 study (AJ 170, 270; arXiv:2509.12334) found no giant planets.",
+  "fun_fact": "Achird is a near-twin of the Sun with a smaller orange companion star; the two take about 470 years to go once around each other.",
+  "light_left_year": 2008,
+  "earth_event": "NASA's Phoenix lander was launched toward Mars (4 August 2007)",
+  "earth_event_source": "https://science.nasa.gov/mission/phoenix/",
+  "sources": {
+   "parallax": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+3821"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/2505.12563 (Giovinazzi et al. 2025: Boyajian 2012a CHARA diameter at the Gaia DR3 distance, 1.0336 ± 0.0027)"
+   ],
+   "mass": [
+    "https://arxiv.org/abs/2505.12563 (dynamical mass 1.0258 M☉)"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/1306.2974 (Boyajian et al. 2013, ApJ 771, 40, Table 3: 1.2321 ± 0.0074 L☉)"
+   ],
+   "age": [
+    "https://arxiv.org/abs/1112.3316 (Boyajian et al. 2012a isochrone age 5.4 ± 0.9 Gyr)"
+   ],
+   "orbit": [
+    "https://arxiv.org/abs/2505.12563"
+   ],
+   "planets": [
+    "https://arxiv.org/abs/2509.12334"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Eta_Cassiopeiae (K7 V type of η Cas B)"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "radius": 2,
+   "mass": 1,
+   "luminosity": 1,
+   "age": 1,
+   "orbit": 1
+  },
+  "caveats": "Distance: Gaia DR3 (RUWE 3.1, common for a star this bright); Hipparcos 2007 gives 167.98 ± 0.48 mas (19.42 ly). Teff left null: interferometric 5973 K (Boyajian 2013), spectroscopic 5879 K (Bustos et al. 2026, arXiv 2608.30557, preprint) and Gaia GSP-Phot 5726 K disagree. Luminosity 1.2321 L☉ comes from the measured bolometric flux and CHARA diameter (Boyajian 2013; 1.22 L☉ at the DR3 distance). Bustos et al. 2026 give 1.13 ± 0.03 L☉ from a spectroscopic Teff, and Kane et al. 2025 compute 1.03 L☉ from the Gaia Teff, so the value depends on method. v sin i left null: modern values range from 0.5 km/s (Brewer et al. 2016) to 5.4 km/s (Luck 2017), below the macroturbulence floor, so 'at least X km/s' is not supported. Age 5.4 ± 0.9 Gyr is an isochrone age."
+ },
+ {
+  "hip": 114622,
+  "designation": "HR 8832",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): HD 219134 = HR 8832 = HIP 114622 = GJ 892; Gaia DR3 2009481748875806976.",
+  "spectral_type": "K3Vvar (HYG)",
+  "v_mag": 5.57,
+  "parallax_mas": 152.864,
+  "parallax_err_mas": 0.0494,
+  "parallax_source": "Gaia DR3 (RUWE 1.00); Hipparcos 2007 gives 152.76 ± 0.29 mas",
+  "distance_ly": 21.34,
+  "distance_ly_err": 0.01,
+  "distance_method": "parallax",
+  "teff_k": 4854,
+  "radius_rsun": 0.748,
+  "radius_err": 0.007,
+  "mass_msun": 0.763,
+  "luminosity_lsun": 0.265,
+  "vsini_kms": null,
+  "rotation_period_days": 42,
+  "rotation_method": "Spectropolarimetry and Zeeman-Doppler imaging with Narval (Folsom et al. 2018, which confirms the 42-d period); also 41.3 ± 2.8 d (Li et al. 2025)",
+  "age_myr": 10151,
+  "multiplicity": null,
+  "variability": null,
+  "planets": "At least five planets, including two rocky super-Earths that transit the star; b (P≈3.09 d, 4.6 Earth masses, 1.54 Earth radii) and c (P≈6.76 d, 4.2 Earth masses, 1.46 Earth radii) transit (Li et al. 2025); non-transiting f (~22.7 d), d (~46.9 d) and a long-period giant planet h (period about 5 to 6 years), plus a less certain g (~94 d) (Motalebi et al. 2015; Vogt et al. 2015).",
+  "fun_fact": "This orange dwarf has a family of at least five planets; two of them pass in front of the star as seen from Earth, which showed they are rocky worlds about one and a half times Earth's width.",
+  "light_left_year": 2006,
+  "earth_event": "NASA's Mars Reconnaissance Orbiter was launched (12 August 2005)",
+  "earth_event_source": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/",
+  "sources": {
+   "parallax": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+114622"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/2502.00971"
+   ],
+   "mass": [
+    "https://arxiv.org/abs/2502.00971"
+   ],
+   "age": [
+    "https://arxiv.org/abs/2502.00971"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/2502.00971 (0.265 ± 0.011 L☉)"
+   ],
+   "teff": [
+    "https://www.aanda.org/articles/aa/full_html/2019/11/aa36259-19/aa36259-19.html (Ligi et al. 2019, 4854 ± 66 K)"
+   ],
+   "rotation": [
+    "https://arxiv.org/abs/1808.00406",
+    "https://arxiv.org/abs/2502.00971"
+   ],
+   "planets": [
+    "https://ui.adsabs.harvard.edu/abs/2015A&A...584A..72M",
+    "https://iopscience.iop.org/article/10.1088/0004-637X/814/1/12",
+    "https://arxiv.org/abs/2502.00971"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "radius": 1,
+   "mass": 2,
+   "age": 1,
+   "teff": 1,
+   "luminosity": 1,
+   "rotation": 2
+  },
+  "caveats": "Radius, mass, age and luminosity are from the asteroseismic study of Li et al. 2025 (ApJ 984, 125; earlier text wrongly named it Hon et al.). Interferometric radii disagree: 0.728 ± 0.015 R☉ (Ligi 2019) vs 0.783 ± 0.005 R☉ (Elliott et al.). A 2026 reanalysis (Bétrisey et al., arXiv 2610.13200) gives 0.779 M☉, 0.753 R☉ and age 8.92 ± 0.89 Gyr. Planet g and the exact masses of d and h differ between papers."
+ },
+ {
+  "hip": 5336,
+  "designation": "μ Cas",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): * mu. Cas = HD 6582 = HR 321 = HIP 5336 = GJ 53; Gaia DR3 411413822074322432.",
+  "spectral_type": "G5Vp (HYG); metal-poor halo subdwarf",
+  "v_mag": 5.17,
+  "parallax_mas": 132.66,
+  "parallax_err_mas": 0.69,
+  "parallax_source": "Bond et al. 2020 (ApJ 904, 112, Table 4): adopted weighted mean of Hipparcos 2007 (132.38 ± 0.82) and three ground-based parallaxes; Gaia DR3 (130.29 ± 0.43, RUWE 6.97) not used",
+  "distance_ly": 24.59,
+  "distance_ly_err": 0.13,
+  "distance_method": "parallax",
+  "teff_k": 5306,
+  "radius_rsun": 0.789,
+  "radius_err": 0.008,
+  "mass_msun": 0.744,
+  "luminosity_lsun": 0.445,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 12700,
+  "multiplicity": "Astrometric/visual binary: G5 V primary (0.7440±0.0122 M☉) + faint red dwarf (0.1728±0.0035 M☉), P = 21.568 yr (Bond et al. 2020, HST astrometry)",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Mu Cassiopeiae is one of the oldest stars you can see with the naked eye: a 2020 Hubble study estimated its age at about 12.7 billion years, nearly as old as the universe.",
+  "light_left_year": 2002,
+  "earth_event": "Euro banknotes and coins entered circulation in twelve European countries (1 January 2002)",
+  "earth_event_source": "https://www.ecb.europa.eu/euro/intro/html/index.en.html",
+  "sources": {
+   "parallax": [
+    "https://arxiv.org/abs/2010.06609 (Table 4)"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/2010.06609 (Table 9: Boyajian et al. 2008 diameter at the adopted parallax)",
+    "https://arxiv.org/abs/0804.2719"
+   ],
+   "teff": [
+    "https://arxiv.org/abs/2010.06609 (Table 9, from L and R)"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/2010.06609 (Table 9: Heiter et al. 2015 at the adopted parallax)"
+   ],
+   "mass": [
+    "https://arxiv.org/abs/2010.06609",
+    "https://ui.adsabs.harvard.edu/abs/1995ApJ...450..380D/abstract"
+   ],
+   "age": [
+    "https://arxiv.org/abs/2010.06609"
+   ],
+   "orbit": [
+    "https://arxiv.org/abs/2010.06609"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "radius": 1,
+   "mass": 2,
+   "teff": 1,
+   "luminosity": 1,
+   "age": 1
+  },
+  "caveats": "Distance basis changed from Hipparcos 2007 alone to the parallax Bond et al. 2020 adopt (132.66 ± 0.69 mas, Hipparcos plus ground-based), which is also the parallax behind the dynamical masses. Gaia DR3 gives 130.29 ± 0.43 mas (25.03 ly) but with RUWE 6.97: μ Cas is an unresolved 21.6-yr astrometric binary (photocentre orbit 0.188″) that the DR3 single-star solution does not model, the same situation in which Torres 2022 showed the DR3 parallax of HR 483 to be biased by 14 %. Radius, Teff and luminosity are Bond et al. 2020 Table 9 values; they suspect the Boyajian 2008 angular diameter (hence radius) is overestimated by a few percent and note Teff is uncertain. Age 12.7 ± 2.7 Gyr; 'possibly the oldest naked-eye star' is the authors' wording. v sin i left null: published values range from 0.4 to 6.6 km/s (Bond et al. quote 2.4 km/s from Luck 2017), so 'at least X km/s' is not supported."
+ },
+ {
+  "hip": 8362,
+  "designation": "HR 511",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): HD 10780 = HR 511 = HIP 8362 = GJ 75 = V* V987 Cas; Gaia DR3 512167948043650816.",
+  "spectral_type": "K0V (HYG)",
+  "v_mag": 5.63,
+  "parallax_mas": 99.5902,
+  "parallax_err_mas": 0.0438,
+  "parallax_source": "Gaia DR3 (RUWE 0.98); Hipparcos 2007 gives 99.33 ± 0.53 mas",
+  "distance_ly": 32.75,
+  "distance_ly_err": 0.01,
+  "distance_method": "parallax",
+  "teff_k": 5396,
+  "radius_rsun": 0.825,
+  "radius_err": 0.021,
+  "mass_msun": null,
+  "luminosity_lsun": 0.516,
+  "vsini_kms": null,
+  "rotation_period_days": 22.32,
+  "rotation_method": "Gaussian-process fit to rotationally modulated activity in NEID radial velocities (Gupta et al. 2026, NEID Earth Twin Survey VI, arXiv 2609.32097, submitted); agrees with 22.14 ± 0.55 d from Mount Wilson Ca II H&K (Olspert et al. 2018), 21.7 d from photometry (Gaidos et al. 2000) and 23 d (Baliunas et al. 1996), as quoted there",
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": "Magnetically active K dwarf (variable-star name V987 Cas). Its activity cycle is uncertain: 7.53 ± 0.16 yr (Olspert et al. 2018), 9.69 yr (Schmitt et al.) or no clear cycle (Baum et al. 2022), as summarised by Gupta et al. 2026",
+  "planets": null,
+  "fun_fact": "Astronomers count this orange dwarf among the highest-priority targets for a future space telescope, such as NASA's planned Habitable Worlds Observatory, to photograph an Earth-like planet around a nearby star.",
+  "light_left_year": 1994,
+  "earth_event": "Fragments of Comet Shoemaker-Levy 9 crashed into Jupiter (July 1994)",
+  "earth_event_source": "https://science.nasa.gov/solar-system/comets/p-shoemaker-levy-9/",
+  "sources": {
+   "parallax": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+8362"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/1112.3316 (Boyajian et al. 2012a, CHARA)"
+   ],
+   "teff": [
+    "https://arxiv.org/abs/1112.3316"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/1112.3316"
+   ],
+   "rotation": [
+    "https://arxiv.org/abs/2609.32097"
+   ],
+   "variability": [
+    "https://arxiv.org/abs/2609.32097"
+   ],
+   "fun_fact": [
+    "https://arxiv.org/abs/2609.32097 (Section III.3: among the highest-priority direct-imaging targets for HWO)"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "radius": 1,
+   "teff": 1,
+   "luminosity": 1,
+   "rotation": 2
+  },
+  "caveats": "Radius, Teff and luminosity are the CHARA values of Boyajian et al. 2012a (computed with the Hipparcos parallax; 0.25 % change at the DR3 distance). The rotation period comes from a 2026 preprint but agrees with three earlier independent determinations; the earlier note of a disputed ~39-d period was wrong. v sin i left null: modern values 0.8 to 4.3 km/s. The earlier fun fact (largest activity-cycle swings known in 1992) rested only on a 1992 IUE proposal abstract; later work finds a variable or complex cycle, so it was replaced."
+ },
+ {
+  "hip": 14632,
+  "designation": "ι Per",
+  "proper": "Alsaaid",
+  "identity_check": "SIMBAD (Harvard mirror): * iot Per = HD 19373 = HR 937 = HIP 14632 = GJ 124; Gaia DR3 436648129327098496. IAU WGSN name Alsaaid (adopted 2026-11-30; WGSN list on exopla.net, not yet in SIMBAD).",
+  "spectral_type": "G0V (HYG)",
+  "v_mag": 4.05,
+  "parallax_mas": 94.5412,
+  "parallax_err_mas": 0.1448,
+  "parallax_source": "Gaia DR3 (RUWE 2.67, common for a star this bright); Hipparcos 2007 gives 94.87 ± 0.23 mas, consistent",
+  "distance_ly": 34.5,
+  "distance_ly_err": 0.05,
+  "distance_method": "parallax",
+  "teff_k": 5832,
+  "radius_rsun": 1.4148,
+  "radius_err": 0.0149,
+  "mass_msun": null,
+  "luminosity_lsun": 2.0781,
+  "vsini_kms": 3.4,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "A Sun-like star a little larger and hotter than the Sun; it is close enough that the CHARA telescope array has measured the width of its disk directly, about 1.25 thousandths of an arcsecond.",
+  "light_left_year": 1992,
+  "earth_event": "Astronomers announced the first confirmed planets outside the Solar System, orbiting the pulsar PSR B1257+12 (January 1992)",
+  "earth_event_source": "https://www.nature.com/articles/355145a0",
+  "sources": {
+   "parallax": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+14632"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/1306.2974 (Boyajian et al. 2013, Table 3: weighted mean of two CHARA diameters)",
+    "https://arxiv.org/abs/1112.3316 (θ_LD = 1.246 ± 0.008 mas)"
+   ],
+   "teff": [
+    "https://arxiv.org/abs/1306.2974"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/1306.2974"
+   ],
+   "vsini": [
+    "https://ui.adsabs.harvard.edu/abs/2016ApJS..225...32B (Brewer et al. 2016: 3.4 km/s)"
+   ],
+   "names": [
+    "https://exopla.net/star-names/modern-iau-star-names/ (IAU WGSN: Alsaaid = HR 937, adopted 2026-11-30)",
+    "https://en.wikipedia.org/wiki/Iota_Persei"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "radius": 2,
+   "teff": 2,
+   "luminosity": 1,
+   "vsini": 2
+  },
+  "caveats": "Radius, Teff and luminosity are from Boyajian et al. 2013 (Paper III, Table 3: revised bolometric flux, mean of two diameters). The earlier Teff of 5963 K came from HandWiki and matches none of the Boyajian papers (Paper I gives 5915 K); Bustos et al. 2026 (preprint) find 5849 ± 72 K spectroscopically. Mass (1.08–1.35 M☉) and age (3–7 Gyr) disagree between sources, so null. v sin i 3.4 km/s (Brewer et al. 2016); other modern values are 3.15–6.4 km/s (Martínez-Arnáiz 2010, Valenti & Fischer 2005, Luck 2017), all at least 3."
+ },
+ {
+  "hip": 12777,
+  "designation": "θ Per",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): * tet Per = HD 16895 = HR 799 = HIP 12777 = GJ 107 A; Gaia DR3 438829629114680704.",
+  "spectral_type": "F7V (HYG)",
+  "v_mag": 4.1,
+  "parallax_mas": 89.685,
+  "parallax_err_mas": 0.1638,
+  "parallax_source": "Gaia DR3 (RUWE 3.17, common for a star this bright); Hipparcos 2007 gives 89.87 ± 0.22 mas, consistent",
+  "distance_ly": 36.37,
+  "distance_ly_err": 0.07,
+  "distance_method": "parallax",
+  "teff_k": 6153,
+  "radius_rsun": 1.319,
+  "radius_err": 0.011,
+  "mass_msun": null,
+  "luminosity_lsun": 2.239,
+  "vsini_kms": 8.0,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "Wide binary: red-dwarf companion θ Per B (M1.5 V), roughly 250 AU from the primary; an unconfirmed faint object reported near B in 2010",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Theta Persei is a yellow-white star about 1.3 times the Sun's width, measured directly with the CHARA telescope array, and it has a small red-dwarf companion.",
+  "light_left_year": 1991,
+  "earth_event": "The Hubble Space Telescope was launched (24 April 1990)",
+  "earth_event_source": "https://science.nasa.gov/mission/hubble/",
+  "sources": {
+   "parallax": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+12777"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/1306.2974 (Boyajian et al. 2013, Table 3)",
+    "https://iopscience.iop.org/article/10.1088/0004-637X/746/1/101"
+   ],
+   "teff": [
+    "https://arxiv.org/abs/1306.2974"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/1306.2974"
+   ],
+   "vsini": [
+    "https://ui.adsabs.harvard.edu/abs/2016ApJS..225...32B (Brewer et al. 2016: 8.0 km/s)",
+    "https://ui.adsabs.harvard.edu/abs/2005ApJS..159..141V (Valenti & Fischer 2005: 8.9 km/s)"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Theta_Persei"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "radius": 2,
+   "teff": 2,
+   "luminosity": 2,
+   "vsini": 2
+  },
+  "caveats": "Distance basis changed from Hipparcos 2007 (89.87 ± 0.22 mas, 36.29 ly) to Gaia DR3 (36.37 ly); the two agree within errors. R, Teff and L from Boyajian et al. 2013 (Paper III), consistent with Paper I (1.319 R☉, 6157 K, 2.235 L☉). v sin i 8.0 km/s (Brewer et al. 2016); other modern values are 8.7–10.2 km/s."
+ },
+ {
+  "hip": 7918,
+  "designation": "HR 483",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): HD 10307 = HR 483 = HIP 7918 = GJ 67 A; Gaia DR3 348515297330773120.",
+  "spectral_type": "G1V (SIMBAD, Keenan & McNeil 1989); G2V (HYG)",
+  "v_mag": 4.96,
+  "parallax_mas": 79.08,
+  "parallax_err_mas": 0.63,
+  "parallax_source": "Torres 2022 (MNRAS 514, 5183): parallax from a global orbital solution that includes the Hipparcos intermediate data; Gaia DR3 (68.02 ± 0.37 mas, RUWE 2.89) is biased by the orbit; Hipparcos 2007 gives 78.50 ± 0.54 mas",
+  "distance_ly": 41.24,
+  "distance_ly_err": 0.33,
+  "distance_method": "parallax",
+  "teff_k": 5854,
+  "radius_rsun": 1.129,
+  "radius_err": 0.023,
+  "mass_msun": 0.95,
+  "luminosity_lsun": 1.353,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "Spectroscopic and astrometric binary with an M-dwarf companion, HR 483 B (0.254 ± 0.019 M☉); P = 19.542 ± 0.014 yr, e = 0.437, semimajor axis 7.7 AU (Torres 2022)",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "A close match to the Sun in temperature and type, this star has a faint red-dwarf companion that circles it about every 19.5 years.",
+  "light_left_year": 1986,
+  "earth_event": "The wreck of the Titanic was found on the floor of the North Atlantic (1 September 1985)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic",
+  "sources": {
+   "parallax": [
+    "https://arxiv.org/abs/2206.10627"
+   ],
+   "teff": [
+    "https://arxiv.org/abs/2206.10627 (spectroscopic, 5854 ± 50 K)"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/2206.10627 (SED fit: 1.129 ± 0.023 R☉, 1.353 ± 0.034 L☉)"
+   ],
+   "mass": [
+    "https://arxiv.org/abs/2206.10627 (dynamical, 0.95 ± 0.11 M☉)"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/2206.10627"
+   ],
+   "multiplicity": [
+    "https://arxiv.org/abs/2206.10627",
+    "https://en.wikipedia.org/wiki/HD_10307"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+7918"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "orbit": 1,
+   "mass": 1,
+   "radius": 1,
+   "teff": 1,
+   "luminosity": 1
+  },
+  "caveats": "The parallax is the orbit-corrected value of Torres 2022 (it was mislabelled as a Wikipedia/Hipparcos value). Gaia DR3 (47.9 ly) is biased by the 19.5-yr orbit, so keep HIP 7918 in IGNORE_ATHYG. Radius and luminosity are from Torres's SED fit with the orbital parallax; Teff is spectroscopic; mass 0.95 ± 0.11 M☉ is dynamical (0.986 ± 0.069 M☉ from models). v sin i left null: modern values 2.2 to 4.9 km/s, near the macroturbulence floor."
+ },
+ {
+  "hip": 7513,
+  "designation": "υ And",
+  "proper": "Titawin",
+  "identity_check": "SIMBAD (Harvard mirror): * ups And = HD 9826 = HR 458 = HIP 7513 = GJ 61 = NAME Titawin; Gaia DR3 348020482735930112.",
+  "spectral_type": "F8V (HYG)",
+  "v_mag": 4.1,
+  "parallax_mas": 74.194,
+  "parallax_err_mas": 0.2083,
+  "parallax_source": "Gaia DR3 (RUWE 7.2, high but common for a star this bright); Hipparcos 2007 gives 74.12 ± 0.19 mas, consistent",
+  "distance_ly": 43.96,
+  "distance_ly_err": 0.12,
+  "distance_method": "parallax",
+  "teff_k": 6096,
+  "radius_rsun": 1.655,
+  "radius_err": 0.0324,
+  "mass_msun": null,
+  "luminosity_lsun": 3.409,
+  "vsini_kms": 9.6,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "Wide binary: red-dwarf companion υ And B",
+  "variability": null,
+  "planets": "Three confirmed giant planets, orbiting every 4.6 days, 241 days and 3.5 years; minimum masses b 0.69, c 1.98 and d 4.13 Jupiter masses (Curiel et al. 2011, NASA Exoplanet Archive). True masses of c and d from Hubble astrometry (McArthur et al. 2010, ~14 and ~10 MJ) are debated.",
+  "fun_fact": "Upsilon Andromedae was the first Sun-like star found to have more than one planet, announced in 1999.",
+  "light_left_year": 1983,
+  "earth_event": "Space Shuttle Columbia launched on STS-5, the first operational Space Shuttle mission (11 November 1982)",
+  "earth_event_source": "https://www.nasa.gov/mission/sts-5/",
+  "sources": {
+   "parallax": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+7513"
+   ],
+   "radius": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/paramp&Source=348020482735930112 (Gaia DR3 FLAME)"
+   ],
+   "teff": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/paramp&Source=348020482735930112 (Gaia DR3 GSP-Phot)"
+   ],
+   "luminosity": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/paramp&Source=348020482735930112 (Gaia DR3 FLAME)"
+   ],
+   "vsini": [
+    "https://ui.adsabs.harvard.edu/abs/2005ApJS..159..141V (Valenti & Fischer 2005: 9.6 km/s)"
+   ],
+   "planets": [
+    "https://exoplanetarchive.ipac.caltech.edu/overview/ups%20And",
+    "https://en.wikipedia.org/wiki/Upsilon_Andromedae"
+   ],
+   "fun_fact": [
+    "https://ui.adsabs.harvard.edu/abs/1999ApJ...526..916B"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "vsini": 2,
+   "radius": 1,
+   "teff": 1,
+   "luminosity": 1
+  },
+  "caveats": "Rotation period left null: published values disagree (7.3 d graded weak by Simpson et al. 2010; 9.5 d Poppenhaeger et al. 2011; ~12 d Wright et al. 2004; 11 and 19 d Henry et al. 2000). v sin i 9.6 km/s (Valenti & Fischer 2005); Gonzalez et al. 2010 give 9.5 ± 0.4. R, Teff and L are Boyajian et al. 2013 weighted-mean CHARA values; earlier estimates span 1.48–1.70 R☉. An unrefereed web post claims Gaia DR4 refutes the McArthur masses — not verified. Radius 1.655 R☉ and luminosity 3.409 L☉ are Gaia DR3 FLAME; Teff 6096 K is Gaia DR3 GSP-Phot."
+ },
+ {
+  "hip": 746,
+  "designation": "β Cas",
+  "proper": "Caph",
+  "identity_check": "SIMBAD (Harvard mirror): * bet Cas = HD 432 = HR 21 = HIP 746 = GJ 8 = NAME Caph; Gaia DR3 423018377034969216 has no parallax (V = 2.3, too bright).",
+  "spectral_type": "F2 III (SIMBAD, Gray et al. 2003); F2 III-IV (Che et al. 2011)",
+  "v_mag": 2.27,
+  "parallax_mas": 59.58,
+  "parallax_err_mas": 0.38,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); no Gaia DR3 parallax",
+  "distance_ly": 54.74,
+  "distance_ly_err": 0.35,
+  "distance_method": "parallax",
+  "teff_k": null,
+  "radius_rsun": 3.79,
+  "radius_err": 0.1,
+  "mass_msun": 1.91,
+  "luminosity_lsun": 21.3,
+  "vsini_kms": null,
+  "rotation_period_days": 0.89,
+  "rotation_method": "Interferometric imaging with CHARA/MIRC (Che et al. 2011, ApJ 732, 68, Table 3): 1.12 (+0.03/−0.04) rotations per day, i.e. a period of 0.89 d (21.4 h); inclination 19.9 ± 1.9°, 92 % of critical rotation",
+  "age_myr": 1180,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Caph spins once about every 21 hours, so fast that it is about 24% wider at the equator than from pole to pole; linked telescopes at the CHARA array imaged it almost pole-on.",
+  "light_left_year": 1972,
+  "earth_event": "Apollo 17 made the last crewed landing on the Moon (December 1972)",
+  "earth_event_source": "https://www.nasa.gov/mission/apollo-17/",
+  "sources": {
+   "parallax": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+746"
+   ],
+   "rotation": [
+    "https://iopscience.iop.org/article/10.1088/0004-637X/732/2/68"
+   ],
+   "radius": [
+    "https://iopscience.iop.org/article/10.1088/0004-637X/732/2/68 (Table 3: equatorial radius 3.79 R☉, polar 3.06 R☉)"
+   ],
+   "mass": [
+    "https://iopscience.iop.org/article/10.1088/0004-637X/732/2/68"
+   ],
+   "luminosity": [
+    "https://iopscience.iop.org/article/10.1088/0004-637X/732/2/68"
+   ],
+   "age": [
+    "https://iopscience.iop.org/article/10.1088/0004-637X/732/2/68"
+   ],
+   "names": [
+    "https://en.wikipedia.org/wiki/Beta_Cassiopeiae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1,
+   "rotation": 1,
+   "radius": 1,
+   "mass": 1,
+   "luminosity": 1,
+   "age": 1
+  },
+  "caveats": "Rotation: Che et al. 2011 give 1.12 rotations per day, so the period is 0.89 d (21.4 h); the earlier text (once every 1.1 days / 27 hours) inverted it. Radius is the equatorial radius (polar 3.06 R☉); luminosity is the bolometric value (21.3 L☉; seen pole-on it appears as 27.3 L☉); mass 1.91 M☉ and age 1.18 Gyr are model values (Y² isochrones). Teff left null: it ranges from 7208 K at the pole to 6167 K at the equator. Distance: Hipparcos 2007 parallax error is 0.38 mas (it was given as 0.09)."
+ },
+ {
+  "hip": 116085,
+  "designation": "HIP 116085",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): HD 221354 = HIP 116085 = GJ 895.4; Gaia DR3 2011251030583236352.",
+  "spectral_type": "K0V (SIMBAD, Gray et al. 2003)",
+  "v_mag": 6.76,
+  "parallax_mas": 59.367,
+  "parallax_err_mas": 0.0169,
+  "parallax_source": "Gaia DR3 (RUWE 1.02); Hipparcos 2007 gives 59.06 ± 0.45 mas",
+  "distance_ly": 54.94,
+  "distance_ly_err": 0.02,
+  "distance_method": "parallax",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": null,
+  "light_left_year": 1972,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+116085"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2
+  },
+  "caveats": "Only identity, spectral type and distance were checked. V = 6.76 is the HYG input value (SIMBAD has no V)."
+ },
+ {
+  "hip": 4151,
+  "designation": "HR 244",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): HD 5015 = HR 244 = HIP 4151 = GJ 41; Gaia DR3 427322415301550208.",
+  "spectral_type": "F9V (SIMBAD); F8V (Boyajian et al. 2012a, HYG)",
+  "v_mag": 4.8,
+  "parallax_mas": 52.9017,
+  "parallax_err_mas": 0.1037,
+  "parallax_source": "Gaia DR3 (RUWE 1.08); Hipparcos 2007 gives 53.35 ± 0.33 mas",
+  "distance_ly": 61.65,
+  "distance_ly_err": 0.12,
+  "distance_method": "parallax",
+  "teff_k": 5965,
+  "radius_rsun": 1.7426,
+  "radius_err": 0.0233,
+  "mass_msun": null,
+  "luminosity_lsun": 3.4521,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Linked telescopes at the CHARA array have measured its disk directly: 0.87 thousandths of an arcsecond across, which makes it about 1.7 times as wide as the Sun.",
+  "light_left_year": 1965,
+  "earth_event": "Alexei Leonov made the first spacewalk, from Voskhod 2 (18 March 1965)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Voskhod_2",
+  "sources": {
+   "parallax": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+4151"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/1306.2974 (Boyajian et al. 2013, Table 3)"
+   ],
+   "teff": [
+    "https://arxiv.org/abs/1306.2974"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/1306.2974"
+   ],
+   "fun_fact": [
+    "https://arxiv.org/abs/1112.3316 (θ_LD = 0.865 ± 0.010 mas)"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "radius": 1,
+   "teff": 1,
+   "luminosity": 1
+  },
+  "caveats": "R, Teff and L are from Boyajian et al. 2013 (Paper III, Table 3), computed with the Hipparcos parallax (53.35 mas); at the DR3 distance the radius would be about 1 % larger. v sin i left null: modern values 7.6–8.1 km/s (APOGEE DR17, Luck 2017) against older catalogue values of 6 and 10 km/s."
+ }
+]

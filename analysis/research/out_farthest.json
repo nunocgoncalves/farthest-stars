@@ -1,0 +1,1065 @@
+[
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): main id * rho Cas = 7 Cas = HD 224014 = HR 9045 = HIP 117863 = Gaia DR3 1998148532777850880.",
+  "spectral_type": "G2 Ia0 (Keenan & McNeil 1989 \"G2 0\"; F8 Ia+ in older work; varies with its pulsations)",
+  "v_mag": 4.59,
+  "parallax_mas": -0.0569,
+  "parallax_err_mas": 0.0945,
+  "parallax_source": "Gaia DR3 (negative; RUWE 2.32): not usable, not used for the distance",
+  "distance_ly": 9165,
+  "distance_ly_err": 336,
+  "distance_ly_low": 8832,
+  "distance_ly_high": 9504,
+  "distance_method": "co-moving group (Kasikov et al. 2026: 2810 +104/-102 pc from the mean Gaia DR3 parallax of 17 co-moving stars); their H I kinematic distance range 2500-3200 pc agrees",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": "Semi-regular pulsating yellow hypergiant (GCVS SRD, V 4.1-6.2) with episodic outbursts, the latest in 2013 (Kraus et al. 2019)",
+  "planets": null,
+  "fun_fact": "Near-infrared images from the CHARA telescope array resolved four to five bright spots on its surface, interpreted as giant convection cells.",
+  "light_left_year": -7138,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "distance": [
+    "https://arxiv.org/abs/2602.02449"
+   ],
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=1998148532777850880"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=rho+Cas"
+   ],
+   "fun_fact": [
+    "https://arxiv.org/abs/2408.02756"
+   ],
+   "variability": [
+    "https://arxiv.org/abs/1812.03065",
+    "http://www.sai.msu.su/gcvs/cgi-bin/search.cgi?search=rho+Cas"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Distance basis unchanged (Kasikov et al. 2026 co-moving group); the uncertainty is now their quoted +104/-102 pc (about +/-340 ly) instead of the wider 2.5-3.1 kpc literature range (van Genderen et al. 2019 give 2500 +/- 500 pc). The Gaia DR3 parallax is negative (-0.057 +/- 0.095 mas, RUWE 2.32); Gaia DR2 gave 0.947 mas. No v sin i is entered: Lobel et al. (1998) fitted about 25 km/s, but Kraus et al. 2019 (Fourier analysis) found no consistent rotation signal and attribute the line broadening mainly or entirely to pulsation-driven atmospheric motions; the only other values are 1970 (Bernacca 20, Uesugi & Fukuda 29). Radius left null: CHARA gives about 610-650 Rsun at this distance (Anugu et al. 2024; Kasikov et al. 2026), but the pulsation radius ranges about 450-780 Rsun (van Genderen et al. 2025). arXiv 2608.28829 (a V509 Cas paper) removed as a distance source.",
+  "hip": 117863,
+  "designation": "ρ Cas"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id V* V509 Cas = HR 8752 = HD 217476 = HIP 113561 = Gaia DR3 2009856132592845568.",
+  "spectral_type": "A6 Ia0 (A6 Ia+, as adopted by Anugu et al. 2026; G0-G4 Ia0 in the 20th century, before it heated up)",
+  "v_mag": 5.13,
+  "parallax_mas": 0.2507,
+  "parallax_err_mas": 0.0633,
+  "parallax_source": "Gaia DR3 (25% error, RUWE 1.09); not used for the distance",
+  "distance_ly": 10985,
+  "distance_ly_err": 414,
+  "distance_ly_low": 10571,
+  "distance_ly_high": 11399,
+  "distance_method": "co-moving group (Kasikov et al. 2026: 3368 +/- 127 pc); their H I kinematic distance (~3800 pc) agrees; Gaia DR3 parallax alone gives 3917 +969/-737 pc (Bailer-Jones et al. 2021)",
+  "teff_k": 7900,
+  "radius_rsun": 433,
+  "radius_err": 17,
+  "mass_msun": null,
+  "luminosity_lsun": 680000,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "Possible B1 V companion suggested by ultraviolet spectroscopy; CHARA companion limits (dH=5.28, dK=6.48 mag) do not exclude it (Anugu et al. 2026)",
+  "variability": "Brightness stable since the 2000s with amplitude ~0.1 mag; eruptive mass-loss outbursts in the 20th century (A&A 2024, 'stable in the yellow void')",
+  "planets": null,
+  "fun_fact": "After eruptive outbursts in the 20th century, its surface heated from about 5,000 K in the mid-1980s to about 7,900 K by the late 1990s, and it has stayed near that temperature since.",
+  "light_left_year": -8958,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "distance": [
+    "https://arxiv.org/abs/2602.02449"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/2608.28829"
+   ],
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=2009856132592845568"
+   ],
+   "variability": [
+    "https://arxiv.org/abs/2406.08276"
+   ],
+   "spectral_type": [
+    "https://arxiv.org/abs/2608.28829"
+   ],
+   "teff": [
+    "https://arxiv.org/abs/2608.28829"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/2608.28829"
+   ],
+   "fun_fact": [
+    "https://arxiv.org/abs/2608.28829",
+    "https://arxiv.org/abs/2406.08276"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1,
+   "radius": 1
+  },
+  "caveats": "Teff 7900 K, spectral type A6 Ia+ and R = 433 +/- 17 Rsun are as adopted/derived by Anugu et al. 2026 (radius scales with the 3.37 kpc distance); L = 6.8e5 Lsun (log L = 5.83) is from Kasikov et al. 2026. The card distance needs AT-HYG ignored for this star: AT-HYG uses the star's own 25%-error Gaia DR3 parallax (~13,000 ly). Older distances (1370 pc from Hipparcos) are superseded. No v sin i: only 1970 values (35 km/s) exist. Mass not checked in primary literature - left null. HandWiki parallax source replaced by the Gaia archive value.",
+  "hip": 113561,
+  "designation": "V509 Cas (HR 8752)"
+ },
+ {
+  "proper": "Cexing",
+  "identity_check": "SIMBAD (Harvard mirror): main id * kap Cas = 15 Cas = HD 2905 = HR 130 = HIP 2599 = Gaia DR3 430769040662018560; IAU name Cexing (WGSN 2025-11-13; SIMBAD NAME-IAU Cexing).",
+  "spectral_type": "B0.7 Ia (BC0.7 Ia in Negueruela et al. 2024; B1 Ia in the classical MK list)",
+  "v_mag": 4.16,
+  "parallax_mas": 1.0644,
+  "parallax_err_mas": 0.1627,
+  "parallax_source": "Gaia DR3 (RUWE 2.37: poor fit for this bright star); Hipparcos 2007 gives 0.73 +/- 0.17 mas",
+  "distance_ly": 3064.2,
+  "distance_ly_err": null,
+  "distance_ly_low": 2658,
+  "distance_ly_high": 4468,
+  "distance_method": "parallax (Gaia DR3, 15% error); because RUWE is 2.37 the range is extended to the Hipparcos 2007 parallax (0.73 mas, 4,468 ly)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": 34.5,
+  "luminosity_lsun": null,
+  "vsini_kms": 59,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": "Alpha Cygni variable (GCVS ACYG, V 4.18-4.25); dominant ~2.7 d (0.369 c/d) variability in photospheric lines and Hipparcos photometry (Simón-Díaz et al. 2018)",
+  "planets": null,
+  "fun_fact": "Kappa Cas is a runaway star. As it races through space, its wind piles up a glowing bow shock ahead of it, photographed in infrared by NASA's Spitzer telescope.",
+  "light_left_year": -1037,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=430769040662018560"
+   ],
+   "spectral_type": [
+    "https://arxiv.org/abs/2407.04163"
+   ],
+   "rotation": [
+    "https://arxiv.org/abs/2407.04163",
+    "https://ui.adsabs.harvard.edu/abs/2024A&A...687A.228D"
+   ],
+   "fun_fact": [
+    "https://www.jpl.nasa.gov/news/the-shocking-behavior-of-a-speedy-star/"
+   ],
+   "name": [
+    "https://exopla.net/star-names/modern-iau-star-names/"
+   ],
+   "mass": [
+    "https://arxiv.org/abs/2011.08164"
+   ],
+   "variability": [
+    "https://arxiv.org/abs/1711.08994",
+    "http://www.sai.msu.su/gcvs/cgi-bin/search.cgi?search=kap+Cas"
+   ],
+   "distance_range": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/311/hip2&HIP=2599"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1,
+   "vsini": 2
+  },
+  "caveats": "Distance changed from 4,468 ly (the old value was the Hipparcos 2007 parallax 0.73 mas, mislabelled as Gaia) to the Gaia DR3 parallax 1.0644 +/- 0.1627 mas (3,064 ly); DR3 RUWE is 2.37, so the range keeps the Hipparcos value as its upper end. Cas OB14 (~0.9-1.1 kpc) is consistent with the DR3 value. v sin i 59 km/s: Negueruela et al. 2024 and de Burgos et al. 2024 (Simón-Díaz et al. 2017: 59-60). Mass 34.5 Msun is the pulsation-model mass that reproduces the 2.7 d period (Yadav, Joshi & Glatzel 2020), not a dynamical mass; models of 27-44 Msun are unstable. The 2014 NASA release puts the bow shock about 4 light-years ahead of the star; that figure assumed an older distance, so it is not repeated. HandWiki radius/luminosity had no primary source - left null.",
+  "hip": 2599,
+  "designation": "κ Cas"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * phi Cas = 34 Cas = HD 7927 = HR 382 = HIP 6242 = Gaia DR3 413828761929696256 (G 4.74, 0.03\" from the SIMBAD position). The 0.3679 mas parallax used before belongs to Gaia DR3 413827353180436736 = HD 7902 (B5 Iab, WDS component C, 134\" away), not to phi Cas.",
+  "spectral_type": "F0 Ia",
+  "v_mag": 4.98,
+  "parallax_mas": 0.2142,
+  "parallax_err_mas": 0.0838,
+  "parallax_source": "Gaia DR3, phi Cas itself (39% error; Kasikov et al. 2026 call it low quality)",
+  "distance_ly": 9524,
+  "distance_ly_err": null,
+  "distance_ly_low": 9132,
+  "distance_ly_high": 12976,
+  "distance_method": "co-moving group / cluster (Kasikov et al. 2026: 2920 +114/-113 pc, consistent with NGC 457 at 2800 pc, Hunt & Reffert 2023); assumes membership. Range runs from the cluster distance to the Bailer-Jones et al. 2021 distance from phi Cas's own Gaia DR3 parallax (3978 pc)",
+  "teff_k": 7300,
+  "radius_rsun": 276,
+  "radius_err": 29,
+  "mass_msun": null,
+  "luminosity_lsun": 178000,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "Spectroscopic binary (Burki & Mayor 1983, cited by Kasikov et al. 2026); the B5 Iab supergiant HD 7902, 2.2' away, is listed as component C (WDS J01201+5814) and has Gaia DR3 parallax 0.368 +/- 0.017 mas",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Phi Cas sits on the sky inside the Owl Cluster (NGC 457) and may be one of its members, although its motion across the sky does not quite match the cluster's.",
+  "light_left_year": -7497,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "distance": [
+    "https://arxiv.org/abs/2602.02449"
+   ],
+   "cluster_distance": [
+    "https://ui.adsabs.harvard.edu/abs/2023A&A...673A.114H"
+   ],
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=413828761929696256"
+   ],
+   "distance_high": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/352/gedr3dis&Source=413828761929696256"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=phi+Cas"
+   ],
+   "radius": [
+    "https://arxiv.org/abs/2602.02449"
+   ],
+   "luminosity": [
+    "https://arxiv.org/abs/2602.02449"
+   ],
+   "teff": [
+    "https://arxiv.org/abs/2602.02449"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Distance basis changed: the old 8,865 +/- 408 ly came from the parallax of HD 7902, a different star in NGC 457. phi Cas's own DR3 parallax is 0.214 +/- 0.084 mas. The card now uses the Kasikov et al. 2026 group distance (2920 pc, 9,524 ly) and shows a wide range because membership is assumed: their H I kinematic distance (1000-1800 pc) disagrees, and the Gaia DR3 radial velocity (-19 km/s) differs from older values (-28 km/s) and the cluster (-34 km/s). NGC 457: 2800 pc (Hunt & Reffert 2023), 2749 pc (Cantat-Gaudin et al. 2020). R = 276 +/- 29 Rsun and log L = 5.25 (+0.11/-0.13) are from Kasikov et al. 2026 Table 1 (JSDC angular diameter at 2920 pc); Teff 7300 K is the literature value they list (7200-7341 K in three studies). No v sin i: only line-width values exist (Abt & Morrell 1995: 23; Royer et al. 2002: 31) and macroturbulence dominates in F supergiants. arXiv 2301.09462 removed (it is about late O-type dwarfs).",
+  "hip": 6242,
+  "designation": "φ Cas"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * 6 Cas = V566 Cas = HD 223385 = HR 9018 = HIP 117447; Gaia DR3 2012942564813958656 (G 5.29, 0.06\" from the SIMBAD position; SIMBAD lists no DR3 cross-id). 6 Cas B (O9.5 II) is Gaia DR3 2012942564808184832, 1.5\" away.",
+  "spectral_type": "A2.5 Ia (SIMBAD: A2.5(I)+O9.8II, composite with the O-type companion)",
+  "v_mag": null,
+  "parallax_mas": 0.4264,
+  "parallax_err_mas": 0.066,
+  "parallax_source": "Gaia DR3 2012942564813958656, 6 Cas itself (15% error; gives 2.35 kpc); not used for the distance",
+  "distance_ly": 9100,
+  "distance_ly_err": 230,
+  "distance_ly_low": 8868,
+  "distance_ly_high": 9328,
+  "distance_method": "co-moving group (Kasikov et al. 2026: 2790 +70/-71 pc); Maíz Apellániz et al. 2021 found 2780 +370/-290 pc the same way; consistent with Cas OB5 at 2.5-3 kpc",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "6 Cas B, an O9.5 II star 1.5\" away (WDS J23488+6213AB)",
+  "variability": "Alpha Cygni variable V566 Cas (GCVS ACYG, V 5.55-5.64)",
+  "planets": null,
+  "fun_fact": "6 Cas is a white supergiant that probably belongs to Cassiopeia OB5, a loose group of young massive stars on the Perseus spiral arm.",
+  "light_left_year": -7073,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "distance": [
+    "https://arxiv.org/abs/2602.02449"
+   ],
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=2012942564813958656"
+   ],
+   "association": [
+    "https://arxiv.org/abs/2504.01748"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=6+Cas"
+   ],
+   "variability": [
+    "http://www.sai.msu.su/gcvs/cgi-bin/search.cgi?search=V0566+Cas"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2
+  },
+  "caveats": "Distance basis changed from the star's own Gaia DR3 parallax (7,649 ly, 15% error) to the Kasikov et al. 2026 co-moving-group distance (2790 pc, 9,100 ly), which agrees with Maíz Apellániz et al. 2021 (2780 pc) and with the own parallax at about 1 sigma. AT-HYG uses the own parallax, so the card needs AT-HYG ignored for this star or it will show the 7,649-9,328 ly spread. Kasikov et al. 2026 support Cas OB5 membership. No v sin i: only line-width values (Abt & Morrell 1995: 30; Royer et al. 2002: 39). Radius/luminosity on Wikipedia not traced to a primary source - left null. V not in SIMBAD (AT-HYG 5.43).",
+  "hip": 117447,
+  "designation": "6 Cas"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * i Per = 9 Per = V474 Per = HD 14489 = HR 685 = HIP 11060 = Gaia DR3 457487413730043904.",
+  "spectral_type": "A1 Ia",
+  "v_mag": 5.17,
+  "parallax_mas": 0.7852,
+  "parallax_err_mas": 0.0806,
+  "parallax_source": "Gaia DR3 (RUWE 0.93)",
+  "distance_ly": 4153.8,
+  "distance_ly_err": 426,
+  "distance_ly_low": 3767,
+  "distance_ly_high": 4629,
+  "distance_method": "parallax (Gaia DR3, 10% error, RUWE 0.93)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": "Alpha Cygni variable V474 Per (GCVS ACYG, V 5.15-5.25)",
+  "planets": null,
+  "fun_fact": "A 2020 study counts 9 Persei only as a possible runaway member of Perseus OB1, the family of young stars around the Double Cluster, and Gaia puts it at about half that group's distance.",
+  "light_left_year": -2127,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=457487413730043904"
+   ],
+   "association": [
+    "https://arxiv.org/abs/2008.13299"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=9+Per"
+   ],
+   "variability": [
+    "http://www.sai.msu.su/gcvs/cgi-bin/search.cgi?search=V0474+Per"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Distance basis changed from the Per OB1 association distance (2.5 +/- 0.4 kpc, ~8,150 ly) to the star's own Gaia DR3 parallax (0.7852 +/- 0.0806 mas, RUWE 0.93, ~4,150 ly; Bailer-Jones 2021: 1273 pc). de Burgos et al. 2020 distrusted its Gaia DR2 astrometry because of its brightness and label it a runaway member candidate of Per OB1. No v sin i: only line-width values (Abt & Morrell 1995: 25; Royer et al. 2002: 33). Wikipedia R/L were based on a different distance - not used.",
+  "hip": 11060,
+  "designation": "9 Per"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * 10 Per = V554 Per = HD 14818 = HR 696 = HIP 11279 = Gaia DR3 457628838413390336.",
+  "spectral_type": "B2 Ia",
+  "v_mag": 6.26,
+  "parallax_mas": 0.4424,
+  "parallax_err_mas": 0.0263,
+  "parallax_source": "Gaia DR3 (RUWE 0.95)",
+  "distance_ly": 7372.4,
+  "distance_ly_err": 438,
+  "distance_ly_low": 6959,
+  "distance_ly_high": 7838,
+  "distance_method": "parallax (Gaia DR3, 5.9% error, RUWE 0.95); consistent with Per OB1 at 2.5 +/- 0.4 kpc (de Burgos et al. 2020, who list it as a member)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 45,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": "Suspected Alpha Cygni variable V554 Per (GCVS ACYG:, V 6.28-6.36)",
+  "planets": null,
+  "fun_fact": "A 2024 study of the reference stars used to classify spectra names 10 Persei as a good example of a very luminous (class Ia) B2 supergiant. It belongs to Perseus OB1, the family of young massive stars around the Double Cluster.",
+  "light_left_year": -5346,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=457628838413390336"
+   ],
+   "spectral_type": [
+    "https://arxiv.org/abs/2407.04163"
+   ],
+   "association": [
+    "https://arxiv.org/abs/2008.13299"
+   ],
+   "rotation": [
+    "https://ui.adsabs.harvard.edu/abs/2024A&A...687A.228D"
+   ],
+   "identity": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=10+Per"
+   ],
+   "variability": [
+    "http://www.sai.msu.su/gcvs/cgi-bin/search.cgi?search=V0554+Per"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2
+  },
+  "caveats": "Distance unchanged; parallax now sourced from the Gaia archive instead of Wikiwand. Hipparcos 2007 (0.96 +/- 0.41 mas) is useless. Negueruela et al. 2024 give it as an example of B2 Ia, not as the B2 Ia standard (that is chi2 Ori). v sin i 45 km/s from de Burgos et al. 2024 (Simón-Díaz & Herrero 2014: 44-46).",
+  "hip": 11279,
+  "designation": "10 Per"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * 5 Per = HD 13267 = HR 627 = HIP 10227 = Gaia DR3 506664136434780288.",
+  "spectral_type": "B5 Ia (B6 Iab in de Burgos et al. 2020)",
+  "v_mag": 6.35,
+  "parallax_mas": 0.5243,
+  "parallax_err_mas": 0.041,
+  "parallax_source": "Gaia DR3 (RUWE 1.79, raised, possibly by the companion)",
+  "distance_ly": 6220.8,
+  "distance_ly_err": 486,
+  "distance_ly_low": 5770,
+  "distance_ly_high": 6749,
+  "distance_method": "parallax (Gaia DR3, 7.8% error)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 34,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "Binary with a hotter companion seen in its spectrum (Negueruela et al. 2024); de Burgos et al. 2020 flag it as a possible single-lined spectroscopic binary; component A of WDS J02115+5739",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "5 Persei used to be one of the reference stars for classifying B5 supergiants, but a 2024 study of these standards found that it is clearly a binary with a hotter companion.",
+  "light_left_year": -4194,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=506664136434780288"
+   ],
+   "multiplicity": [
+    "https://arxiv.org/abs/2407.04163"
+   ],
+   "rotation": [
+    "https://ui.adsabs.harvard.edu/abs/2017A&A...597A..22S"
+   ],
+   "association": [
+    "https://arxiv.org/abs/2008.13299"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=5+Per"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Distance changed from 7,814 ly (0.4174 mas, a Gaia DR2 value mislabelled as DR3) to Gaia DR3 0.5243 +/- 0.0410 mas (6,221 ly); the light left about 4,200 BC. DR3 RUWE is 1.79, so the binary may bias the parallax a little. de Burgos et al. 2020 list it as a Per OB1 member (2.5 +/- 0.4 kpc), consistent at ~1.5 sigma. v sin i 34-37 km/s from Simón-Díaz et al. 2017 (two methods; Abt et al. 2002: 40).",
+  "hip": 10227,
+  "designation": "5 Per"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id V* V472 Per = HD 12953 = HR 618 = HIP 9990 = Gaia DR3 506778691804372736. It lies in Perseus, not Cassiopeia.",
+  "spectral_type": "A1 Ia",
+  "v_mag": 5.68,
+  "parallax_mas": 0.3841,
+  "parallax_err_mas": 0.0475,
+  "parallax_source": "Gaia DR3 (RUWE 1.10)",
+  "distance_ly": 8491.4,
+  "distance_ly_err": 1050,
+  "distance_ly_low": 7557,
+  "distance_ly_high": 9690,
+  "distance_method": "parallax (Gaia DR3, 12% error, RUWE 1.10); agrees with Per OB1 at 2.5 +/- 0.4 kpc (de Burgos et al. 2020 list it as a member)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 30,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": "Alpha Cygni variable (GCVS ACYG, V 5.64-5.74); de Burgos et al. 2020 flag radial-velocity variations (LPV or SB1)",
+  "planets": null,
+  "fun_fact": "This white supergiant pulsates slightly, a behaviour named after Deneb (Alpha Cygni), the prototype of such variable stars.",
+  "light_left_year": -6464,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=506778691804372736"
+   ],
+   "variability": [
+    "http://www.sai.msu.su/gcvs/cgi-bin/search.cgi?search=V0472+Per"
+   ],
+   "association": [
+    "https://arxiv.org/abs/2008.13299"
+   ],
+   "rotation": [
+    "https://ui.adsabs.harvard.edu/abs/1995ApJS...99..135A"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HR+618"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2,
+   "spectral_type": 2
+  },
+  "caveats": "Distance basis changed from the Per OB1 association distance (8,154 ly) to the star's own Gaia DR3 parallax (8,491 ly); both agree, and de Burgos et al. 2020 confirm membership (their table marks it a member). Better known as V472 Per. v sin i 30 km/s (Abt & Morrell 1995); Royer et al. 2002 give 39, and line widths of A supergiants include macroturbulence. Wikidata, Wikipedia list and IUE sources replaced by GCVS, SIMBAD and the Gaia archive.",
+  "hip": 9990,
+  "designation": "V472 Per (HR 618)"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * 26 Cep = HD 213087 = HR 8561 = HIP 110817 = Gaia DR3 2206444069986109312.",
+  "spectral_type": "B0.5 Ib",
+  "v_mag": 5.52,
+  "parallax_mas": 0.9686,
+  "parallax_err_mas": 0.0463,
+  "parallax_source": "Gaia DR3 (RUWE 1.02)",
+  "distance_ly": 3367.3,
+  "distance_ly_err": 161,
+  "distance_ly_low": 3214,
+  "distance_ly_high": 3536,
+  "distance_method": "parallax (Gaia DR3, 4.8% error, RUWE 1.02)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 64,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "26 Cep is one of the reference stars astronomers compare spectra with to classify B-type stars: a 2024 list of standards uses it for type B0.5 Ib supergiants.",
+  "light_left_year": -1340,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=2206444069986109312"
+   ],
+   "spectral_type": [
+    "https://arxiv.org/abs/2407.04163"
+   ],
+   "rotation": [
+    "https://ui.adsabs.harvard.edu/abs/2024A&A...687A.228D"
+   ],
+   "identity": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=26+Cep"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1,
+   "vsini": 2
+  },
+  "caveats": "Distance changed from the Gaia DR2 parallax (0.9968 mas, 3,272 ly) to Gaia DR3 0.9686 +/- 0.0463 mas (3,367 ly). v sin i 64 km/s (Negueruela et al. 2024 Table 6; de Burgos et al. 2024 also 64). An interstellar Ca II distance of 1,768 +/- 387 pc (Wikidata) disagrees; not used.",
+  "hip": 110817,
+  "designation": "26 Cep"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id V* V373 Cas = HD 224151 = HR 9052 = HIP 117957 = Gaia DR3 1998132418058968064.",
+  "spectral_type": "B0.5 II + B3.5-4 III/V (Hill & Fisher 1987)",
+  "v_mag": 6.0,
+  "parallax_mas": 0.5019,
+  "parallax_err_mas": 0.033,
+  "parallax_source": "Gaia DR3 (RUWE 1.07)",
+  "distance_ly": 6498.4,
+  "distance_ly_err": 427,
+  "distance_ly_low": 6098,
+  "distance_ly_high": 6956,
+  "distance_method": "parallax (Gaia DR3, 6.6% error, RUWE 1.07)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": 18.6,
+  "luminosity_lsun": null,
+  "vsini_kms": 132,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "Double-lined spectroscopic binary, P = 13.42 d (Hill & Fisher 1987); masses 18.6 +/- 2.4 and 14.2 +/- 1.9 Msun (Lyubimkov et al. 1998)",
+  "variability": "Suspected eclipsing binary (GCVS E:, V 6.03-6.13, P = 13.4192 d); also described as a heartbeat (eccentric-orbit) variable (AAVSO VSX, via Wikipedia)",
+  "planets": null,
+  "fun_fact": "This is a pair of massive hot stars, each roughly 14-19 times the Sun's mass, orbiting each other every 13.4 days.",
+  "light_left_year": -4472,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=1998132418058968064"
+   ],
+   "mass": [
+    "https://ui.adsabs.harvard.edu/abs/1998ARep...42..312L",
+    "https://en.wikipedia.org/wiki/V373_Cassiopeiae"
+   ],
+   "multiplicity": [
+    "https://ui.adsabs.harvard.edu/abs/1987A&A...171..123H"
+   ],
+   "rotation": [
+    "https://ui.adsabs.harvard.edu/abs/2014A&A...562A.135S"
+   ],
+   "variability": [
+    "http://www.sai.msu.su/gcvs/cgi-bin/search.cgi?search=V0373+Cas"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Distance unchanged (now with the DR3 error, 0.0330 mas). Masses are from Lyubimkov et al. 1998 (Astronomy Reports 42, 312), seen through Wikipedia and search-indexed abstract text; the paper itself was not opened. v sin i 132 km/s (Simón-Díaz & Herrero 2014); Lyubimkov et al. give about 130 km/s for the primary and 60 km/s for the secondary. Age 7-8 Myr not entered. Cas OB5 membership not checked. krisyotam mirror removed.",
+  "hip": 117957,
+  "designation": "V373 Cas (HR 9052)"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * sig Cas = 8 Cas = HD 224572 = HR 9071 = HIP 118243 = WDS J23590+5545AB. Gaia DR3 1993966437221117568 is A (G 4.98); Gaia DR3 1993966432915818112 is sig Cas B (B3 V, G 7.30, 3.0\" away).",
+  "spectral_type": "B1 V",
+  "v_mag": 4.88,
+  "parallax_mas": 2.7419,
+  "parallax_err_mas": 0.1491,
+  "parallax_source": "Gaia DR3, component A (RUWE 1.38)",
+  "distance_ly": 1189.5,
+  "distance_ly_err": 65,
+  "distance_ly_low": 1128,
+  "distance_ly_high": 1258,
+  "distance_method": "parallax (Gaia DR3 of component A, 5.4% error)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 146,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "Visual double: sig Cas B, a B3 V star 3\" away (WDS J23590+5545AB)",
+  "variability": null,
+  "planets": null,
+  "fun_fact": null,
+  "light_left_year": 837,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=1993966437221117568"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=sig+Cas"
+   ],
+   "rotation": [
+    "https://ui.adsabs.harvard.edu/abs/2010ApJ...722..605H"
+   ],
+   "parallax_B": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=1993966432915818112"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Distance from component A's own Gaia DR3 parallax (2.7419 +/- 0.1491 mas, 1,190 ly). Component B's DR3 parallax is 2.3572 +/- 0.0558 mas (1,384 ly; the old caveat had 2.2572, a typo); they differ by 2.4 sigma. AT-HYG (and go-astronomy) give 1,384 ly because they attach B's parallax to A. v sin i 146 +/- 12 km/s (Huang et al. 2010); Simón-Díaz et al. 2017 give 184-186 km/s. krisyotam and go-astronomy sources removed. Not a supergiant.",
+  "hip": 118243,
+  "designation": "σ Cas"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * ksi Cas = 19 Cas = HD 3901 = HR 179 = HIP 3300 = Gaia DR3 414844573229875712.",
+  "spectral_type": "B3 IV (Negueruela et al. 2024; classical type B2.5 V)",
+  "v_mag": 4.81,
+  "parallax_mas": 2.9022,
+  "parallax_err_mas": 0.2368,
+  "parallax_source": "Gaia DR3 (RUWE 2.89: poor fit); Hipparcos 2007 gives 2.28 +/- 0.51 mas",
+  "distance_ly": 1123.8,
+  "distance_ly_err": null,
+  "distance_ly_low": 1039,
+  "distance_ly_high": 1431,
+  "distance_method": "parallax (Gaia DR3, 8% error); because RUWE is 2.89 the range is extended to the Hipparcos 2007 parallax (2.28 mas, 1,431 ly)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 113,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Astronomers use ξ Cas as a reference star: a 2024 list of standards for classifying B-type stars gives it as one of the examples of type B3 IV.",
+  "light_left_year": 903,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=414844573229875712"
+   ],
+   "spectral_type": [
+    "https://arxiv.org/abs/2407.04163"
+   ],
+   "rotation": [
+    "https://arxiv.org/abs/2407.04163",
+    "https://ui.adsabs.harvard.edu/abs/2010ApJ...722..605H"
+   ],
+   "distance_range": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/311/hip2&HIP=3300"
+   ],
+   "identity": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=ksi+Cas"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Gaia DR3 central value kept, but DR3 RUWE is 2.89 (SIMBAD lists the star as a spectroscopic binary), so the range now reaches the Hipparcos 2007 value. Spectral type: B3 IV in Negueruela et al. 2024 (and SIMBAD); B2.5 V in Lesh 1968. v sin i 113 km/s from Negueruela et al. 2024; modern values span 97-139 km/s (Simón-Díaz & Herrero 2014: 97-102; Simón-Díaz et al. 2017: 129; Huang et al. 2010: 139 +/- 7). krisyotam and go-astronomy sources removed.",
+  "hip": 3300,
+  "designation": "ξ Cas"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * 1 Cas = HD 218376 = HR 8797 = HIP 114104 = Gaia DR3 2013382713057701248.",
+  "spectral_type": "B0.5 III",
+  "v_mag": 4.84,
+  "parallax_mas": 2.2684,
+  "parallax_err_mas": 0.0889,
+  "parallax_source": "Gaia DR3 (RUWE 0.99)",
+  "distance_ly": 1437.8,
+  "distance_ly_err": 56,
+  "distance_ly_low": 1384,
+  "distance_ly_high": 1496,
+  "distance_method": "parallax (Gaia DR3, 3.9% error, RUWE 0.99)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 29,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "1 Cas is a reference star for classifying blue-white giants: astronomers compare other spectra with it to decide whether a star is of type B0.5 III.",
+  "light_left_year": 589,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=2013382713057701248"
+   ],
+   "spectral_type": [
+    "https://arxiv.org/abs/2407.04163"
+   ],
+   "rotation": [
+    "https://ui.adsabs.harvard.edu/abs/2024A&A...687A.228D",
+    "https://ui.adsabs.harvard.edu/abs/2017A&A...597A..22S"
+   ],
+   "identity": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=1+Cas"
+   ],
+   "hipparcos": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/311/hip2&HIP=114104"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1,
+   "vsini": 2
+  },
+  "caveats": "Parallax now from the Gaia archive (2.2684 +/- 0.0889 mas); distance unchanged. Hipparcos 2007 (2.89 +/- 0.13 mas, ~1,130 ly) disagrees by >4 sigma. Spectral type B0.5 III: Sota et al. 2011 proposed 1 Cas as the B0.5 III standard and Negueruela et al. 2024 keep it (the BSC/HYG \"B0.5 IV\" is outdated). v sin i 29 km/s (Negueruela et al. 2024; de Burgos et al. 2024); Simón-Díaz et al. 2017 give 30-31.",
+  "hip": 114104,
+  "designation": "1 Cas"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * psi And = 20 And = HD 223047 = HR 9003 = HIP 117221 = Gaia DR3 1938979585834537728 = WDS J23460+4625.",
+  "spectral_type": "G3 Ib-II (Keenan & McNeil 1989; + B9 companion)",
+  "v_mag": 4.97,
+  "parallax_mas": 1.6352,
+  "parallax_err_mas": 0.1627,
+  "parallax_source": "Gaia DR3 (RUWE 3.80, poor fit, likely disturbed by the 0.28\" companion); Hipparcos 2007 gives 3.25 +/- 0.47 mas",
+  "distance_ly": 1994.6,
+  "distance_ly_err": null,
+  "distance_ly_low": 1004,
+  "distance_ly_high": 2215,
+  "distance_method": "parallax (Gaia DR3, 10% error); because RUWE is 3.80 the range is extended to the Hipparcos 2007 parallax (3.25 mas, 1,004 ly); the close companion may disturb both",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 6.5,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "Close pair with a B9 star at 0.28\"; further companions claimed but unconfirmed (MSC flags hierarchy as unconfirmed)",
+  "variability": null,
+  "planets": null,
+  "fun_fact": null,
+  "light_left_year": 32,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=1938979585834537728"
+   ],
+   "distance_range": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/311/hip2&HIP=117221"
+   ],
+   "spectral_type": [
+    "https://ui.adsabs.harvard.edu/abs/1989ApJS...71..245K"
+   ],
+   "rotation": [
+    "https://ui.adsabs.harvard.edu/abs/2005yCat.3244....0G"
+   ],
+   "multiplicity": [
+    "https://astro.ulb.ac.be/msc/system/23460+4625/"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1,
+   "vsini": 2
+  },
+  "caveats": "Gaia DR3 (1,995 ly) and Hipparcos 2007 (1,004 ly) disagree by ~3 sigma; DR3 RUWE 3.80 and ipd_frac_multi_peak 23% show the 0.28\" companion disturbs the Gaia fit, so the card shows the full range. v sin i 6.5 +/- 1.0 and 7.1 +/- 0.8 km/s (Glebocki & Gnaciński 2005 compilation); the old card value (19) was a 1970 upper limit. Spectral type G3 Ib-II (Keenan & McNeil 1989); older G5 Ib. go-astronomy and Wikipedia sources removed.",
+  "hip": 117221,
+  "designation": "ψ And"
+ },
+ {
+  "proper": "Tengshe",
+  "identity_check": "SIMBAD (Harvard mirror): main id V* V424 Lac = HD 216946 = HR 8726 = HIP 113288 = Gaia DR3 1985889115564260224; IAU name Tengshe (WGSN 2024-09-19; SIMBAD NAME-IAU Tengshe). It lies in Lacerta.",
+  "spectral_type": "K5 Ib (Keenan & McNeil 1989)",
+  "v_mag": 4.94,
+  "parallax_mas": 1.4018,
+  "parallax_err_mas": 0.1129,
+  "parallax_source": "Gaia DR3 (RUWE 1.27)",
+  "distance_ly": 2326.7,
+  "distance_ly_err": 187,
+  "distance_ly_low": 2153,
+  "distance_ly_high": 2530,
+  "distance_method": "parallax (Gaia DR3, 8% error, RUWE 1.27)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": "Radial-velocity period of 1,365 days, now attributed mainly to chromospheric activity and atmospheric motions rather than a companion (Lee & Park 2026); GCVS slow irregular variable (LC, V 5.03-5.11)",
+  "planets": null,
+  "fun_fact": "Its spectrum shifts back and forth every 1,365 days. A 2014 study read this as the pull of an orbiting companion, but 22 years of measurements now point to activity in the star's own atmosphere.",
+  "light_left_year": -300,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=1985889115564260224"
+   ],
+   "fun_fact": [
+    "https://arxiv.org/abs/2607.19812",
+    "https://arxiv.org/abs/1405.5955"
+   ],
+   "name": [
+    "https://exopla.net/star-names/modern-iau-star-names/"
+   ],
+   "spectral_type": [
+    "https://ui.adsabs.harvard.edu/abs/1989ApJS...71..245K"
+   ],
+   "variability": [
+    "http://www.sai.msu.su/gcvs/cgi-bin/search.cgi?search=V0424+Lac"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "IAU name Tengshe (the Flying Serpent, a Chinese constellation). Distance unchanged; parallax now from the Gaia archive instead of a krisyotam mirror. Hipparcos 2007 (2.04 +/- 0.26 mas) and Gaia DR2 (1.58 mas) give lower distances. Lee et al. 2014 found a 1,382-day period and called it orbital; Lee & Park 2026 find 1,365 days and favour activity, though a low-mass companion is not excluded. No v sin i measurement found.",
+  "hip": 113288,
+  "designation": "HR 8726 (V424 Lac)"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id * 9 Cas = HD 225180 = HR 9100 = HIP 330 = Gaia DR3 429929219935781248 (component A of WDS J00042+6217).",
+  "spectral_type": "A1 II-III (Gray & Garrison 1987)",
+  "v_mag": 5.88,
+  "parallax_mas": 1.3781,
+  "parallax_err_mas": 0.0237,
+  "parallax_source": "Gaia DR3 (RUWE 0.78)",
+  "distance_ly": 2366.7,
+  "distance_ly_err": 41,
+  "distance_ly_low": 2327,
+  "distance_ly_high": 2408,
+  "distance_method": "parallax (Gaia DR3, 1.7% error, RUWE 0.78)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": null,
+  "light_left_year": -340,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=429929219935781248"
+   ],
+   "spectral_type": [
+    "https://ui.adsabs.harvard.edu/abs/1987ApJS...65..581G",
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=9+Cas"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Newly researched: the card previously fell back to the AT-HYG distance and the HYG type A1 III. The light left about 340 BC. No v sin i entered (only line-width values: Abt & Morrell 1995: 25; Royer et al. 2002: 33).",
+  "hip": 330,
+  "designation": "9 Cas"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id HD 3283 = HR 146 = HIP 2876 = Gaia DR3 425588485465026048.",
+  "spectral_type": "A3 Ib (Humphreys 1970; A3 III in Abt & Morrell 1995)",
+  "v_mag": 5.79,
+  "parallax_mas": 1.0737,
+  "parallax_err_mas": 0.0295,
+  "parallax_source": "Gaia DR3 (RUWE 1.04)",
+  "distance_ly": 3037.7,
+  "distance_ly_err": 83,
+  "distance_ly_low": 2956,
+  "distance_ly_high": 3124,
+  "distance_method": "parallax (Gaia DR3, 2.7% error, RUWE 1.04)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": null,
+  "light_left_year": -1011,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=425588485465026048"
+   ],
+   "spectral_type": [
+    "https://ui.adsabs.harvard.edu/abs/1970AJ.....75..602H",
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD+3283"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Newly researched. Published types disagree: A3 Ib (Humphreys 1970; Luminous Stars catalogue) and A3 III / A4 III (Abt & Morrell 1995; Cowley et al. 1969). At the Gaia distance (931 pc) V = 5.79 means M_V of about -4 before extinction, far brighter than an A3 giant (about +1), so the supergiant type is adopted. No v sin i entered (line-width values 100-112 km/s from Abt & Morrell 1995 and Royer et al. 2002 are not separated from macroturbulence).",
+  "hip": 2876,
+  "designation": "HR 146"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id HD 4817 = HR 237 = HIP 3988 = Gaia DR3 427499264872921472 (SIMBAD type: double star).",
+  "spectral_type": "K2.5 Ib-II (Keenan & McNeil 1989: K2.5 Ib-II CN-1)",
+  "v_mag": 6.18,
+  "parallax_mas": 0.9903,
+  "parallax_err_mas": 0.0386,
+  "parallax_source": "Gaia DR3 (RUWE 0.94)",
+  "distance_ly": 3293.5,
+  "distance_ly_err": 128,
+  "distance_ly_low": 3170,
+  "distance_ly_high": 3427,
+  "distance_method": "parallax (Gaia DR3, 3.9% error, RUWE 0.94)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": null,
+  "light_left_year": -1267,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=427499264872921472"
+   ],
+   "spectral_type": [
+    "https://ui.adsabs.harvard.edu/abs/1989ApJS...71..245K",
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD+4817"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Newly researched: the card previously fell back to the AT-HYG distance and the HYG type K5 Ib. No v sin i entered.",
+  "hip": 3988,
+  "designation": "HR 237"
+ },
+ {
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror): main id HD 11092 = HIP 8626 = Gaia DR3 518229693090250368 (component A of WDS J01513+6451).",
+  "spectral_type": "K4 Ib-IIa (Keenan & McNeil 1989)",
+  "v_mag": 6.57,
+  "parallax_mas": 1.0324,
+  "parallax_err_mas": 0.0595,
+  "parallax_source": "Gaia DR3 (RUWE 0.79)",
+  "distance_ly": 3159.2,
+  "distance_ly_err": 182,
+  "distance_ly_low": 2987,
+  "distance_ly_high": 3352,
+  "distance_method": "parallax (Gaia DR3, 5.8% error, RUWE 0.79)",
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": null,
+  "light_left_year": -1132,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&Source=518229693090250368"
+   ],
+   "spectral_type": [
+    "https://ui.adsabs.harvard.edu/abs/1989ApJS...71..245K",
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HD+11092"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  },
+  "caveats": "Newly researched: the card previously fell back to the AT-HYG distance and the HYG type \"K5 Ia0-a\" (a hypergiant class not supported by any published type; Keenan & McNeil 1989 give K4 Ib-IIa, older sources K5 Iab-b). No v sin i entered.",
+  "hip": 8626,
+  "designation": "HIP 8626 (HD 11092)"
+ }
+]

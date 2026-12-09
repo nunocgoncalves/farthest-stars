@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cassiopeia to Andromeda · Observable Universe</title>
-<meta name="description" content="A wide field of the northern sky at 17 mm, from Polaris to the Andromeda and Triangulum galaxies, stacked from 23 ten-second exposures. Zoom in and find 36 marked objects.">
+<meta name="description" content="A wide field of the northern sky at 17 mm, from Polaris to the Andromeda and Triangulum galaxies, stacked from 23 ten-second exposures. Zoom in and find 37 marked objects.">
 <meta name="theme-color" content="#0b0b0c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Cpath d='M16 4v8M16 20v8M4 16h8M20 16h8' stroke='%23e9e6df' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <meta property="og:type" content="article">
@@ -82,6 +82,31 @@
           <thead><tr><th scope="col">Object</th><th scope="col" class="wide">Designation</th><th scope="col">Type</th><th scope="col">Distance</th><th scope="col" class="wide">RA</th><th scope="col" class="wide">Dec</th></tr></thead>
           <tbody></tbody>
         </table>
+      </div>
+    </section>
+
+    <section class="row" id="checked">
+      <div class="side">
+        <h2>Every star, checked</h2>
+        <p>Press Stars on the photograph to show them. Select one to see how it was checked.</p>
+      </div>
+      <div class="main notes">
+        <div>
+          <p>Every star in the Tycho-2 and Hipparcos catalogues down to magnitude 9 that falls in this frame was looked for in the picture: <b data-summary="measured">10,289</b> stars. <b data-summary="passed">6,091</b> of them pass every check. <b data-summary="shown">5,868</b> of those are shown. The other <b data-summary="left_out">223</b> are mostly in the far corners, where this page’s plate solution would draw them more than 6 pixels from the star.</p>
+          <p class="dim">A star passes when there is a point of light within 2 pixels of where the star was that night: its catalogue position, moved on by its own motion through space. The light must be at least 8 times the noise around it, as bright and as blue or red as the catalogue says within the spread of all the other stars, and without another catalogued star close enough to be mistaken for it.</p>
+          <p class="dim">The same checks were run on <b data-summary="decoys">49,287</b> catalogue stars moved 25 to 40 pixels to places they are not. <b data-summary="decoy_pass_rate">0.62%</b> of those passed, and <b data-summary="decoys_passed_near_star">306</b> of those <b data-summary="decoys_passed">307</b> landed on another catalogued star, usually one too faint to be looked for. Of the <b data-summary="decoys_far">9,813</b> decoys more than 6 pixels from every catalogued star, <b data-summary="decoys_far_passed">0</b> passed.</p>
+          <p class="dim">Stars move, and the picture shows them where they are now. Groombridge 34, a pair of red dwarfs 11.6 light-years away, has crossed <b data-summary="pm:Groombridge 34 A:shift">1.63</b> pixels of this picture since 2000. Its light is <b data-summary="pm:Groombridge 34 A:d2026">0.26</b> pixels from where it was on the night and <b data-summary="pm:Groombridge 34 A:d2000">1.65</b> from where it was in 2000. μ Cassiopeiae agrees: <b data-summary="pm:μ Cas:d2026">0.18</b> against <b data-summary="pm:μ Cas:d2000">1.88</b>.</p>
+        </div>
+        <dl class="spec">
+          <div><dt>Looked for</dt><dd><span data-summary="measured">10,289</span> stars</dd></div>
+          <div><dt>Passed</dt><dd><span data-summary="passed">6,091</span> stars</dd></div>
+          <div><dt>Shown</dt><dd><span data-summary="shown">5,868</span> stars</dd></div>
+          <div><dt>Lens model</dt><dd>Fitted to <span data-summary="anchors">14,351</span> stars</dd></div>
+          <div><dt>Its accuracy</dt><dd>Stars left out of the fit land within <span data-summary="held_out_median_px">0.38</span> px (half of them) and <span data-summary="held_out_p95_px">1.1</span> px (95%)</dd></div>
+          <div><dt>Decoys passed</dt><dd><span data-summary="decoy_pass_rate">0.62%</span></dd></div>
+          <div><dt>Dots</dt><dd>Placed by this page’s plate solution, like the markers: half within <span data-summary="site_solution_median_px">1.71</span> px of the star measured</dd></div>
+          <div><dt>Method</dt><dd><a href="https://github.com/nunocgoncalves/observable-universe/tree/main/analysis">analysis/</a> in the source</dd></div>
+        </dl>
       </div>
     </section>
 

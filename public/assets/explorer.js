@@ -1,11 +1,13 @@
-// A photograph's page: the zoomable picture with its markers, the table of objects, and the single-frame comparison.
-// The page names its photograph with <body data-photo="…">; everything else comes from catalog.js.
+// A photograph's page: the zoomable picture with its markers, the table of objects, the layer of checked stars,
+// and the single-frame comparison. The page names its photograph with <body data-photo="…">; everything else comes
+// from catalog.js, and the checked stars from stars/<slug>.json.
 import { lines, locate, objects as O, photos } from './catalog.js';
-import { degPerPixel, inFrame, toSky } from './wcs.js';
+import { degPerPixel, inFrame, toPicture, toSky } from './wcs.js';
 
 const slug = document.body.dataset.photo, im = photos[slug], sol = im.solution, aspect = sol.w / sol.h;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = (sel, el = document) => el.querySelector(sel);
+const esc = text => String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 // Sky coordinates to the nearest minute.
 const sexagesimal = (minutes, unit, minute) => `${Math.floor(minutes / 60)}${unit} ${String(minutes % 60).padStart(2, '0')}${minute}`;
@@ -32,6 +34,7 @@ root.innerHTML = `
       <div class="hud hud-top">
         <button class="btn" id="t-labels" aria-pressed="true">Labels</button>
         <button class="btn" id="t-lines" aria-pressed="true">Lines</button>
+        <button class="btn" id="t-stars" aria-pressed="false">Stars</button>
         <button class="btn tour" id="t-tour" aria-pressed="false">Tour</button>
       </div>
       <p class="hint">Drag to look around · click, then scroll to zoom · select a marker</p>
@@ -82,6 +85,7 @@ function apply() {
   spotsEl.querySelectorAll('.spot').forEach(d => d.classList.toggle('quiet', rel < (im.minz[d.dataset.id] || 0)));
   const px = 0.52 / degPerPixel(sol) * Wb / sol.w * s; // the Moon is about 0.52° wide
   moon.style.width = moon.style.height = Math.max(3, Math.min(60, px)) + 'px';
+  drawStars();
 }
 function zoomAt(f, cx, cy) {
   const ns = Math.min(maxS, Math.max(minS, s * f)), k = ns / s;
@@ -170,7 +174,7 @@ function renderCard(id) {
   cardIn.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { stopTour(); select(b.dataset.go, true); }));
 }
 function select(id, fly) {
-  selected = id;
+  selected = id; picked = null; drawStars();
   spotsEl.querySelectorAll('.spot').forEach(d => d.classList.toggle('on', d.dataset.id === id));
   tbody.querySelectorAll('tr').forEach(tr => tr.classList.toggle('on', tr.dataset.id === id));
   card.hidden = !id;
@@ -279,6 +283,100 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && wrap.classList.cont
 $('.card-close', root).onclick = () => { stopTour(); select(null); };
 const toggle = (btn, cls) => { btn.onclick = () => { const on = btn.getAttribute('aria-pressed') !== 'true'; btn.setAttribute('aria-pressed', on); stage.classList.toggle(cls, !on); }; };
 toggle($('#t-labels'), 'no-labels'); toggle($('#t-lines'), 'no-lines');
+
+/* ---------- every checked star ---------- */
+// Off until asked for, and fetched on first use. Each star is placed from its sky position with this photograph's plate
+// solution, the same way as a marker, so stars and markers cannot disagree. analysis/ measured every one in the picture.
+const starsBtn = $('#t-stars'), dots = document.createElement('canvas'), ctx = dots.getContext('2d');
+dots.className = 'dots'; dots.hidden = true; dots.setAttribute('aria-hidden', 'true');
+stage.insertBefore(dots, $('.hud-top', root));
+let field = null, fieldAt = null, mags = null, picked = null, downAt = null;
+const STAR_COLOURS = [[0, '#a9c3ff'], [0.3, '#dbe5ff'], [0.6, '#fff6e6'], [1.0, '#ffdca6'], [1.4, '#ffbf80'], [9, '#ff9f6b']]; // by B−V, blue to red
+async function loadStars() {
+  if (field) return;
+  const res = await fetch(`/assets/stars/${slug}.json`);
+  if (!res.ok) throw new Error(`${res.status} ${res.url}`);
+  field = await res.json();
+  field.c = Object.fromEntries(field.cols.map((name, i) => [name, i]));
+  fieldAt = field.rows.map(r => toPicture(sol, r[field.c.ra], r[field.c.dec]));
+  mags = field.rows.map(r => r[field.c.v]).sort((a, b) => a - b);
+}
+const starsOn = () => !dots.hidden && !!fieldAt;
+// The faintest star drawn: about one star for every 2,000 square pixels of screen in the opening view, and more as the view
+// zooms in, so the photo stays visible under them. Every star shows from about three times the opening zoom.
+function starLimit() {
+  const r = stage.getBoundingClientRect(), k = Math.round(r.width * r.height / 2000 * (s / coverS) ** 2);
+  return k >= mags.length ? Infinity : mags[k];
+}
+function drawStars() {
+  if (!starsOn()) return;
+  const r = stage.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1), w = Math.round(r.width * dpr), h = Math.round(r.height * dpr);
+  if (dots.width !== w || dots.height !== h) { dots.width = w; dots.height = h; }
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, r.width, r.height);
+  const grow = Math.min(1.8, Math.max(1, Math.sqrt(s / coverS))), paths = STAR_COLOURS.map(() => new Path2D()), { v, bv } = field.c, lim = starLimit();
+  fieldAt.forEach(([fx, fy], i) => {
+    const x = tx + fx * Wb * s, y = ty + fy * Hb * s, row = field.rows[i];
+    if (row[v] > lim || x < -8 || y < -8 || x > r.width + 8 || y > r.height + 8) return;
+    const rad = Math.max(2.2, Math.min(6, 6.5 - 0.5 * row[v])) * grow;
+    const k = STAR_COLOURS.findIndex(([edge]) => (row[bv] ?? 0.6) < edge);
+    paths[k].moveTo(x + rad, y); paths[k].arc(x, y, rad, 0, 2 * Math.PI);
+  });
+  ctx.lineWidth = 2.6; ctx.strokeStyle = 'rgba(0, 0, 0, 0.55)'; paths.forEach(p => ctx.stroke(p));
+  ctx.lineWidth = 1.1; paths.forEach((p, k) => { ctx.strokeStyle = STAR_COLOURS[k][1]; ctx.stroke(p); });
+  if (picked != null) {
+    const [fx, fy] = fieldAt[picked], x = tx + fx * Wb * s, y = ty + fy * Hb * s;
+    ctx.lineWidth = 2; ctx.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--red'); ctx.beginPath(); ctx.arc(x, y, 9, 0, 2 * Math.PI); ctx.stroke();
+  }
+}
+function flash(text, ms = 2600) { hint.textContent = text; hint.classList.remove('gone'); clearTimeout(hint._t); hint._t = setTimeout(hideHint, ms); }
+starsBtn.onclick = async () => {
+  const on = starsBtn.getAttribute('aria-pressed') !== 'true';
+  starsBtn.setAttribute('aria-pressed', String(on));
+  if (!on) { dots.hidden = true; if (picked != null) select(null); return; }
+  try { await loadStars(); } catch (e) { starsBtn.setAttribute('aria-pressed', 'false'); flash('The stars could not be loaded'); return; }
+  if (starsBtn.getAttribute('aria-pressed') !== 'true') return; // turned off again while loading
+  dots.hidden = false; drawStars();
+  flash(`${field.rows.length.toLocaleString('en-US')} checked stars · zoom in for fainter ones`);
+};
+// A tap on the photo, not a drag, picks the nearest checked star within reach of the finger or pointer.
+stage.addEventListener('pointerdown', e => { downAt = { x: e.clientX, y: e.clientY }; });
+stage.addEventListener('click', e => {
+  if (!starsOn() || e.target.closest('button') || !downAt || Math.hypot(e.clientX - downAt.x, e.clientY - downAt.y) > 6) return;
+  const r = stage.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+  let best = -1, bestD = matchMedia('(pointer: coarse)').matches ? 22 : 14;
+  const lim = starLimit(), { v } = field.c;
+  fieldAt.forEach(([fx, fy], i) => {
+    const d = Math.hypot(tx + fx * Wb * s - px, ty + fy * Hb * s - py);
+    if (d < bestD && field.rows[i][v] <= lim) { bestD = d; best = i; }
+  });
+  if (best >= 0) showStar(best);
+});
+function distanceText(row) {
+  const d = row[field.c.dist_ly], src = { G: 'Gaia', H: 'Hipparcos' }[row[field.c.dist_src]];
+  if (d == null) return 'Not well measured';
+  const shown = d >= 100 ? Math.round(d).toLocaleString('en-US') : d.toFixed(1);
+  return `${d >= 1000 ? '~' : ''}${shown} light-years${src ? ` <span class="dim">(${src} parallax)</span>` : ''}`;
+}
+function showStar(i) {
+  stopTour(); select(null);
+  const row = field.rows[i], c = field.c, info = field.researched[i];
+  const name = info ? info.name : row[c.name];
+  const kind = (info ? info.kind : [row[c.designation], field.kinds[row[c.kind]]].filter(Boolean).join(' · ')).replace(`${name} · `, ''); // the name once, not twice
+  const site = (u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } });
+  cardIn.innerHTML = `
+    <p class="kind">${esc(kind)}</p>
+    <h2>${esc(name)}</h2>
+    <dl class="spec">
+      <div><dt>Distance</dt><dd>${info ? esc(info.distLabel) : distanceText(row)}</dd></div>
+      <div><dt>Brightness</dt><dd>Magnitude ${row[c.v].toFixed(1)}${row[c.spectral_type] ? ` · ${esc(row[c.spectral_type])}` : ''}</dd></div>
+      <div><dt>Position</dt><dd>RA ${fmtRA(row[c.ra])} · Dec ${fmtDec(row[c.dec])}</dd></div>
+      ${info ? info.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('') : ''}
+      <div><dt>Checked</dt><dd>Found ${row[c.offset_px].toFixed(1)} px from its catalogue position, ${row[c.snr]} times brighter than the noise, with the brightness and colour the catalogue gives it</dd></div>
+    </dl>
+    ${info?.fact ? `<p class="fact">${esc(info.fact)}</p>` : ''}${info?.left ? `<p class="fact">${esc(info.left)}</p>` : ''}
+    ${info?.sources?.length ? `<p class="sources">Sources: ${info.sources.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(site(u))}</a>`).join(', ')}</p>` : ''}`;
+  card.hidden = false; hint.classList.add('gone'); picked = i; drawStars();
+}
 
 /* tour */
 let touring = false, tourRaf = null;

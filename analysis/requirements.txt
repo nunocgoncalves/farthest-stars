@@ -1,0 +1,6 @@
+numpy
+scipy
+pillow
+astropy
+lsdb    # only for ./run.sh gaia
+s3fs    # only for ./run.sh gaia

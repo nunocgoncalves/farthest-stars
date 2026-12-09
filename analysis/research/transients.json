@@ -1,0 +1,2912 @@
+{
+ "source": "Gaia DR3 gaia_source, HATS copy at s3://stpubdata/gaia/gaia_dr3/public/hats (STScI)",
+ "limits_v": {
+  "tele": 12.0,
+  "wide": 11.0
+ },
+ "tele": {
+  "searched_to_v": 12.0,
+  "candidates": 2383,
+  "explained_by_gaia": 2380,
+  "named_variables": [
+   {
+    "ra": 5.32924,
+    "dec": 59.14931,
+    "v_est": 11.4,
+    "gaia": {
+     "source_id": 428237896170920576,
+     "g": 12.56,
+     "bp_rp": 1.09,
+     "sep_px": 1.23,
+     "variable": true,
+     "gcvs": {
+      "name": "BH Cas",
+      "type": "EW",
+      "range": "12.58-13.2",
+      "band": "V",
+      "period_days": "0.405895"
+     }
+    }
+   },
+   {
+    "ra": 15.64688,
+    "dec": 71.83622,
+    "v_est": 11.23,
+    "gaia": {
+     "source_id": 533647045129268608,
+     "g": 9.92,
+     "bp_rp": 2.86,
+     "sep_px": 0.68,
+     "variable": true,
+     "gcvs": {
+      "name": "AC Cas",
+      "type": "SR",
+      "range": "11.0-12.0",
+      "band": "V",
+      "period_days": "161."
+     }
+    }
+   },
+   {
+    "ra": 4.20329,
+    "dec": 55.08304,
+    "v_est": 11.64,
+    "gaia": {
+     "source_id": 419910573056830208,
+     "g": 12.6,
+     "bp_rp": 0.96,
+     "sep_px": 0.37,
+     "variable": true,
+     "gcvs": {
+      "name": "MW Cas",
+      "type": "EW",
+      "range": "12.0-12.3",
+      "band": "*",
+      "period_days": "0.4808683"
+     }
+    }
+   },
+   {
+    "ra": 16.14277,
+    "dec": 71.03822,
+    "v_est": 11.42,
+    "gaia": {
+     "source_id": 533458272721965568,
+     "g": 11.51,
+     "bp_rp": 4.4,
+     "sep_px": 0.24,
+     "variable": true,
+     "gcvs": {
+      "name": "AD Cas",
+      "type": "M",
+      "range": "11.0-18.",
+      "band": "V",
+      "period_days": "146.4"
+     }
+    }
+   },
+   {
+    "ra": 5.66245,
+    "dec": 57.44019,
+    "v_est": 11.59,
+    "gaia": {
+     "source_id": 421981365769181056,
+     "g": 11.16,
+     "bp_rp": 3.54,
+     "sep_px": 0.99,
+     "variable": true,
+     "gcvs": {
+      "name": "V409 Cas",
+      "type": "M",
+      "range": "14.5-17.",
+      "band": "p",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 9.32401,
+    "dec": 58.77312,
+    "v_est": 11.64,
+    "gaia": {
+     "source_id": 425385831727219328,
+     "g": 9.34,
+     "bp_rp": 3.9,
+     "sep_px": 0.59,
+     "variable": true,
+     "gcvs": {
+      "name": "NW Cas",
+      "type": "LB",
+      "range": "13.1-14.8",
+      "band": "B",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 13.40985,
+    "dec": 63.34209,
+    "v_est": 11.46,
+    "gaia": {
+     "source_id": 523758930909656704,
+     "g": 9.79,
+     "bp_rp": 3.19,
+     "sep_px": 0.21,
+     "variable": true,
+     "gcvs": {
+      "name": "OV Cas",
+      "type": "SR",
+      "range": "10.9-12.7",
+      "band": "V",
+      "period_days": "337.5"
+     }
+    }
+   },
+   {
+    "ra": 14.79013,
+    "dec": 63.81452,
+    "v_est": 11.81,
+    "gaia": {
+     "source_id": 524120429712680576,
+     "g": 10.33,
+     "bp_rp": 3.83,
+     "sep_px": 0.26,
+     "variable": true,
+     "gcvs": {
+      "name": "V884 Cas",
+      "type": "LB:",
+      "range": "10.9-13.2",
+      "band": "V",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 18.8017,
+    "dec": 66.66508,
+    "v_est": 11.44,
+    "gaia": {
+     "source_id": 525582088681039488,
+     "g": 8.06,
+     "bp_rp": 5.36,
+     "sep_px": 0.23,
+     "variable": true,
+     "gcvs": {
+      "name": "V894 Cas",
+      "type": "SR:",
+      "range": "11.6-12.6",
+      "band": "V",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 11.72084,
+    "dec": 56.66701,
+    "v_est": 11.32,
+    "gaia": {
+     "source_id": 424514949799456896,
+     "g": 10.51,
+     "bp_rp": 2.74,
+     "sep_px": 0.45,
+     "variable": true,
+     "gcvs": {
+      "name": "GW Cas",
+      "type": "LB",
+      "range": "14.0-15.1",
+      "band": "p",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 15.68446,
+    "dec": 61.86144,
+    "v_est": 11.16,
+    "gaia": {
+     "source_id": 522753393163281536,
+     "g": 9.15,
+     "bp_rp": 3.54,
+     "sep_px": 0.33,
+     "variable": true,
+     "gcvs": {
+      "name": "HO Cas",
+      "type": "LB",
+      "range": "13.4-14.0",
+      "band": "p",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 23.72751,
+    "dec": 67.6344,
+    "v_est": 11.52,
+    "gaia": {
+     "source_id": 519591781834717184,
+     "g": 11.54,
+     "bp_rp": 1.07,
+     "sep_px": 0.72,
+     "variable": true,
+     "gcvs": {
+      "name": "V1137 Cas",
+      "type": "EA",
+      "range": "11.85-12.39",
+      "band": "*",
+      "period_days": "4.159001"
+     }
+    }
+   },
+   {
+    "ra": 12.0438,
+    "dec": 53.56806,
+    "v_est": 11.07,
+    "gaia": {
+     "source_id": 417063628211581440,
+     "g": 8.88,
+     "bp_rp": 5.46,
+     "sep_px": 0.38,
+     "variable": true,
+     "gcvs": {
+      "name": "V414 Cas",
+      "type": "M",
+      "range": "14.4-17.0",
+      "band": "p",
+      "period_days": "390."
+     }
+    }
+   },
+   {
+    "ra": 17.10645,
+    "dec": 58.73733,
+    "v_est": 11.96,
+    "gaia": {
+     "source_id": 413765333853629184,
+     "g": 11.6,
+     "bp_rp": 0.77,
+     "sep_px": 0.15,
+     "variable": true,
+     "gcvs": {
+      "name": "V366 Cas",
+      "type": "EW",
+      "range": "12.0-12.7",
+      "band": "p",
+      "period_days": "0.7292993"
+     }
+    }
+   },
+   {
+    "ra": 13.87431,
+    "dec": 53.87242,
+    "v_est": 10.43,
+    "gaia": {
+     "source_id": 417262468018321280,
+     "g": 9.9,
+     "bp_rp": 5.35,
+     "sep_px": 0.06,
+     "variable": true,
+     "gcvs": {
+      "name": "HI Cas",
+      "type": "M",
+      "range": "10.6-15.0",
+      "band": "V",
+      "period_days": "296.4"
+     }
+    }
+   },
+   {
+    "ra": 27.54612,
+    "dec": 66.22811,
+    "v_est": 11.21,
+    "gaia": {
+     "source_id": 519217810439616896,
+     "g": 9.16,
+     "bp_rp": 3.63,
+     "sep_px": 0.23,
+     "variable": false,
+     "gcvs": {
+      "name": "V922 Cas",
+      "type": "SR:",
+      "range": "10.8-11.6",
+      "band": "V",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 25.34334,
+    "dec": 63.60792,
+    "v_est": 11.38,
+    "gaia": {
+     "source_id": 512104623047913472,
+     "g": 9.38,
+     "bp_rp": 4.5,
+     "sep_px": 1.72,
+     "variable": true,
+     "gcvs": {
+      "name": "V914 Cas",
+      "type": "LB:",
+      "range": "9.4-9.7",
+      "band": "*",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 25.66628,
+    "dec": 63.60852,
+    "v_est": 11.89,
+    "gaia": {
+     "source_id": 512102424024656640,
+     "g": 10.55,
+     "bp_rp": 3.15,
+     "sep_px": 0.65,
+     "variable": true,
+     "gcvs": {
+      "name": "V915 Cas",
+      "type": "SR",
+      "range": "10.8-11.3",
+      "band": "*",
+      "period_days": "165."
+     }
+    }
+   },
+   {
+    "ra": 26.44737,
+    "dec": 61.156,
+    "v_est": 10.38,
+    "gaia": {
+     "source_id": 511240166392491008,
+     "g": 11.88,
+     "bp_rp": 0.73,
+     "sep_px": 0.44,
+     "variable": false,
+     "gcvs": {
+      "name": "V975 Cas",
+      "type": "BE",
+      "range": "12.68-0.10",
+      "band": "V",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 29.18922,
+    "dec": 59.31065,
+    "v_est": 11.7,
+    "gaia": {
+     "source_id": 506350260226036864,
+     "g": 10.55,
+     "bp_rp": 3.02,
+     "sep_px": 0.34,
+     "variable": true,
+     "gcvs": {
+      "name": "V481 Cas",
+      "type": "SRB",
+      "range": "15.5-17.5",
+      "band": "p",
+      "period_days": "160."
+     }
+    }
+   },
+   {
+    "ra": 27.26617,
+    "dec": 56.27284,
+    "v_est": 11.33,
+    "gaia": {
+     "source_id": 505543802802846976,
+     "g": 11.89,
+     "bp_rp": 0.62,
+     "sep_px": 0.39,
+     "variable": true,
+     "gcvs": {
+      "name": "GH Cas",
+      "type": "EA",
+      "range": "12.3-15.8",
+      "band": "p",
+      "period_days": "3.358389"
+     }
+    }
+   },
+   {
+    "ra": 30.42949,
+    "dec": 57.83773,
+    "v_est": 11.91,
+    "gaia": {
+     "source_id": 505415812780788608,
+     "g": 9.79,
+     "bp_rp": 3.45,
+     "sep_px": 0.31,
+     "variable": true,
+     "gcvs": {
+      "name": "BT Per",
+      "type": "LB",
+      "range": "14.8-16.1",
+      "band": "p",
+      "period_days": null
+     }
+    }
+   }
+  ],
+  "bright_unlisted": [],
+  "gaia_variables": [
+   {
+    "ra": 9.09467,
+    "dec": 67.93423,
+    "v_est": 11.6,
+    "gaia": {
+     "source_id": 529407255273110400,
+     "g": 11.93,
+     "bp_rp": 1.34,
+     "sep_px": 0.96,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 7.38851,
+    "dec": 64.97754,
+    "v_est": 11.85,
+    "gaia": {
+     "source_id": 527252766539496448,
+     "g": 10.99,
+     "bp_rp": 3.94,
+     "sep_px": 0.42,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 8.08442,
+    "dec": 65.7221,
+    "v_est": 11.45,
+    "gaia": {
+     "source_id": 527390549088293760,
+     "g": 11.49,
+     "bp_rp": 1.65,
+     "sep_px": 0.17,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 5.32924,
+    "dec": 59.14931,
+    "v_est": 11.4,
+    "gaia": {
+     "source_id": 428237896170920576,
+     "g": 12.56,
+     "bp_rp": 1.09,
+     "sep_px": 1.23,
+     "variable": true,
+     "gcvs": {
+      "name": "BH Cas",
+      "type": "EW",
+      "range": "12.58-13.2",
+      "band": "V",
+      "period_days": "0.405895"
+     }
+    }
+   },
+   {
+    "ra": 4.76239,
+    "dec": 57.7297,
+    "v_est": 10.98,
+    "gaia": {
+     "source_id": 422044961351103232,
+     "g": 9.96,
+     "bp_rp": 4.63,
+     "sep_px": 0.28,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 15.64688,
+    "dec": 71.83622,
+    "v_est": 11.23,
+    "gaia": {
+     "source_id": 533647045129268608,
+     "g": 9.92,
+     "bp_rp": 2.86,
+     "sep_px": 0.68,
+     "variable": true,
+     "gcvs": {
+      "name": "AC Cas",
+      "type": "SR",
+      "range": "11.0-12.0",
+      "band": "V",
+      "period_days": "161."
+     }
+    }
+   },
+   {
+    "ra": 7.11752,
+    "dec": 61.7126,
+    "v_est": 11.36,
+    "gaia": {
+     "source_id": 430225362221123072,
+     "g": 11.89,
+     "bp_rp": 0.58,
+     "sep_px": 0.71,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 4.20329,
+    "dec": 55.08304,
+    "v_est": 11.64,
+    "gaia": {
+     "source_id": 419910573056830208,
+     "g": 12.6,
+     "bp_rp": 0.96,
+     "sep_px": 0.37,
+     "variable": true,
+     "gcvs": {
+      "name": "MW Cas",
+      "type": "EW",
+      "range": "12.0-12.3",
+      "band": "*",
+      "period_days": "0.4808683"
+     }
+    }
+   },
+   {
+    "ra": 16.14277,
+    "dec": 71.03822,
+    "v_est": 11.42,
+    "gaia": {
+     "source_id": 533458272721965568,
+     "g": 11.51,
+     "bp_rp": 4.4,
+     "sep_px": 0.24,
+     "variable": true,
+     "gcvs": {
+      "name": "AD Cas",
+      "type": "M",
+      "range": "11.0-18.",
+      "band": "V",
+      "period_days": "146.4"
+     }
+    }
+   },
+   {
+    "ra": 5.66245,
+    "dec": 57.44019,
+    "v_est": 11.59,
+    "gaia": {
+     "source_id": 421981365769181056,
+     "g": 11.16,
+     "bp_rp": 3.54,
+     "sep_px": 0.99,
+     "variable": true,
+     "gcvs": {
+      "name": "V409 Cas",
+      "type": "M",
+      "range": "14.5-17.",
+      "band": "p",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 15.13564,
+    "dec": 69.88346,
+    "v_est": 11.51,
+    "gaia": {
+     "source_id": 532997813571694464,
+     "g": 12.26,
+     "bp_rp": 0.84,
+     "sep_px": 0.56,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 11.69367,
+    "dec": 66.61375,
+    "v_est": 11.26,
+    "gaia": {
+     "source_id": 526175618802300928,
+     "g": 11.75,
+     "bp_rp": 0.81,
+     "sep_px": 1.09,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 16.91295,
+    "dec": 70.82642,
+    "v_est": 11.72,
+    "gaia": {
+     "source_id": 533440401362059904,
+     "g": 11.38,
+     "bp_rp": 0.69,
+     "sep_px": 0.15,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 15.48594,
+    "dec": 69.66221,
+    "v_est": 11.81,
+    "gaia": {
+     "source_id": 532979293672722048,
+     "g": 12.18,
+     "bp_rp": 0.94,
+     "sep_px": 0.53,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 6.68284,
+    "dec": 58.03566,
+    "v_est": 11.51,
+    "gaia": {
+     "source_id": 427930342151094912,
+     "g": 11.83,
+     "bp_rp": 1.04,
+     "sep_px": 0.72,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 14.608,
+    "dec": 68.48849,
+    "v_est": 11.43,
+    "gaia": {
+     "source_id": 526797981042173312,
+     "g": 9.98,
+     "bp_rp": 3.94,
+     "sep_px": 0.82,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 8.59128,
+    "dec": 61.1365,
+    "v_est": 10.79,
+    "gaia": {
+     "source_id": 430148843075821568,
+     "g": 12.24,
+     "bp_rp": 0.73,
+     "sep_px": 1.78,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 11.05741,
+    "dec": 64.43099,
+    "v_est": 11.11,
+    "gaia": {
+     "source_id": 524077544456665216,
+     "g": 12.32,
+     "bp_rp": 0.83,
+     "sep_px": 1.02,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 11.62286,
+    "dec": 64.42768,
+    "v_est": 11.88,
+    "gaia": {
+     "source_id": 524080228822496000,
+     "g": 12.12,
+     "bp_rp": 0.84,
+     "sep_px": 0.3,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 21.16499,
+    "dec": 71.85199,
+    "v_est": 11.94,
+    "gaia": {
+     "source_id": 534948523298707072,
+     "g": 11.91,
+     "bp_rp": 0.52,
+     "sep_px": 0.53,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 13.46908,
+    "dec": 65.87023,
+    "v_est": 11.6,
+    "gaia": {
+     "source_id": 526080309189968128,
+     "g": 11.39,
+     "bp_rp": 1.06,
+     "sep_px": 0.52,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 6.74522,
+    "dec": 54.96452,
+    "v_est": 11.51,
+    "gaia": {
+     "source_id": 421119417371290880,
+     "g": 10.26,
+     "bp_rp": 3.25,
+     "sep_px": 1.42,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 19.43313,
+    "dec": 70.09376,
+    "v_est": 11.37,
+    "gaia": {
+     "source_id": 533162057422137216,
+     "g": 12.91,
+     "bp_rp": 0.72,
+     "sep_px": 0.89,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 15.44042,
+    "dec": 66.91623,
+    "v_est": 11.43,
+    "gaia": {
+     "source_id": 526430022605145728,
+     "g": 11.98,
+     "bp_rp": 0.81,
+     "sep_px": 0.49,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 13.83741,
+    "dec": 65.30962,
+    "v_est": 11.79,
+    "gaia": {
+     "source_id": 524373862841085312,
+     "g": 12.35,
+     "bp_rp": 0.62,
+     "sep_px": 0.56,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 10.47502,
+    "dec": 60.94097,
+    "v_est": 11.63,
+    "gaia": {
+     "source_id": 427163535870861056,
+     "g": 11.99,
+     "bp_rp": 0.87,
+     "sep_px": 0.99,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 7.39417,
+    "dec": 55.32151,
+    "v_est": 11.08,
+    "gaia": {
+     "source_id": 421232697128499328,
+     "g": 12.29,
+     "bp_rp": 0.67,
+     "sep_px": 0.57,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 17.22453,
+    "dec": 68.30678,
+    "v_est": 11.61,
+    "gaia": {
+     "source_id": 532571855899036032,
+     "g": 12.09,
+     "bp_rp": 1.05,
+     "sep_px": 0.2,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 9.32401,
+    "dec": 58.77312,
+    "v_est": 11.64,
+    "gaia": {
+     "source_id": 425385831727219328,
+     "g": 9.34,
+     "bp_rp": 3.9,
+     "sep_px": 0.59,
+     "variable": true,
+     "gcvs": {
+      "name": "NW Cas",
+      "type": "LB",
+      "range": "13.1-14.8",
+      "band": "B",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 17.49054,
+    "dec": 68.22048,
+    "v_est": 11.65,
+    "gaia": {
+     "source_id": 532558696119243008,
+     "g": 9.37,
+     "bp_rp": 4.4,
+     "sep_px": 0.48,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 14.9871,
+    "dec": 65.99477,
+    "v_est": 11.56,
+    "gaia": {
+     "source_id": 525911254975072512,
+     "g": 12.01,
+     "bp_rp": 0.87,
+     "sep_px": 0.97,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 9.75546,
+    "dec": 59.12457,
+    "v_est": 11.68,
+    "gaia": {
+     "source_id": 425376176639734912,
+     "g": 11.67,
+     "bp_rp": 0.9,
+     "sep_px": 0.34,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 12.57328,
+    "dec": 62.76496,
+    "v_est": 11.27,
+    "gaia": {
+     "source_id": 523635506423548416,
+     "g": 12.19,
+     "bp_rp": 0.91,
+     "sep_px": 0.83,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 9.83575,
+    "dec": 58.46313,
+    "v_est": 11.94,
+    "gaia": {
+     "source_id": 425327832487185920,
+     "g": 12.61,
+     "bp_rp": 0.83,
+     "sep_px": 1.04,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 13.40985,
+    "dec": 63.34209,
+    "v_est": 11.46,
+    "gaia": {
+     "source_id": 523758930909656704,
+     "g": 9.79,
+     "bp_rp": 3.19,
+     "sep_px": 0.21,
+     "variable": true,
+     "gcvs": {
+      "name": "OV Cas",
+      "type": "SR",
+      "range": "10.9-12.7",
+      "band": "V",
+      "period_days": "337.5"
+     }
+    }
+   },
+   {
+    "ra": 9.28402,
+    "dec": 56.98608,
+    "v_est": 11.66,
+    "gaia": {
+     "source_id": 424767974909995008,
+     "g": 12.25,
+     "bp_rp": 0.83,
+     "sep_px": 0.62,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 18.35811,
+    "dec": 67.79765,
+    "v_est": 11.91,
+    "gaia": {
+     "source_id": 525790725310259584,
+     "g": 8.84,
+     "bp_rp": 4.69,
+     "sep_px": 0.56,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 12.12729,
+    "dec": 61.16453,
+    "v_est": 11.77,
+    "gaia": {
+     "source_id": 427358110767382656,
+     "g": 11.84,
+     "bp_rp": 1.09,
+     "sep_px": 0.27,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 8.52474,
+    "dec": 55.05455,
+    "v_est": 11.5,
+    "gaia": {
+     "source_id": 418212755307300224,
+     "g": 11.68,
+     "bp_rp": 1.22,
+     "sep_px": 0.54,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 14.79013,
+    "dec": 63.81452,
+    "v_est": 11.81,
+    "gaia": {
+     "source_id": 524120429712680576,
+     "g": 10.33,
+     "bp_rp": 3.83,
+     "sep_px": 0.26,
+     "variable": true,
+     "gcvs": {
+      "name": "V884 Cas",
+      "type": "LB:",
+      "range": "10.9-13.2",
+      "band": "V",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 18.8017,
+    "dec": 66.66508,
+    "v_est": 11.44,
+    "gaia": {
+     "source_id": 525582088681039488,
+     "g": 8.06,
+     "bp_rp": 5.36,
+     "sep_px": 0.23,
+     "variable": true,
+     "gcvs": {
+      "name": "V894 Cas",
+      "type": "SR:",
+      "range": "11.6-12.6",
+      "band": "V",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 11.02265,
+    "dec": 57.49379,
+    "v_est": 11.99,
+    "gaia": {
+     "source_id": 424691490133758720,
+     "g": 11.69,
+     "bp_rp": 0.75,
+     "sep_px": 0.97,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 14.67279,
+    "dec": 61.92954,
+    "v_est": 11.8,
+    "gaia": {
+     "source_id": 522789711407384064,
+     "g": 12.1,
+     "bp_rp": 1.3,
+     "sep_px": 0.15,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 20.84111,
+    "dec": 67.29819,
+    "v_est": 11.96,
+    "gaia": {
+     "source_id": 531523029184166144,
+     "g": 11.81,
+     "bp_rp": 0.86,
+     "sep_px": 0.15,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 15.05716,
+    "dec": 61.84151,
+    "v_est": 11.68,
+    "gaia": {
+     "source_id": 522773768488952448,
+     "g": 9.49,
+     "bp_rp": 3.93,
+     "sep_px": 0.3,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 11.72084,
+    "dec": 56.66701,
+    "v_est": 11.32,
+    "gaia": {
+     "source_id": 424514949799456896,
+     "g": 10.51,
+     "bp_rp": 2.74,
+     "sep_px": 0.45,
+     "variable": true,
+     "gcvs": {
+      "name": "GW Cas",
+      "type": "LB",
+      "range": "14.0-15.1",
+      "band": "p",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 18.62191,
+    "dec": 64.89049,
+    "v_est": 11.63,
+    "gaia": {
+     "source_id": 524809686065771904,
+     "g": 12.18,
+     "bp_rp": 1.02,
+     "sep_px": 0.63,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 15.68446,
+    "dec": 61.86144,
+    "v_est": 11.16,
+    "gaia": {
+     "source_id": 522753393163281536,
+     "g": 9.15,
+     "bp_rp": 3.54,
+     "sep_px": 0.33,
+     "variable": true,
+     "gcvs": {
+      "name": "HO Cas",
+      "type": "LB",
+      "range": "13.4-14.0",
+      "band": "p",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 18.49597,
+    "dec": 64.04592,
+    "v_est": 11.97,
+    "gaia": {
+     "source_id": 524757420598144128,
+     "g": 11.96,
+     "bp_rp": 1.15,
+     "sep_px": 1.08,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 13.31226,
+    "dec": 58.10173,
+    "v_est": 11.69,
+    "gaia": {
+     "source_id": 424407232019676160,
+     "g": 11.89,
+     "bp_rp": 0.72,
+     "sep_px": 0.4,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 13.38354,
+    "dec": 57.8147,
+    "v_est": 11.69,
+    "gaia": {
+     "source_id": 424394175313845632,
+     "g": 10.8,
+     "bp_rp": 3.07,
+     "sep_px": 0.67,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 23.72751,
+    "dec": 67.6344,
+    "v_est": 11.52,
+    "gaia": {
+     "source_id": 519591781834717184,
+     "g": 11.54,
+     "bp_rp": 1.07,
+     "sep_px": 0.72,
+     "variable": true,
+     "gcvs": {
+      "name": "V1137 Cas",
+      "type": "EA",
+      "range": "11.85-12.39",
+      "band": "*",
+      "period_days": "4.159001"
+     }
+    }
+   },
+   {
+    "ra": 14.63015,
+    "dec": 58.84313,
+    "v_est": 11.82,
+    "gaia": {
+     "source_id": 425914421942036608,
+     "g": 11.72,
+     "bp_rp": 0.8,
+     "sep_px": 0.49,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 17.16128,
+    "dec": 61.80454,
+    "v_est": 11.48,
+    "gaia": {
+     "source_id": 522634920786667520,
+     "g": 12.64,
+     "bp_rp": 0.42,
+     "sep_px": 1.59,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 18.43629,
+    "dec": 62.961,
+    "v_est": 11.69,
+    "gaia": {
+     "source_id": 523048612026037760,
+     "g": 9.39,
+     "bp_rp": 4.45,
+     "sep_px": 0.23,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 18.47775,
+    "dec": 62.8136,
+    "v_est": 11.05,
+    "gaia": {
+     "source_id": 523040915451905152,
+     "g": 10.67,
+     "bp_rp": 3.39,
+     "sep_px": 1.37,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 22.37243,
+    "dec": 65.75075,
+    "v_est": 11.99,
+    "gaia": {
+     "source_id": 513367480870725632,
+     "g": 11.9,
+     "bp_rp": 0.91,
+     "sep_px": 0.7,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 15.40962,
+    "dec": 58.52301,
+    "v_est": 11.88,
+    "gaia": {
+     "source_id": 425710080273644928,
+     "g": 12.32,
+     "bp_rp": 0.82,
+     "sep_px": 0.86,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 12.0438,
+    "dec": 53.56806,
+    "v_est": 11.07,
+    "gaia": {
+     "source_id": 417063628211581440,
+     "g": 8.88,
+     "bp_rp": 5.46,
+     "sep_px": 0.38,
+     "variable": true,
+     "gcvs": {
+      "name": "V414 Cas",
+      "type": "M",
+      "range": "14.4-17.0",
+      "band": "p",
+      "period_days": "390."
+     }
+    }
+   },
+   {
+    "ra": 23.64945,
+    "dec": 66.26911,
+    "v_est": 11.58,
+    "gaia": {
+     "source_id": 519394694375721728,
+     "g": 12.36,
+     "bp_rp": 1.0,
+     "sep_px": 0.67,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 31.87939,
+    "dec": 70.62267,
+    "v_est": 10.86,
+    "gaia": {
+     "source_id": 521976210233478656,
+     "g": 11.41,
+     "bp_rp": 1.09,
+     "sep_px": 0.52,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 16.37848,
+    "dec": 59.27636,
+    "v_est": 11.86,
+    "gaia": {
+     "source_id": 426176243147167488,
+     "g": 12.29,
+     "bp_rp": 0.78,
+     "sep_px": 0.45,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 14.76131,
+    "dec": 57.1137,
+    "v_est": 11.76,
+    "gaia": {
+     "source_id": 424023674262147072,
+     "g": 12.29,
+     "bp_rp": 0.51,
+     "sep_px": 0.24,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 15.91582,
+    "dec": 58.38549,
+    "v_est": 11.9,
+    "gaia": {
+     "source_id": 425657926495141248,
+     "g": 12.16,
+     "bp_rp": 1.05,
+     "sep_px": 0.73,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 17.10645,
+    "dec": 58.73733,
+    "v_est": 11.96,
+    "gaia": {
+     "source_id": 413765333853629184,
+     "g": 11.6,
+     "bp_rp": 0.77,
+     "sep_px": 0.15,
+     "variable": true,
+     "gcvs": {
+      "name": "V366 Cas",
+      "type": "EW",
+      "range": "12.0-12.7",
+      "band": "p",
+      "period_days": "0.7292993"
+     }
+    }
+   },
+   {
+    "ra": 12.7547,
+    "dec": 52.70627,
+    "v_est": 11.44,
+    "gaia": {
+     "source_id": 416722264211188224,
+     "g": 9.45,
+     "bp_rp": 4.19,
+     "sep_px": 0.21,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 23.03319,
+    "dec": 64.31023,
+    "v_est": 11.71,
+    "gaia": {
+     "source_id": 513130604834254592,
+     "g": 11.24,
+     "bp_rp": 2.81,
+     "sep_px": 0.32,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 13.87431,
+    "dec": 53.87242,
+    "v_est": 10.43,
+    "gaia": {
+     "source_id": 417262468018321280,
+     "g": 9.9,
+     "bp_rp": 5.35,
+     "sep_px": 0.06,
+     "variable": true,
+     "gcvs": {
+      "name": "HI Cas",
+      "type": "M",
+      "range": "10.6-15.0",
+      "band": "V",
+      "period_days": "296.4"
+     }
+    }
+   },
+   {
+    "ra": 33.37911,
+    "dec": 69.86809,
+    "v_est": 11.3,
+    "gaia": {
+     "source_id": 521143295815730560,
+     "g": 11.74,
+     "bp_rp": 1.58,
+     "sep_px": 0.26,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 24.85108,
+    "dec": 64.91673,
+    "v_est": 11.62,
+    "gaia": {
+     "source_id": 513069375783029760,
+     "g": 12.31,
+     "bp_rp": 0.89,
+     "sep_px": 1.11,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 30.77795,
+    "dec": 68.39436,
+    "v_est": 11.37,
+    "gaia": {
+     "source_id": 520578284280386432,
+     "g": 12.02,
+     "bp_rp": 2.16,
+     "sep_px": 0.88,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 20.84373,
+    "dec": 61.52572,
+    "v_est": 11.95,
+    "gaia": {
+     "source_id": 510887699891059584,
+     "g": 12.06,
+     "bp_rp": 1.12,
+     "sep_px": 0.82,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 22.71031,
+    "dec": 62.97657,
+    "v_est": 11.42,
+    "gaia": {
+     "source_id": 512408294418451456,
+     "g": 9.71,
+     "bp_rp": 3.52,
+     "sep_px": 1.76,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 25.94961,
+    "dec": 65.28075,
+    "v_est": 11.94,
+    "gaia": {
+     "source_id": 519059274612356352,
+     "g": 10.26,
+     "bp_rp": 3.66,
+     "sep_px": 0.68,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 18.54709,
+    "dec": 58.77097,
+    "v_est": 10.88,
+    "gaia": {
+     "source_id": 414079347499528448,
+     "g": 12.3,
+     "bp_rp": 0.76,
+     "sep_px": 0.76,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 29.8169,
+    "dec": 67.30336,
+    "v_est": 11.81,
+    "gaia": {
+     "source_id": 518996873023115392,
+     "g": 11.74,
+     "bp_rp": 1.59,
+     "sep_px": 0.39,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 18.92113,
+    "dec": 58.78353,
+    "v_est": 10.81,
+    "gaia": {
+     "source_id": 414091648287185152,
+     "g": 11.93,
+     "bp_rp": 1.14,
+     "sep_px": 1.25,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 17.28394,
+    "dec": 56.76043,
+    "v_est": 11.58,
+    "gaia": {
+     "source_id": 412004706498300288,
+     "g": 11.92,
+     "bp_rp": 1.08,
+     "sep_px": 0.71,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 16.32088,
+    "dec": 55.45187,
+    "v_est": 11.52,
+    "gaia": {
+     "source_id": 411492574595618560,
+     "g": 10.53,
+     "bp_rp": 2.54,
+     "sep_px": 0.36,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 20.45259,
+    "dec": 59.92594,
+    "v_est": 11.87,
+    "gaia": {
+     "source_id": 510156357166731136,
+     "g": 12.12,
+     "bp_rp": 0.99,
+     "sep_px": 0.19,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 32.72912,
+    "dec": 68.08878,
+    "v_est": 11.85,
+    "gaia": {
+     "source_id": 520592779789734656,
+     "g": 11.86,
+     "bp_rp": 0.98,
+     "sep_px": 0.39,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 25.34334,
+    "dec": 63.60792,
+    "v_est": 11.38,
+    "gaia": {
+     "source_id": 512104623047913472,
+     "g": 9.38,
+     "bp_rp": 4.5,
+     "sep_px": 1.72,
+     "variable": true,
+     "gcvs": {
+      "name": "V914 Cas",
+      "type": "LB:",
+      "range": "9.4-9.7",
+      "band": "*",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 14.51253,
+    "dec": 52.03918,
+    "v_est": 11.24,
+    "gaia": {
+     "source_id": 404711199188822400,
+     "g": 11.69,
+     "bp_rp": 0.75,
+     "sep_px": 0.27,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 25.66628,
+    "dec": 63.60852,
+    "v_est": 11.89,
+    "gaia": {
+     "source_id": 512102424024656640,
+     "g": 10.55,
+     "bp_rp": 3.15,
+     "sep_px": 0.65,
+     "variable": true,
+     "gcvs": {
+      "name": "V915 Cas",
+      "type": "SR",
+      "range": "10.8-11.3",
+      "band": "*",
+      "period_days": "165."
+     }
+    }
+   },
+   {
+    "ra": 20.03177,
+    "dec": 58.69731,
+    "v_est": 11.95,
+    "gaia": {
+     "source_id": 413981211782962176,
+     "g": 12.16,
+     "bp_rp": 0.79,
+     "sep_px": 0.88,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 26.78186,
+    "dec": 64.32244,
+    "v_est": 11.61,
+    "gaia": {
+     "source_id": 512253705653079552,
+     "g": 12.01,
+     "bp_rp": 0.96,
+     "sep_px": 0.6,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 15.7498,
+    "dec": 53.26343,
+    "v_est": 11.07,
+    "gaia": {
+     "source_id": 405205120429925248,
+     "g": 9.26,
+     "bp_rp": 4.37,
+     "sep_px": 0.87,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 15.09958,
+    "dec": 52.22286,
+    "v_est": 11.5,
+    "gaia": {
+     "source_id": 404687692828247808,
+     "g": 11.98,
+     "bp_rp": 1.09,
+     "sep_px": 1.19,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 35.13704,
+    "dec": 68.66094,
+    "v_est": 12.0,
+    "gaia": {
+     "source_id": 520812716475205888,
+     "g": 11.73,
+     "bp_rp": 1.16,
+     "sep_px": 0.2,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 21.67387,
+    "dec": 59.45214,
+    "v_est": 11.32,
+    "gaia": {
+     "source_id": 510070423459223552,
+     "g": 12.13,
+     "bp_rp": 0.86,
+     "sep_px": 1.11,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 21.1264,
+    "dec": 58.90575,
+    "v_est": 11.17,
+    "gaia": {
+     "source_id": 413957920186366080,
+     "g": 11.92,
+     "bp_rp": 1.04,
+     "sep_px": 0.57,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 23.94923,
+    "dec": 61.23043,
+    "v_est": 11.21,
+    "gaia": {
+     "source_id": 509977892686675328,
+     "g": 12.38,
+     "bp_rp": 0.55,
+     "sep_px": 1.02,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 24.75441,
+    "dec": 61.23481,
+    "v_est": 11.64,
+    "gaia": {
+     "source_id": 509953806508651776,
+     "g": 12.54,
+     "bp_rp": 0.54,
+     "sep_px": 0.36,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 30.94245,
+    "dec": 65.20938,
+    "v_est": 11.81,
+    "gaia": {
+     "source_id": 518123349697520128,
+     "g": 11.79,
+     "bp_rp": 1.05,
+     "sep_px": 0.2,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 25.93126,
+    "dec": 61.74461,
+    "v_est": 11.92,
+    "gaia": {
+     "source_id": 511296275845901440,
+     "g": 11.67,
+     "bp_rp": 1.38,
+     "sep_px": 0.22,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 23.66676,
+    "dec": 59.68718,
+    "v_est": 11.84,
+    "gaia": {
+     "source_id": 509378860698091520,
+     "g": 12.13,
+     "bp_rp": 0.63,
+     "sep_px": 0.46,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 25.17847,
+    "dec": 60.73216,
+    "v_est": 11.87,
+    "gaia": {
+     "source_id": 509714834528167040,
+     "g": 12.55,
+     "bp_rp": 0.42,
+     "sep_px": 1.64,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 25.92852,
+    "dec": 61.28654,
+    "v_est": 11.8,
+    "gaia": {
+     "source_id": 511256212389901696,
+     "g": 13.34,
+     "bp_rp": 0.72,
+     "sep_px": 1.14,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 21.72632,
+    "dec": 57.54643,
+    "v_est": 11.7,
+    "gaia": {
+     "source_id": 412990143794993408,
+     "g": 12.24,
+     "bp_rp": 0.87,
+     "sep_px": 0.49,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 24.83265,
+    "dec": 60.28792,
+    "v_est": 11.73,
+    "gaia": {
+     "source_id": 509608559857508736,
+     "g": 12.39,
+     "bp_rp": 1.02,
+     "sep_px": 0.48,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 38.64965,
+    "dec": 68.35566,
+    "v_est": 11.87,
+    "gaia": {
+     "source_id": 517795003734429440,
+     "g": 11.98,
+     "bp_rp": 0.91,
+     "sep_px": 0.66,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 18.67256,
+    "dec": 53.41794,
+    "v_est": 11.41,
+    "gaia": {
+     "source_id": 410338014364724608,
+     "g": 11.55,
+     "bp_rp": 0.84,
+     "sep_px": 0.24,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 19.35598,
+    "dec": 54.1952,
+    "v_est": 11.46,
+    "gaia": {
+     "source_id": 410749132932562176,
+     "g": 12.25,
+     "bp_rp": 0.47,
+     "sep_px": 1.13,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 23.07615,
+    "dec": 58.01472,
+    "v_est": 11.45,
+    "gaia": {
+     "source_id": 412921935411438336,
+     "g": 12.22,
+     "bp_rp": 1.01,
+     "sep_px": 0.45,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 24.70281,
+    "dec": 59.15543,
+    "v_est": 11.91,
+    "gaia": {
+     "source_id": 509157072894137600,
+     "g": 12.08,
+     "bp_rp": 0.87,
+     "sep_px": 1.36,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 17.94352,
+    "dec": 51.2052,
+    "v_est": 11.16,
+    "gaia": {
+     "source_id": 403997753580358144,
+     "g": 10.09,
+     "bp_rp": 2.7,
+     "sep_px": 0.22,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 23.37398,
+    "dec": 57.09146,
+    "v_est": 11.86,
+    "gaia": {
+     "source_id": 412808415136055808,
+     "g": 11.89,
+     "bp_rp": 0.85,
+     "sep_px": 0.24,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 32.77924,
+    "dec": 64.06118,
+    "v_est": 11.61,
+    "gaia": {
+     "source_id": 515000599237990528,
+     "g": 12.08,
+     "bp_rp": 0.99,
+     "sep_px": 0.41,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 32.88051,
+    "dec": 63.98127,
+    "v_est": 11.83,
+    "gaia": {
+     "source_id": 514995720155173760,
+     "g": 12.44,
+     "bp_rp": 1.04,
+     "sep_px": 0.88,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 36.64275,
+    "dec": 65.91951,
+    "v_est": 11.44,
+    "gaia": {
+     "source_id": 516899077858425984,
+     "g": 11.68,
+     "bp_rp": 1.23,
+     "sep_px": 1.1,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 29.01994,
+    "dec": 61.37587,
+    "v_est": 11.52,
+    "gaia": {
+     "source_id": 508311548450595072,
+     "g": 11.54,
+     "bp_rp": 1.2,
+     "sep_px": 0.77,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 30.45468,
+    "dec": 62.32056,
+    "v_est": 11.87,
+    "gaia": {
+     "source_id": 508786331313661568,
+     "g": 12.11,
+     "bp_rp": 0.92,
+     "sep_px": 0.5,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 27.97034,
+    "dec": 60.49539,
+    "v_est": 10.63,
+    "gaia": {
+     "source_id": 508145797076670464,
+     "g": 10.14,
+     "bp_rp": 2.93,
+     "sep_px": 0.56,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 24.26141,
+    "dec": 57.16462,
+    "v_est": 11.76,
+    "gaia": {
+     "source_id": 412820784642650368,
+     "g": 11.9,
+     "bp_rp": 1.03,
+     "sep_px": 1.07,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 25.28781,
+    "dec": 58.00783,
+    "v_est": 11.75,
+    "gaia": {
+     "source_id": 505946670737060992,
+     "g": 12.22,
+     "bp_rp": 0.45,
+     "sep_px": 1.12,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 24.82858,
+    "dec": 57.42787,
+    "v_est": 11.67,
+    "gaia": {
+     "source_id": 505902277954365056,
+     "g": 12.25,
+     "bp_rp": 0.58,
+     "sep_px": 1.16,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 24.18609,
+    "dec": 56.7866,
+    "v_est": 11.92,
+    "gaia": {
+     "source_id": 409783280691232512,
+     "g": 12.06,
+     "bp_rp": 1.08,
+     "sep_px": 0.54,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 21.25643,
+    "dec": 53.80001,
+    "v_est": 11.94,
+    "gaia": {
+     "source_id": 410458105948367360,
+     "g": 11.92,
+     "bp_rp": 1.05,
+     "sep_px": 0.63,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 34.73467,
+    "dec": 63.99891,
+    "v_est": 11.52,
+    "gaia": {
+     "source_id": 515130685205281280,
+     "g": 12.14,
+     "bp_rp": 0.87,
+     "sep_px": 0.57,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 20.48527,
+    "dec": 52.49742,
+    "v_est": 10.99,
+    "gaia": {
+     "source_id": 410039295096704256,
+     "g": 9.74,
+     "bp_rp": 3.27,
+     "sep_px": 0.21,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 34.59692,
+    "dec": 63.48657,
+    "v_est": 11.3,
+    "gaia": {
+     "source_id": 514726438579006720,
+     "g": 11.64,
+     "bp_rp": 0.76,
+     "sep_px": 1.4,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 33.48047,
+    "dec": 62.53532,
+    "v_est": 11.2,
+    "gaia": {
+     "source_id": 514578313749051136,
+     "g": 11.95,
+     "bp_rp": 0.98,
+     "sep_px": 1.14,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 26.32561,
+    "dec": 57.2859,
+    "v_est": 10.88,
+    "gaia": {
+     "source_id": 505855686148544512,
+     "g": 11.87,
+     "bp_rp": 0.42,
+     "sep_px": 0.08,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 22.85454,
+    "dec": 53.99849,
+    "v_est": 11.47,
+    "gaia": {
+     "source_id": 407555562751488512,
+     "g": 12.19,
+     "bp_rp": 0.66,
+     "sep_px": 0.43,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 29.54485,
+    "dec": 59.78798,
+    "v_est": 11.92,
+    "gaia": {
+     "source_id": 507887755434909568,
+     "g": 12.08,
+     "bp_rp": 0.6,
+     "sep_px": 0.09,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 29.18922,
+    "dec": 59.31065,
+    "v_est": 11.7,
+    "gaia": {
+     "source_id": 506350260226036864,
+     "g": 10.55,
+     "bp_rp": 3.02,
+     "sep_px": 0.34,
+     "variable": true,
+     "gcvs": {
+      "name": "V481 Cas",
+      "type": "SRB",
+      "range": "15.5-17.5",
+      "band": "p",
+      "period_days": "160."
+     }
+    }
+   },
+   {
+    "ra": 41.12552,
+    "dec": 65.71472,
+    "v_est": 11.32,
+    "gaia": {
+     "source_id": 516318398277174528,
+     "g": 9.56,
+     "bp_rp": 3.54,
+     "sep_px": 0.08,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 25.16109,
+    "dec": 55.49942,
+    "v_est": 11.99,
+    "gaia": {
+     "source_id": 409581275486620800,
+     "g": 12.18,
+     "bp_rp": 0.4,
+     "sep_px": 0.49,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 37.78174,
+    "dec": 64.13941,
+    "v_est": 11.84,
+    "gaia": {
+     "source_id": 514450564241639040,
+     "g": 12.37,
+     "bp_rp": 1.05,
+     "sep_px": 1.39,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 24.62411,
+    "dec": 54.91951,
+    "v_est": 11.76,
+    "gaia": {
+     "source_id": 409162537653862912,
+     "g": 12.26,
+     "bp_rp": 0.88,
+     "sep_px": 0.78,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 37.06459,
+    "dec": 63.48677,
+    "v_est": 11.25,
+    "gaia": {
+     "source_id": 514304951973299968,
+     "g": 9.63,
+     "bp_rp": 3.68,
+     "sep_px": 0.95,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 24.39751,
+    "dec": 54.17286,
+    "v_est": 11.75,
+    "gaia": {
+     "source_id": 408839036420828416,
+     "g": 11.0,
+     "bp_rp": 2.24,
+     "sep_px": 1.03,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 29.46109,
+    "dec": 58.48012,
+    "v_est": 11.84,
+    "gaia": {
+     "source_id": 506243332718146048,
+     "g": 12.06,
+     "bp_rp": 0.73,
+     "sep_px": 0.77,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 35.14999,
+    "dec": 61.98849,
+    "v_est": 11.54,
+    "gaia": {
+     "source_id": 513742753630134400,
+     "g": 12.17,
+     "bp_rp": 0.99,
+     "sep_px": 0.67,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 27.95109,
+    "dec": 56.91021,
+    "v_est": 11.32,
+    "gaia": {
+     "source_id": 505677084228944000,
+     "g": 12.17,
+     "bp_rp": 0.22,
+     "sep_px": 0.73,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 42.60586,
+    "dec": 65.55415,
+    "v_est": 11.43,
+    "gaia": {
+     "source_id": 516278197383655680,
+     "g": 12.3,
+     "bp_rp": 1.18,
+     "sep_px": 0.11,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 25.95759,
+    "dec": 55.18603,
+    "v_est": 11.7,
+    "gaia": {
+     "source_id": 409325364155116416,
+     "g": 12.22,
+     "bp_rp": 1.21,
+     "sep_px": 0.47,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 27.26617,
+    "dec": 56.27284,
+    "v_est": 11.33,
+    "gaia": {
+     "source_id": 505543802802846976,
+     "g": 11.89,
+     "bp_rp": 0.62,
+     "sep_px": 0.39,
+     "variable": true,
+     "gcvs": {
+      "name": "GH Cas",
+      "type": "EA",
+      "range": "12.3-15.8",
+      "band": "p",
+      "period_days": "3.358389"
+     }
+    }
+   },
+   {
+    "ra": 32.43728,
+    "dec": 60.12009,
+    "v_est": 11.05,
+    "gaia": {
+     "source_id": 507523954523438464,
+     "g": 11.51,
+     "bp_rp": 0.88,
+     "sep_px": 0.49,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 20.9098,
+    "dec": 49.85327,
+    "v_est": 10.12,
+    "gaia": {
+     "source_id": 400600262650253184,
+     "g": 9.41,
+     "bp_rp": 2.4,
+     "sep_px": 0.17,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 30.92093,
+    "dec": 58.96463,
+    "v_est": 10.94,
+    "gaia": {
+     "source_id": 507019549263042560,
+     "g": 12.2,
+     "bp_rp": 0.82,
+     "sep_px": 0.76,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 23.75987,
+    "dec": 52.7244,
+    "v_est": 10.88,
+    "gaia": {
+     "source_id": 407242309314039168,
+     "g": 11.04,
+     "bp_rp": 2.87,
+     "sep_px": 1.81,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 36.67677,
+    "dec": 62.35389,
+    "v_est": 10.67,
+    "gaia": {
+     "source_id": 513671461473684352,
+     "g": 10.5,
+     "bp_rp": 3.13,
+     "sep_px": 0.56,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 26.45107,
+    "dec": 55.13317,
+    "v_est": 11.43,
+    "gaia": {
+     "source_id": 409314678276489472,
+     "g": 11.91,
+     "bp_rp": 0.75,
+     "sep_px": 0.35,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 30.84676,
+    "dec": 58.58924,
+    "v_est": 11.72,
+    "gaia": {
+     "source_id": 506960244359592320,
+     "g": 12.3,
+     "bp_rp": 0.79,
+     "sep_px": 1.18,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 36.66256,
+    "dec": 62.16078,
+    "v_est": 11.8,
+    "gaia": {
+     "source_id": 513663283855990144,
+     "g": 11.56,
+     "bp_rp": 0.97,
+     "sep_px": 0.37,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 37.40013,
+    "dec": 62.505,
+    "v_est": 11.53,
+    "gaia": {
+     "source_id": 514046635461002368,
+     "g": 12.16,
+     "bp_rp": 1.03,
+     "sep_px": 0.4,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 42.24798,
+    "dec": 64.71534,
+    "v_est": 11.54,
+    "gaia": {
+     "source_id": 467807223709771520,
+     "g": 12.07,
+     "bp_rp": 0.91,
+     "sep_px": 1.1,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 30.42949,
+    "dec": 57.83773,
+    "v_est": 11.91,
+    "gaia": {
+     "source_id": 505415812780788608,
+     "g": 9.79,
+     "bp_rp": 3.45,
+     "sep_px": 0.31,
+     "variable": true,
+     "gcvs": {
+      "name": "BT Per",
+      "type": "LB",
+      "range": "14.8-16.1",
+      "band": "p",
+      "period_days": null
+     }
+    }
+   },
+   {
+    "ra": 42.43556,
+    "dec": 64.67462,
+    "v_est": 10.96,
+    "gaia": {
+     "source_id": 467803547217773952,
+     "g": 12.2,
+     "bp_rp": 1.13,
+     "sep_px": 0.6,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 35.32785,
+    "dec": 60.95328,
+    "v_est": 11.64,
+    "gaia": {
+     "source_id": 513482547330873856,
+     "g": 12.16,
+     "bp_rp": 0.99,
+     "sep_px": 0.98,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 40.33403,
+    "dec": 63.38903,
+    "v_est": 11.1,
+    "gaia": {
+     "source_id": 467619585182449280,
+     "g": 10.25,
+     "bp_rp": 3.46,
+     "sep_px": 1.35,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 45.33613,
+    "dec": 65.46671,
+    "v_est": 11.7,
+    "gaia": {
+     "source_id": 468251078505541760,
+     "g": 12.05,
+     "bp_rp": 0.99,
+     "sep_px": 0.42,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 42.28055,
+    "dec": 64.02162,
+    "v_est": 11.77,
+    "gaia": {
+     "source_id": 467703113703749632,
+     "g": 10.2,
+     "bp_rp": 3.11,
+     "sep_px": 0.08,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 29.68589,
+    "dec": 56.475,
+    "v_est": 11.88,
+    "gaia": {
+     "source_id": 504864472114040064,
+     "g": 12.01,
+     "bp_rp": 0.1,
+     "sep_px": 0.67,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 36.7379,
+    "dec": 60.97258,
+    "v_est": 11.67,
+    "gaia": {
+     "source_id": 465409772962654464,
+     "g": 12.79,
+     "bp_rp": 1.05,
+     "sep_px": 0.86,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 30.17154,
+    "dec": 56.57717,
+    "v_est": 11.72,
+    "gaia": {
+     "source_id": 505058608940691968,
+     "g": 12.53,
+     "bp_rp": 0.6,
+     "sep_px": 0.57,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 29.06739,
+    "dec": 55.69775,
+    "v_est": 11.21,
+    "gaia": {
+     "source_id": 504723704568400256,
+     "g": 11.78,
+     "bp_rp": 0.61,
+     "sep_px": 0.47,
+     "variable": true,
+     "gcvs": null
+    }
+   },
+   {
+    "ra": 27.35094,
+    "dec": 54.1863,
+    "v_est": 11.03,
+    "gaia": {
+     "source_id": 408450706955001728,
+     "g": 9.83,
+     "bp_rp": 3.08,
+     "sep_px": 1.01,
+     "variable": true,
+     "gcvs": null
+    }
+   }
+  ],
+  "unexplained": [
+   {
+    "x": 1779.3,
+    "y": 2083.2,
+    "ra": 27.64764,
+    "dec": 62.75477,
+    "v_est": 11.62,
+    "snr": 23,
+    "conc": 0.687,
+    "col": -0.065,
+    "nearest_cat_px": 12.7,
+    "nearest_cat_v": 12.28,
+    "ngc": [],
+    "other": {
+     "x": 2208.2,
+     "y": 1901.5,
+     "offset": 0.5,
+     "snr": -8
+    },
+    "gaia": [],
+    "first_version": {
+     "shift": [
+      0.49,
+      -1.06
+     ],
+     "recentred_px": 0.13,
+     "v_current": 10.92,
+     "v_first": 11.9
+    }
+   },
+   {
+    "x": 2768.1,
+    "y": 2430.0,
+    "ra": 25.51318,
+    "dec": 58.18057,
+    "v_est": 11.69,
+    "snr": 21,
+    "conc": 0.688,
+    "col": -0.025,
+    "nearest_cat_px": 13.8,
+    "nearest_cat_v": 11.46,
+    "ngc": [],
+    "other": {
+     "x": 2532.7,
+     "y": 1986.8,
+     "offset": 5.5,
+     "snr": 22
+    },
+    "gaia": [],
+    "first_version": {
+     "shift": [
+      -0.66,
+      -1.52
+     ],
+     "recentred_px": 0.41,
+     "v_current": 10.87,
+     "v_first": 10.98
+    }
+   },
+   {
+    "x": 2288.8,
+    "y": 2974.0,
+    "ra": 31.5741,
+    "dec": 58.62375,
+    "v_est": 11.26,
+    "snr": 31,
+    "conc": 0.646,
+    "col": 0.248,
+    "nearest_cat_px": 16.0,
+    "nearest_cat_v": 10.22,
+    "ngc": [],
+    "other": {
+     "x": 2394.0,
+     "y": 2170.0,
+     "offset": 5.7,
+     "snr": 4
+    },
+    "gaia": [],
+    "first_version": {
+     "shift": [
+      -0.18,
+      -3.18
+     ],
+     "recentred_px": 0.36,
+     "v_current": 10.57,
+     "v_first": 10.93
+    }
+   }
+  ]
+ },
+ "wide": {
+  "searched_to_v": 11.0,
+  "candidates": 6,
+  "explained_by_gaia": 2,
+  "named_variables": [
+   {
+    "ra": 12.53002,
+    "dec": 35.65506,
+    "v_est": 9.76,
+    "gaia": {
+     "source_id": 363994423887868672,
+     "g": 10.29,
+     "bp_rp": 5.5,
+     "sep_px": 0.27,
+     "variable": true,
+     "gcvs": {
+      "name": "V And",
+      "type": "M",
+      "range": "9.0-15.2",
+      "band": "V",
+      "period_days": "256.4"
+     }
+    }
+   }
+  ],
+  "bright_unlisted": [
+   {
+    "ra": 12.53002,
+    "dec": 35.65506,
+    "v_est": 9.76,
+    "gaia": [
+     {
+      "source_id": 363994423887868672,
+      "g": 10.29,
+      "bp_rp": 5.5,
+      "sep_px": 0.27,
+      "variable": true,
+      "gcvs": {
+       "name": "V And",
+       "type": "M",
+       "range": "9.0-15.2",
+       "band": "V",
+       "period_days": "256.4"
+      }
+     }
+    ]
+   },
+   {
+    "ra": 23.81239,
+    "dec": 28.4428,
+    "v_est": 9.69,
+    "gaia": [
+     {
+      "source_id": 296107758490073216,
+      "g": 10.25,
+      "bp_rp": 0.61,
+      "sep_px": 0.06,
+      "variable": false,
+      "gcvs": null
+     },
+     {
+      "source_id": 296107762785064960,
+      "g": 11.14,
+      "bp_rp": 0.67,
+      "sep_px": 0.25,
+      "variable": false,
+      "gcvs": null
+     }
+    ]
+   }
+  ],
+  "gaia_variables": [
+   {
+    "ra": 12.53002,
+    "dec": 35.65506,
+    "v_est": 9.76,
+    "gaia": {
+     "source_id": 363994423887868672,
+     "g": 10.29,
+     "bp_rp": 5.5,
+     "sep_px": 0.27,
+     "variable": true,
+     "gcvs": {
+      "name": "V And",
+      "type": "M",
+      "range": "9.0-15.2",
+      "band": "V",
+      "period_days": "256.4"
+     }
+    }
+   }
+  ],
+  "unexplained": [
+   {
+    "x": 3910.0,
+    "y": 1721.1,
+    "ra": 10.09226,
+    "dec": 41.68592,
+    "v_est": 8.56,
+    "snr": 49,
+    "conc": 0.608,
+    "col": -0.049,
+    "nearest_cat_px": 5.1,
+    "nearest_cat_v": 11.32,
+    "ngc": [
+     "NGC0205(G)",
+     "NGC0224(G)"
+    ],
+    "other": null,
+    "gaia": [],
+    "first_version": {
+     "shift": [
+      1.87,
+      -0.44
+     ],
+     "recentred_px": 0.58,
+     "v_current": 8.89,
+     "v_first": 8.85
+    }
+   },
+   {
+    "x": 3978.0,
+    "y": 1749.1,
+    "ra": 10.29572,
+    "dec": 40.74723,
+    "v_est": 8.4,
+    "snr": 56,
+    "conc": 0.526,
+    "col": 0.011,
+    "nearest_cat_px": 10.8,
+    "nearest_cat_v": 11.21,
+    "ngc": [
+     "NGC0224(G)"
+    ],
+    "other": null,
+    "gaia": [],
+    "first_version": {
+     "shift": [
+      1.89,
+      -0.4
+     ],
+     "recentred_px": 2.85,
+     "v_current": 10.94,
+     "v_first": 10.39
+    }
+   },
+   {
+    "x": 3963.8,
+    "y": 1767.1,
+    "ra": 10.66306,
+    "dec": 40.86727,
+    "v_est": 7.82,
+    "snr": 94,
+    "conc": 0.628,
+    "col": 0.014,
+    "nearest_cat_px": 6.9,
+    "nearest_cat_v": 9.28,
+    "ngc": [
+     "NGC0221(G)",
+     "NGC0224(G)"
+    ],
+    "other": null,
+    "gaia": [],
+    "first_version": {
+     "shift": [
+      1.85,
+      -0.4
+     ],
+     "recentred_px": 0.22,
+     "v_current": 8.67,
+     "v_first": 8.74
+    }
+   },
+   {
+    "x": 4499.0,
+    "y": 2805.1,
+    "ra": 23.46157,
+    "dec": 30.65845,
+    "v_est": 7.33,
+    "snr": 144,
+    "conc": 0.54,
+    "col": -0.025,
+    "nearest_cat_px": 10.8,
+    "nearest_cat_v": 11.38,
+    "ngc": [
+     "NGC0598(G)"
+    ],
+    "other": null,
+    "gaia": [],
+    "first_version": {
+     "shift": [
+      -0.02,
+      0.04
+     ],
+     "recentred_px": 0.09,
+     "v_current": 8.67,
+     "v_first": 8.75
+    }
+   }
+  ]
+ }
+}

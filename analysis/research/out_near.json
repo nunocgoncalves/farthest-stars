@@ -1,0 +1,1751 @@
+[
+ {
+  "hip": 8796,
+  "designation": "α Tri",
+  "proper": "Mothallah",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 8796 resolves to * alf Tri = HD 11443; Gaia DR3 299464296907113984; SIMBAD spectral type F5III.",
+  "spectral_type": "F6 IV (also given as F5 III)",
+  "v_mag": 3.42,
+  "teff_k": 6187,
+  "radius_rsun": 3.13,
+  "radius_err": null,
+  "mass_msun": 1.65,
+  "luminosity_lsun": 12.9,
+  "vsini_kms": 81.6,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 1700,
+  "multiplicity": "single-lined spectroscopic binary, P ≈ 1.74–1.77 d (sources differ); faint red-dwarf companion α Tri C also listed",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Although it carries the label Alpha, it is slightly fainter than Beta Trianguli, the constellation's brightest star.",
+  "caveats": "Teff, radius, mass and luminosity follow the current Wikipedia infobox, which cites Ayres (2023, ApJS 266, 6); age 1.7 Gyr from Tuchow et al. (2024, HPIC); these replace older infobox values (6288 K, 3.22 R☉, 1.7 M☉, 1.6 Gyr). Orbital period quoted as 1.767 d (Wikipedia infobox) and 1.736 d (Wikipedia text). Gaia DR3 has no parallax for this star, so Hipparcos 2007 is used. Earth event changed to 1963 because the Shinkansen opening (October 1964) does not fit the light-left year.",
+  "parallax_mas": 51.5,
+  "parallax_err_mas": 0.23,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); Gaia DR3 gives no parallax for this star (2-parameter solution)",
+  "distance_ly": 63.3,
+  "distance_ly_err": 0.3,
+  "distance_method": "parallax",
+  "light_left_year": 1964,
+  "earth_event": "Martin Luther King Jr. gave his 'I Have a Dream' speech in Washington (28 August 1963)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/I_Have_a_Dream",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=8796"
+   ],
+   "spectral_type": [
+    "https://en.wikipedia.org/wiki/Alpha_Trianguli"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Alpha_Trianguli",
+    "https://ui.adsabs.harvard.edu/abs/2023ApJS..266....6A"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Alpha_Trianguli",
+    "https://ui.adsabs.harvard.edu/abs/2023ApJS..266....6A"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Alpha_Trianguli",
+    "https://ui.adsabs.harvard.edu/abs/2023ApJS..266....6A"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Alpha_Trianguli",
+    "https://ui.adsabs.harvard.edu/abs/2009A%26A...493.1099S"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/Alpha_Trianguli",
+    "https://arxiv.org/abs/2402.08038"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Alpha_Trianguli"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Alpha_Trianguli",
+    "https://ui.adsabs.harvard.edu/abs/2023ApJS..266....6A"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 114570,
+  "designation": "7 And",
+  "proper": "Honores",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 114570 resolves to *   7 And = HD 219080; Gaia DR3 1990723839987250176; SIMBAD spectral type F1V.",
+  "spectral_type": "F1 V",
+  "v_mag": 4.53,
+  "teff_k": 7380,
+  "radius_rsun": 1.71,
+  "radius_err": 0.02,
+  "mass_msun": 1.6,
+  "luminosity_lsun": null,
+  "vsini_kms": 61,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 1120,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is an ordinary yellow-white main-sequence star, somewhat hotter, larger and more massive than the Sun.",
+  "caveats": "All physical values from the Wikipedia infobox; primary papers not checked. IAU name Honores adopted by the WGSN on 14 May 2025 (IAU announcement of February 2026). Gaia DR3 parallax agrees with Hipparcos 2007 (40.67 ± 0.22 mas) within 1.3%.",
+  "parallax_mas": 40.294,
+  "parallax_err_mas": 0.113,
+  "parallax_source": "Gaia DR3 (source 1990723839987250176, RUWE 0.98; checked in the Gaia archive)",
+  "distance_ly": 80.9,
+  "distance_ly_err": 0.2,
+  "distance_method": "parallax",
+  "light_left_year": 1946,
+  "earth_event": "ENIAC, one of the first general-purpose electronic computers, was unveiled in Philadelphia (15 February 1946)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/ENIAC",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=1990723839987250176"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/7_Andromedae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/7_Andromedae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/7_Andromedae"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/7_Andromedae"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/7_Andromedae"
+   ],
+   "name": [
+    "https://iau.org/IAU/News/Ann2026/New-Star-Names-2026.aspx"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 109857,
+  "designation": "ε Cep",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 109857 resolves to * eps Cep = HD 211336; Gaia DR3 2198483880690116480; SIMBAD spectral type F0V(Sr).",
+  "spectral_type": "F0 IV",
+  "v_mag": 4.18,
+  "teff_k": null,
+  "radius_rsun": 1.86,
+  "radius_err": null,
+  "mass_msun": 1.64,
+  "luminosity_lsun": 11.65,
+  "vsini_kms": 91,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "primary ε Cep Aa with a listed ~0.57 M☉ companion Ab (a dim candidate companion was reported in 2011, arXiv:1107.3872)",
+  "variability": "δ Scuti, 4.15–4.21 mag, period 59.388 min",
+  "planets": null,
+  "fun_fact": "It is a pulsating star: its brightness rises and falls by a few hundredths of a magnitude roughly once an hour.",
+  "caveats": "Distance agrees with the Hipparcos-based HYG value (85.4 ly). Mass estimates differ: 1.64 (Wikipedia), 1.75 ± 0.20 (WIRE asteroseismology 2007), ~1.8 (older). v sin i 91 km/s (Royer et al. 2002) vs an older 105 km/s. Gaia DR3 RUWE is 3.8 (bright star), but its parallax agrees with Hipparcos 2007 (38.17 ± 0.97 mas), so it is kept.",
+  "parallax_mas": 38.1598,
+  "parallax_err_mas": 0.2432,
+  "parallax_source": "Gaia DR3 (source 2198483880690116480, RUWE 3.83; checked in the Gaia archive); agrees with Hipparcos 2007, 38.17 ± 0.97 mas",
+  "distance_ly": 85.5,
+  "distance_ly_err": 0.5,
+  "distance_method": "parallax",
+  "light_left_year": 1941,
+  "earth_event": "Carving of the Mount Rushmore National Memorial was completed (October 1941)",
+  "earth_event_source": "https://www.nps.gov/moru/learn/historyculture/carving-history.htm",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=2198483880690116480",
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=109857"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Epsilon_Cephei"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Epsilon_Cephei",
+    "https://arxiv.org/pdf/astro-ph/0610539"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Epsilon_Cephei"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Epsilon_Cephei",
+    "https://arxiv.org/pdf/astro-ph/0610539"
+   ],
+   "variability": [
+    "https://en.wikipedia.org/wiki/Epsilon_Cephei",
+    "https://arxiv.org/pdf/astro-ph/0610539"
+   ],
+   "multiplicity": [
+    "https://arxiv.org/pdf/1107.3872",
+    "https://en.wikipedia.org/wiki/Epsilon_Cephei"
+   ]
+  },
+  "confirmed_by": {
+   "vsini": 2
+  }
+ },
+ {
+  "hip": 116584,
+  "designation": "λ And",
+  "proper": "Udkadua",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 116584 resolves to * lam And = HD 222107; Gaia DR3 1939115478598580352; SIMBAD spectral type G8IVk.",
+  "spectral_type": "G8 IV",
+  "v_mag": 3.81,
+  "teff_k": 4830,
+  "radius_rsun": 7.787,
+  "radius_err": 0.053,
+  "mass_msun": 1.4,
+  "luminosity_lsun": 28.8,
+  "vsini_kms": 7.3,
+  "rotation_period_days": 54.4,
+  "rotation_method": "starspot modulation (photometry ~54 d; 54.4 ± 0.3 d from radial-velocity jitter, 2025 Doppler-imaging study)",
+  "age_myr": null,
+  "multiplicity": "single-lined spectroscopic binary, P = 20.5212 d, e = 0.084 (Walker 1944); unseen companion ~0.1 M☉ estimated (2025)",
+  "variability": "RS CVn variable, V ≈ 3.65–4.05",
+  "planets": null,
+  "fun_fact": "Observations with the CHARA telescope array in 2008–2011, published in 2015, gave what their authors called the first images of cool starspots on a star other than the Sun. It spins once every 54 days, while its companion orbits every 20.5 days.",
+  "caveats": "DISTANCE: Hipparcos 2007 (37.87 ± 0.21 mas, 86.1 ly) is used because the Gaia DR3 solution has RUWE 2.47 and differs by 1.8% (2.9σ); AT-HYG uses the DR3 value (84.6 ly). Spectral type G8 IV (Gray et al. 2003 via SIMBAD). Teff 4830 K from Tautvaišienė et al. (2010); the 2025 Doppler-imaging study gives 4660 K for the photosphere. Mass ≈1.4 M☉ from that 2025 study (another study: 1.3 +1.0/−0.6). Interferometric radius 7.831 R☉ (2015) agrees with 7.787. v sin i reported 6.2–7.3 km/s. Rotation is not synchronised with the orbit. IAU name Udkadua adopted by the WGSN on 8 May 2025.",
+  "parallax_mas": 37.87,
+  "parallax_err_mas": 0.21,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); Gaia DR3 38.5736 ± 0.1179 mas (84.6 ly) not used because its RUWE is 2.47",
+  "distance_ly": 86.1,
+  "distance_ly_err": 0.5,
+  "distance_method": "parallax",
+  "light_left_year": 1941,
+  "earth_event": "The prehistoric Lascaux cave paintings were discovered in France (12 September 1940)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Lascaux",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=116584"
+   ],
+   "teff": [
+    "https://arxiv.org/abs/1009.0903"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Lambda_Andromedae",
+    "https://arxiv.org/abs/1508.04755"
+   ],
+   "mass": [
+    "https://arxiv.org/abs/2502.09391"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Lambda_Andromedae"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Lambda_Andromedae",
+    "https://arxiv.org/abs/2502.09391"
+   ],
+   "rotation": [
+    "https://arxiv.org/abs/2502.09391",
+    "https://arxiv.org/abs/1009.0903"
+   ],
+   "multiplicity": [
+    "https://arxiv.org/abs/2502.09391"
+   ],
+   "variability": [
+    "https://en.wikipedia.org/wiki/Lambda_Andromedae",
+    "https://arxiv.org/abs/1009.0903"
+   ],
+   "fun_fact": [
+    "https://arxiv.org/abs/1508.04755"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+116584",
+    "https://en.wikipedia.org/wiki/Lambda_Andromedae"
+   ],
+   "name": [
+    "https://iau.org/IAU/News/Ann2026/New-Star-Names-2026.aspx"
+   ]
+  },
+  "confirmed_by": {
+   "rotation": 2,
+   "radius": 2,
+   "vsini": 2
+  }
+ },
+ {
+  "hip": 6813,
+  "designation": "ω And",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 6813 resolves to * ome And = HD 8799; Gaia DR3 397372371388455424; SIMBAD spectral type F4IV.",
+  "spectral_type": "F5 IVe (Abt 1985: F3 V)",
+  "v_mag": 4.83,
+  "teff_k": 6628,
+  "radius_rsun": 2.2,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": 7,
+  "vsini_kms": 57.1,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "binary resolved by adaptive optics at Lick (2008), separation 0.669″, Δm = 3.65; CHARA orbit P = 254.9 d with masses 0.963 ± 0.049 and 0.860 ± 0.051 M☉",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "A faint companion only about two-thirds of an arcsecond away was found in 2008 using adaptive optics at Lick Observatory.",
+  "caveats": "Hipparcos 34.94 ± 0.31 mas agrees with Gaia, but the CHARA orbital parallax is 39.54 ± 1.85 mas (≈82 ly); the CHARA authors say their dynamical masses do not match spectral-type expectations. The 0.96 M☉ dynamical mass is low for an F5 star; treat masses as uncertain. Radius/luminosity are approximate ('about 2.2', 'about seven').",
+  "parallax_mas": 34.7332,
+  "parallax_err_mas": 0.1341,
+  "parallax_source": "Gaia DR3 (source 397372371388455424, RUWE 1.33; checked in the Gaia archive)",
+  "distance_ly": 93.9,
+  "distance_ly_err": 0.4,
+  "distance_method": "parallax",
+  "light_left_year": 1933,
+  "earth_event": "Construction of the Golden Gate Bridge began in San Francisco (5 January 1933)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=397372371388455424"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Omega_Andromedae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Omega_Andromedae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Omega_Andromedae"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Omega_Andromedae"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Omega_Andromedae",
+    "https://arxiv.org/pdf/1407.0639"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2
+  }
+ },
+ {
+  "hip": 108917,
+  "designation": "ξ Cep",
+  "proper": "Kurhah",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 108917 resolves to * ksi Cep; no Gaia DR3 entry linked to the system in SIMBAD; SIMBAD spectral type Am+F7/8V.",
+  "spectral_type": "Am (primary Aa; also catalogued A3 V)",
+  "v_mag": 4.26,
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 36,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "ξ Cep A is a double-lined spectroscopic binary, P = 820 d, e = 0.5 (Aa = Am star, Ab = F-type); CHARA masses 1.045 ± 0.031 and 0.408 ± 0.066 M☉; 6th-mag ξ Cep B 8″ away; a further star C is an unrelated background star",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Its brightest star is a chemically peculiar 'Am' star, whose spectrum shows unusual amounts of some metals; it is paired with a cooler F-type star in an orbit of about 820 days.",
+  "caveats": "Distance from the Gaia DR3 parallax of ξ Cep B, the 6th-mag companion 8″ away that shares the system's motion (RUWE 0.93); ξ Cep A's own DR3 parallax (32.12 ± 0.81 mas, RUWE 17.5) agrees. Hipparcos 2007 (33.79 ± 1.06 mas) has a poor fit, and the CHARA orbital parallax (38.09 ± 2.43 mas, Farrington et al. 2014 as listed by Groenewegen 2023) disagrees; the CHARA authors note their masses conflict with the spectral types. v sin i 36 ± 10 km/s (Abt & Morrell 1995) is for the combined spectrum. Proper name Kurhah applies to component Aa (IAU 2016).",
+  "parallax_mas": 32.1835,
+  "parallax_err_mas": 0.0184,
+  "parallax_source": "Gaia DR3 of the bound companion ξ Cep B (HD 209791, source 2218144866573662848, RUWE 0.93); ξ Cep A's own DR3 parallax, 32.12 ± 0.81 mas (RUWE 17.5), agrees",
+  "distance_ly": 101.3,
+  "distance_ly_err": 0.1,
+  "distance_method": "parallax",
+  "light_left_year": 1926,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=2218144866573662848",
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=2218144110660778368"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Xi_Cephei",
+    "https://arxiv.org/pdf/1407.0639"
+   ],
+   "spectral_type": [
+    "https://en.wikipedia.org/wiki/Xi_Cephei"
+   ],
+   "vsini": [
+    "https://ui.adsabs.harvard.edu/abs/1995ApJS...99..135A"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 6686,
+  "designation": "δ Cas",
+  "proper": "Ruchbah",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 6686 resolves to * del Cas = HD 8538; Gaia DR3 510204838759030144; SIMBAD spectral type A5IV.",
+  "spectral_type": "A5 IV",
+  "v_mag": 2.66,
+  "teff_k": 7980,
+  "radius_rsun": 3.9,
+  "radius_err": null,
+  "mass_msun": 2.49,
+  "luminosity_lsun": 72.88,
+  "vsini_kms": 123,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 600,
+  "multiplicity": "spectroscopic binary, P = 759 d",
+  "variability": "listed as a possible (Algol-type) eclipsing binary; not confirmed: modern photometry shows no variation above 0.01 mag",
+  "planets": null,
+  "fun_fact": "It is often listed as an eclipsing binary with a 759-day orbit, but modern measurements have not found any dimming larger than one hundredth of a magnitude.",
+  "caveats": "EVIDENCE ON ECLIPSES: the eclipsing classification rests on an old report of a 0.07 mag dip; later studies found no variations > 0.01 mag, so it should be described as 'possible / unconfirmed', not as an eclipsing binary. v sin i 123 km/s as in Royer et al. (2002, 2007). Teff estimates range 7980–8400 K; luminosity 63–73 L☉. No eccentricity found. Spectral type A5 IV (Gray & Garrison 1989, via SIMBAD).",
+  "parallax_mas": 32.81,
+  "parallax_err_mas": 0.14,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); too bright for a reliable Gaia parallax (DR3 32.03 ± 0.40 mas, RUWE 4.5)",
+  "distance_ly": 99.4,
+  "distance_ly_err": 0.4,
+  "distance_method": "parallax",
+  "light_left_year": 1928,
+  "earth_event": "Charles Lindbergh made the first solo nonstop flight across the Atlantic (20–21 May 1927)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=6686"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+6686",
+    "https://en.wikipedia.org/wiki/Delta_Cassiopeiae"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Delta_Cassiopeiae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Delta_Cassiopeiae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Delta_Cassiopeiae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Delta_Cassiopeiae"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Delta_Cassiopeiae",
+    "https://ui.adsabs.harvard.edu/abs/2007A%26A...463..671R"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/Delta_Cassiopeiae"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Delta_Cassiopeiae"
+   ],
+   "variability": [
+    "https://en.wikipedia.org/wiki/Delta_Cassiopeiae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 111169,
+  "designation": "α Lac",
+  "proper": "Stellio",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 111169 resolves to * alf Lac = HD 213558; Gaia DR3 1988193348344678656; SIMBAD spectral type A1V.",
+  "spectral_type": "A1 V",
+  "v_mag": 3.76,
+  "teff_k": 9050,
+  "radius_rsun": 2.14,
+  "radius_err": 0.07,
+  "mass_msun": 2.2,
+  "luminosity_lsun": 27.7,
+  "vsini_kms": 128,
+  "rotation_period_days": 0.7085,
+  "rotation_method": "TESS photometry (Kawaler 2021, RNAAS 5, 258)",
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is the brightest star of Lacerta, the Lizard, and TESS satellite data suggest it spins once in only about 17 hours.",
+  "caveats": "Rotation period from a single TESS study (Kawaler 2021, RNAAS 5, 258). Radius, luminosity and Teff from interferometry (Boyajian et al. 2013) via Wikipedia. Hipparcos 2007 is kept because the Gaia DR3 solution has RUWE 2.8; the two agree within 1%. IAU name Stellio (Hevelius's other name for Lacerta) adopted by the WGSN on 29 August 2024.",
+  "parallax_mas": 31.79,
+  "parallax_err_mas": 0.12,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); Gaia DR3 31.49 ± 0.20 mas (RUWE 2.8) agrees within 1%",
+  "distance_ly": 102.6,
+  "distance_ly_err": 0.4,
+  "distance_method": "parallax",
+  "light_left_year": 1924,
+  "earth_event": "The first Winter Olympic Games were held in Chamonix, France (January–February 1924)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/1924_Winter_Olympics",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=111169"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Alpha_Lacertae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Alpha_Lacertae",
+    "https://arxiv.org/abs/1306.2974"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Alpha_Lacertae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Alpha_Lacertae"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Alpha_Lacertae",
+    "https://ui.adsabs.harvard.edu/abs/2007A%26A...463..671R"
+   ],
+   "rotation": [
+    "https://ui.adsabs.harvard.edu/abs/2021RNAAS...5..258K",
+    "https://en.wikipedia.org/wiki/Alpha_Lacertae"
+   ],
+   "name": [
+    "https://iau.org/IAU/News/Ann2026/New-Star-Names-2026.aspx"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 3092,
+  "designation": "δ And",
+  "proper": "Kuda",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 3092 resolves to * del And = HD 3627; Gaia DR3 2858629802998456576; SIMBAD spectral type K3III-IIIbCN0.5.",
+  "spectral_type": "K3 III",
+  "v_mag": 3.27,
+  "teff_k": 4315,
+  "radius_rsun": 13.6,
+  "radius_err": 0.3,
+  "mass_msun": 1.3,
+  "luminosity_lsun": 68,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 3200,
+  "multiplicity": "spectroscopic binary: close companion Ab directly imaged in 2015 at 0.357″ (~11.6 au), most likely a K-type main-sequence star (Bottom et al. 2015); orbital period ~41 yr (Wikipedia) or ~57.6 yr; a wider companion, δ And B (about 0.55 M☉, a red dwarf), shares its motion 29″ away, about 920 au (Kervella et al. 2022)",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Its close companion was photographed directly in 2015. It is most likely an orange dwarf star, and certainly not the white dwarf astronomers had suspected.",
+  "caveats": "Radius 13.6 ± 0.3 R☉ and L = 68 ± 4 L☉ from Piau et al. (2011); Teff 4315 ± 9 K from Massarotti et al. (2008). v sin i omitted: modern values disagree (6.5 km/s, Massarotti et al. 2008; 2.6 ± 0.8, Fekel & Watson 1998; 1 ± 1, De Medeiros et al. 2002; < 1, De Medeiros & Mayor 1999). Age 3.2 Gyr flagged 'very uncertain'. Orbital period disputed (41 vs 57.6 yr). The red dwarf δ And B (Kervella et al. 2022) is a separate wide companion, not the one imaged by Bottom et al. (2015). IAU name Kuda adopted by the WGSN on 15 October 2026 (WGSN table).",
+  "parallax_mas": 30.91,
+  "parallax_err_mas": 0.15,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); Gaia DR3 31.57 ± 0.45 mas has RUWE 5.5 (bright binary)",
+  "distance_ly": 105.5,
+  "distance_ly_err": 0.5,
+  "distance_method": "parallax",
+  "light_left_year": 1921,
+  "earth_event": "Frederick Banting and Charles Best isolated insulin in Toronto (summer 1921)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Frederick_Banting",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=3092"
+   ],
+   "teff": [
+    "https://arxiv.org/pdf/1506.07517"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Delta_Andromedae",
+    "https://arxiv.org/pdf/1506.07517"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Delta_Andromedae"
+   ],
+   "luminosity": [
+    "https://arxiv.org/pdf/1506.07517"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/Delta_Andromedae"
+   ],
+   "multiplicity": [
+    "https://arxiv.org/pdf/1506.07517",
+    "https://ui.adsabs.harvard.edu/abs/2022A%26A...657A...7K"
+   ],
+   "name": [
+    "https://exopla.net/star-names/modern-iau-star-names/",
+    "https://en.wikipedia.org/wiki/Delta_Andromedae"
+   ]
+  },
+  "confirmed_by": {
+   "radius": 2
+  }
+ },
+ {
+  "hip": 9480,
+  "designation": "48 Cas",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 9480 resolves to *  48 Cas = HD 12111; Gaia DR3 522185735919412480; SIMBAD spectral type A3Va.",
+  "spectral_type": "A3 Va (components A2 V + F2 V)",
+  "v_mag": 4.49,
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "visual binary A–B, P = 60.401 ± 0.063 yr, a ≈ 21.4 au, e = 0.357 (Wang et al. 2026, via Wikipedia); the MSC also lists the primary as a spectroscopic binary; 13th-mag component C at 23″",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Its two brightest stars, a white A-type star and a fainter F-type star, circle each other once every 60.4 years.",
+  "caveats": "No sourced radius, Teff or v sin i adopted. Combined spectral type A3 Va (Gray & Garrison 1989, via SIMBAD). Orbit from Wang et al. (2026, ApJS 286, 72) as given by Wikipedia; older solutions give 60.5–61.1 yr. Gaia DR3 has RUWE 8.2 for this close binary, so Hipparcos 2007 is used (DR3 28.83 ± 0.49 mas agrees within 1.7%).",
+  "parallax_mas": 28.36,
+  "parallax_err_mas": 0.44,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); Gaia DR3 28.83 ± 0.49 mas has RUWE 8.2 (close binary)",
+  "distance_ly": 115.0,
+  "distance_ly_err": 1.8,
+  "distance_method": "parallax",
+  "light_left_year": 1912,
+  "earth_event": "RMS Titanic sank on her maiden voyage (15 April 1912)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Titanic",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=9480"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/48_Cassiopeiae",
+    "https://astro.ulb.ac.be/msc/system/02020+7054/"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+9480",
+    "https://en.wikipedia.org/wiki/48_Cassiopeiae"
+   ]
+  },
+  "confirmed_by": {
+   "multiplicity": 2
+  }
+ },
+ {
+  "hip": 112724,
+  "designation": "ι Cep",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 112724 resolves to * iot Cep = HD 216228; Gaia DR3 2211820991085587584; SIMBAD spectral type K0-III.",
+  "spectral_type": "K0 III",
+  "v_mag": 3.5,
+  "teff_k": 4768,
+  "radius_rsun": 11.08,
+  "radius_err": 0.16,
+  "mass_msun": 2.15,
+  "luminosity_lsun": 57.0,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is an orange giant about 11 times as wide as the Sun, in the 'red clump' stage where it fuses helium in its core.",
+  "caveats": "All physical values from the Wikipedia infobox; primary papers not checked. v sin i omitted: modern values disagree (< 1 km/s, De Medeiros & Mayor 1999; 3.3 km/s, Hekker & Meléndez 2007); the 10 km/s in Wikipedia is from the 1970 Bernacca & Perinotto compilation. Hipparcos 2007 is used because the Gaia DR3 solution has RUWE 2.7 and differs by 3.6%. Earth event changed to 1911 because Wegener's talk (January 1912) does not fit the light-left year.",
+  "parallax_mas": 28.29,
+  "parallax_err_mas": 0.1,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); Gaia DR3 27.29 ± 0.13 mas (119.5 ly) has RUWE 2.7",
+  "distance_ly": 115.3,
+  "distance_ly_err": 0.4,
+  "distance_method": "parallax",
+  "light_left_year": 1912,
+  "earth_event": "Roald Amundsen's expedition became the first to reach the South Pole (14 December 1911)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=112724"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Iota_Cephei"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Iota_Cephei"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Iota_Cephei"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Iota_Cephei"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 10064,
+  "designation": "β Tri",
+  "proper": "Alaybasan",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 10064 resolves to * bet Tri = HD 13161; Gaia DR3 329384516560293248; SIMBAD spectral type A5III.",
+  "spectral_type": "A5 III (also A5 IV)",
+  "v_mag": 3.0,
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 70,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "double-lined spectroscopic binary, P = 31.39 d, e = 0.53 (older solution 37 d)",
+  "variability": null,
+  "planets": "no planets; circumbinary debris disc detected in far-infrared/sub-mm (Herschel, JCMT), aligned with the binary orbit",
+  "fun_fact": "Despite its Beta label it is the brightest star in Triangulum, and it is a pair of stars surrounded by a cold dust disc seen in far-infrared light.",
+  "caveats": "DISTANCE: orbital parallax 23.169 ± 0.434 mas (Groenewegen 2023) replaces Hipparcos 2007 (25.71 ± 0.34 mas, 126.9 ly), whose fit is poor for this binary; Gaia DR3 has no parallax (2-parameter solution). AT-HYG still uses the Hipparcos distance. Component masses/radii in Wikipedia look internally inconsistent and are omitted. Ages 400–730 Myr quoted. Debris-disc parameters are model-dependent. IAU name Alaybasan adopted by the WGSN on 7 November 2025.",
+  "parallax_mas": 23.169,
+  "parallax_err_mas": 0.434,
+  "parallax_source": "orbital parallax (Groenewegen 2023, A&A 669, A4, from the Hummel et al. 1995 interferometric orbit); Gaia DR3 gives no parallax",
+  "distance_ly": 140.8,
+  "distance_ly_err": 2.6,
+  "distance_method": "orbital parallax",
+  "light_left_year": 1886,
+  "earth_event": "Karl Benz patented his Motorwagen, often called the first practical automobile (29 January 1886)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen",
+  "sources": {
+   "parallax": [
+    "https://ui.adsabs.harvard.edu/abs/2023A%26A...669A...4G",
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-3?-source=J/A%2bA/669/A4"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Beta_Trianguli",
+    "https://ui.adsabs.harvard.edu/abs/2007A%26A...463..671R"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Beta_Trianguli",
+    "https://arxiv.org/pdf/1706.01218"
+   ],
+   "planets": [
+    "https://arxiv.org/pdf/1208.1759",
+    "https://arxiv.org/pdf/1706.01218"
+   ],
+   "name": [
+    "https://iau.org/IAU/News/Ann2026/New-Star-Names-2026.aspx"
+   ]
+  },
+  "confirmed_by": {
+   "multiplicity": 2
+  }
+ },
+ {
+  "hip": 4436,
+  "designation": "μ And",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 4436 resolves to * mu. And = HD 5448; Gaia DR3 364785939116867072; SIMBAD spectral type A6V.",
+  "spectral_type": "A5 V",
+  "v_mag": 3.86,
+  "teff_k": 8320,
+  "radius_rsun": 3.03,
+  "radius_err": 0.11,
+  "mass_msun": null,
+  "luminosity_lsun": 40,
+  "vsini_kms": 75,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "recently found binary, P = 550.7 d",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It lies almost on the line from Mirach to the Andromeda Galaxy, so stargazers use it as a signpost for finding the galaxy.",
+  "caveats": "Gaia parallax 26.70 ± 0.65 mas (122 ly) vs Hipparcos 25.14 ± 0.86 mas (130 ly), a 6% difference, possibly affected by the binary; earth event skipped. Older radius/L/Teff 2.4 R☉ / 21 L☉ / 7959 K differ from current values.",
+  "parallax_mas": 26.7046,
+  "parallax_err_mas": 0.6467,
+  "parallax_source": "Gaia DR3 (source 364785939116867072, RUWE 4.02; checked in the Gaia archive); Hipparcos 2007 (25.14 ± 0.86 mas) has a poor fit and agrees within 1.4σ",
+  "distance_ly": 122.1,
+  "distance_ly_err": 3.0,
+  "distance_method": "parallax",
+  "light_left_year": 1905,
+  "earth_event": null,
+  "earth_event_source": null,
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=364785939116867072",
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=4436"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Mu_Andromedae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Mu_Andromedae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Mu_Andromedae"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Mu_Andromedae"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Mu_Andromedae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 11569,
+  "designation": "ι Cas",
+  "proper": "Huagai",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 11569 resolves to * iot Cas = HD 15089; no Gaia DR3 entry linked to the system in SIMBAD; SIMBAD spectral type A3IIIpSr+F5V.",
+  "spectral_type": "A5p Sr (Ap star)",
+  "v_mag": 4.46,
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": 1.74,
+  "rotation_method": "photometric/magnetic period, assumed to be the rotation period (oblique rotator; Kuschnig et al. 1998 Doppler imaging)",
+  "age_myr": null,
+  "multiplicity": "quintuple system (WDS 02291+6724): Ap primary, G-type companion (~0.98 M☉), and a further close pair Ca/Cb",
+  "variability": "α² CVn variable, V 4.45–4.53, period 1.74 d",
+  "planets": null,
+  "fun_fact": "A small telescope shows it as a pretty triple star; the brightest member is a magnetic star whose brightness changes slightly every 1.74 days as it rotates.",
+  "caveats": "DISTANCE: Gaia DR3 parallax of ι Cas A (22.080 ± 0.118 mas, RUWE 1.03), confirmed by the bound companion ι Cas C (22.117 ± 0.065 mas). The older ~133 ly comes from Hipparcos 2007 (24.55 ± 0.81 mas), whose fit is poor for this multiple star. Polar magnetic field ~1500 G, obliquity ~70° (1998 study). IAU name Huagai adopted by the WGSN on 25 December 2025.",
+  "parallax_mas": 22.0801,
+  "parallax_err_mas": 0.1178,
+  "parallax_source": "Gaia DR3 of ι Cas A (source 517650349234855424, RUWE 1.03); ι Cas C (22.117 ± 0.065 mas) agrees",
+  "distance_ly": 147.7,
+  "distance_ly_err": 0.8,
+  "distance_method": "parallax",
+  "light_left_year": 1879,
+  "earth_event": "Thomas Edison first demonstrated his electric light bulb in public, at Menlo Park (31 December 1879)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Thomas_Edison",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=517650349234855424",
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=517650143080142592"
+   ],
+   "rotation": [
+    "https://arxiv.org/pdf/astro-ph/9805243",
+    "https://en.wikipedia.org/wiki/Iota_Cassiopeiae"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Iota_Cassiopeiae",
+    "https://astro.ulb.ac.be/msc/system/02291+6724/?nav=5"
+   ],
+   "variability": [
+    "https://en.wikipedia.org/wiki/Iota_Cassiopeiae"
+   ],
+   "name": [
+    "https://iau.org/IAU/News/Ann2026/New-Star-Names-2026.aspx"
+   ]
+  },
+  "confirmed_by": {
+   "rotation": 2
+  }
+ },
+ {
+  "hip": 5542,
+  "designation": "θ Cas",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 5542 resolves to * tet Cas = HD 6961; Gaia DR3 411601907281189504; SIMBAD spectral type A7V.",
+  "spectral_type": "A7 V",
+  "v_mag": 4.34,
+  "teff_k": null,
+  "radius_rsun": 2.5,
+  "radius_err": null,
+  "mass_msun": 1.9,
+  "luminosity_lsun": 23,
+  "vsini_kms": 103,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 650,
+  "multiplicity": "no companion reported (described as solitary)",
+  "variability": "suspected δ Scuti variable",
+  "planets": null,
+  "fun_fact": "It spins at least 103 km/s at its equator, about 50 times faster than the Sun.",
+  "caveats": "Hipparcos 24.42 ± 0.24 mas (133.6 ly) vs Gaia 23.88 (136.6 ly). Teff 7954 K (newer) vs 8202 ± 279 K (older), omitted. Possible member of the Hyades leading tidal tail (Wikipedia). HYG spectral type 'A7Vvar'.",
+  "parallax_mas": 23.8844,
+  "parallax_err_mas": 0.1136,
+  "parallax_source": "Gaia DR3 (source 411601907281189504, RUWE 0.95; checked in the Gaia archive)",
+  "distance_ly": 136.6,
+  "distance_ly_err": 0.6,
+  "distance_method": "parallax",
+  "light_left_year": 1890,
+  "earth_event": "Nellie Bly finished her record trip around the world in 72 days (25 January 1890)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Nellie_Bly",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=411601907281189504"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Theta_Cassiopeiae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Theta_Cassiopeiae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Theta_Cassiopeiae"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Theta_Cassiopeiae"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/Theta_Cassiopeiae"
+   ],
+   "variability": [
+    "https://en.wikipedia.org/wiki/Theta_Cassiopeiae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 1473,
+  "designation": "σ And",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 1473 resolves to * sig And = HD 1404; Gaia DR3 378607281314502016; SIMBAD spectral type A2V.",
+  "spectral_type": "A2 V",
+  "v_mag": 4.51,
+  "teff_k": 8929,
+  "radius_rsun": 2.13,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": 21.2,
+  "vsini_kms": 123,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 450,
+  "multiplicity": null,
+  "variability": null,
+  "planets": "no planets known; warm debris disc detected by Spitzer (model dust distance ~20 au, ~133 K)",
+  "fun_fact": "The Spitzer Space Telescope detected warm dust circling it, a sign of a debris disc left over from planet formation.",
+  "caveats": "DISTANCE: Hipparcos 2007 (24.20 ± 0.21 mas, 134.8 ly) is used because the Gaia DR3 solution has RUWE 1.97 and differs by 4% (3.4σ); AT-HYG uses the DR3 value (140.3 ly). Luminosity attributed to Gáspár et al. (2016). Values via Wikipedia; primary papers not checked.",
+  "parallax_mas": 24.2,
+  "parallax_err_mas": 0.21,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); Gaia DR3 23.2542 ± 0.1809 mas (140.3 ly) not used because its RUWE is 1.97",
+  "distance_ly": 134.8,
+  "distance_ly_err": 1.2,
+  "distance_method": "parallax",
+  "light_left_year": 1892,
+  "earth_event": "New Zealand became the first self-governing country to give women the vote in national elections (19 September 1893)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=1473"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Sigma_Andromedae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Sigma_Andromedae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Sigma_Andromedae"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/Sigma_Andromedae"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/Sigma_Andromedae"
+   ],
+   "planets": [
+    "https://en.wikipedia.org/wiki/Sigma_Andromedae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 116805,
+  "designation": "κ And",
+  "proper": "Kaffalmusalsala",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 116805 resolves to * kap And = HD 222439; Gaia DR3 1926476042681491712; SIMBAD spectral type B9IVn.",
+  "spectral_type": "B9 IVn",
+  "v_mag": 4.15,
+  "teff_k": null,
+  "radius_rsun": 2.11,
+  "radius_err": null,
+  "mass_msun": 2.77,
+  "luminosity_lsun": null,
+  "vsini_kms": 160,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 47,
+  "multiplicity": "wide substellar companion κ And b (directly imaged)",
+  "variability": null,
+  "planets": "κ And b: directly imaged companion; ~15 Jupiter masses for an age of 36 ± 8 Myr (2025 JWST/MIRI paper), up to ~50 MJ if the system is ~220 Myr old (Hinkley et al. 2013) — near the planet / brown-dwarf boundary",
+  "fun_fact": "A young companion called κ Andromedae b, more than ten times Jupiter's mass, has been photographed directly beside this star.",
+  "caveats": "Distance agrees with Hipparcos-based HYG (168.4 ly). Rapid rotator (~85% of critical, inclination ~30°): radius is 2.30 R☉ equatorial / 1.96 R☉ polar (Jones et al. 2016); 2.11 R☉ from the 2025 table. Age disputed: 47 (+27/−40) Myr (interferometry) vs ~220 ± 100 Myr (Hinkley et al. 2013); companion mass depends on this. v sin i literature 160–162 km/s (2025 table 142 km/s). No rotation period found. IAU name Kaffalmusalsala (\"hand of the chained woman\") adopted by the WGSN on 8 May 2025.",
+  "parallax_mas": 19.4064,
+  "parallax_err_mas": 0.2104,
+  "parallax_source": "Gaia DR3 (source 1926476042681491712, RUWE 1.91; checked in the Gaia archive); agrees with Hipparcos 2007, 19.37 ± 0.19 mas",
+  "distance_ly": 168.1,
+  "distance_ly_err": 1.8,
+  "distance_method": "parallax",
+  "light_left_year": 1859,
+  "earth_event": "Charles Darwin published 'On the Origin of Species' (24 November 1859)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=1926476042681491712"
+   ],
+   "radius": [
+    "https://arxiv.org/pdf/2509.03624",
+    "https://arxiv.org/pdf/1604.02176"
+   ],
+   "mass": [
+    "https://arxiv.org/pdf/2509.03624"
+   ],
+   "vsini": [
+    "https://arxiv.org/pdf/1604.02176"
+   ],
+   "age": [
+    "https://arxiv.org/pdf/1604.02176",
+    "https://en.wikipedia.org/wiki/Kappa_Andromedae"
+   ],
+   "planets": [
+    "https://arxiv.org/pdf/2509.03624",
+    "https://arxiv.org/pdf/1309.3372",
+    "https://arxiv.org/pdf/1308.3859"
+   ],
+   "name": [
+    "https://iau.org/IAU/News/Ann2026/New-Star-Names-2026.aspx"
+   ]
+  },
+  "confirmed_by": {
+   "age": 2
+  }
+ },
+ {
+  "hip": 5586,
+  "designation": "τ Psc",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 5586 resolves to * tau Psc = HD 7106; Gaia DR3 309966797615673856; SIMBAD spectral type K0.5IIIb.",
+  "spectral_type": "K0.5 IIIb",
+  "v_mag": 4.51,
+  "teff_k": 4624,
+  "radius_rsun": 10,
+  "radius_err": null,
+  "mass_msun": 1.69,
+  "luminosity_lsun": 44.7,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 2270,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is an orange giant about ten times the Sun's width, now fusing helium in its core.",
+  "caveats": "DISTANCE: Gaia DR3 (RUWE 1.15) replaces Hipparcos 2007 (19.32 ± 0.24 mas, 168.8 ly). Radius/Teff/L attributed by Wikipedia to Massarotti et al. (2008); red-clump status per Wikipedia. v sin i omitted: modern values disagree (2.2 km/s, Massarotti et al. 2008; < 1 km/s, De Medeiros & Mayor 1999).",
+  "parallax_mas": 18.9653,
+  "parallax_err_mas": 0.1506,
+  "parallax_source": "Gaia DR3 (source 309966797615673856, RUWE 1.15; checked in the Gaia archive)",
+  "distance_ly": 172.0,
+  "distance_ly_err": 1.4,
+  "distance_method": "parallax",
+  "light_left_year": 1855,
+  "earth_event": "David Livingstone became the first European to see Victoria Falls (November 1855)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Victoria_Falls",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=309966797615673856"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Tau_Piscium"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Tau_Piscium"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Tau_Piscium"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Tau_Piscium"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/Tau_Piscium"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 111674,
+  "designation": "9 Lac",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 111674 resolves to *   9 Lac = HD 214454; Gaia DR3 2001858044491733888; SIMBAD spectral type A9VkA7mA6.",
+  "spectral_type": "A9 V (HYG: A8 IV)",
+  "v_mag": 4.64,
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": 105,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 513,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is a white star that spins at least 105 km/s at its equator, about 50 times faster than the Sun.",
+  "caveats": "DISTANCE: Gaia DR3 (RUWE 1.02) replaces Hipparcos 2007 (19.00 ± 0.19 mas, 171.7 ly). Radius/Teff/mass conflict between versions (3.28 R☉, 7464 K, 1.71 M☉ vs 2.1 R☉, 7614 K, 1.59 M☉) and are omitted. Age 513 Myr from David & Hillenbrand (2015).",
+  "parallax_mas": 18.6783,
+  "parallax_err_mas": 0.1519,
+  "parallax_source": "Gaia DR3 (source 2001858044491733888, RUWE 1.02; checked in the Gaia archive)",
+  "distance_ly": 174.6,
+  "distance_ly_err": 1.4,
+  "distance_method": "parallax",
+  "light_left_year": 1852,
+  "earth_event": "Henri Giffard made the first powered airship flight, from Paris to Élancourt (24 September 1852)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Henri_Giffard",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=2001858044491733888"
+   ],
+   "vsini": [
+    "https://en.wikipedia.org/wiki/9_Lacertae",
+    "https://ui.adsabs.harvard.edu/abs/2007A%26A...463..671R"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/9_Lacertae",
+    "https://ui.adsabs.harvard.edu/abs/2015ApJ...804..146D"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 117301,
+  "designation": "τ Cas",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 117301 resolves to * tau Cas = HD 223165; Gaia DR3 1999333119114597632; SIMBAD spectral type K1-IIIa.",
+  "spectral_type": "K1 IIIa",
+  "v_mag": 4.88,
+  "teff_k": 4617,
+  "radius_rsun": 10,
+  "radius_err": null,
+  "mass_msun": 1.44,
+  "luminosity_lsun": 40,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 3900,
+  "multiplicity": null,
+  "variability": "suspected variable of unknown type",
+  "planets": null,
+  "fun_fact": "It is an orange giant star about ten times the Sun's width and roughly 40 times as luminous.",
+  "caveats": "Gaia DR3 and Hipparcos (18.75 ± 0.20 mas) agree. Physical values from Wikipedia, primary papers not checked. v sin i 1.1 ± 1.0 km/s (De Medeiros & Mayor 1999) is the lower of two modern values (5.9 km/s, Massarotti et al. 2008), so it is the safe lower limit. v sin i omitted: 1.1 ± 1.0 km/s (De Medeiros & Mayor 1999) is consistent with zero.",
+  "parallax_mas": 18.7789,
+  "parallax_err_mas": 0.0802,
+  "parallax_source": "Gaia DR3 (source 1999333119114597632, RUWE 0.81; checked in the Gaia archive)",
+  "distance_ly": 173.7,
+  "distance_ly_err": 0.7,
+  "distance_method": "parallax",
+  "light_left_year": 1853,
+  "earth_event": "Commodore Matthew Perry's US warships arrived in Japan (8 July 1853)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Perry_Expedition",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=1999333119114597632"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Tau_Cassiopeiae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Tau_Cassiopeiae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Tau_Cassiopeiae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Tau_Cassiopeiae"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/Tau_Cassiopeiae"
+   ],
+   "variability": [
+    "https://en.wikipedia.org/wiki/Tau_Cassiopeiae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2
+  }
+ },
+ {
+  "hip": 3414,
+  "designation": "π Cas",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 3414 resolves to * pi. Cas = HD 4058; Gaia DR3 390019868412760832; SIMBAD spectral type A5V.",
+  "spectral_type": "A5 V + A5 V",
+  "v_mag": 4.95,
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": null,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "double-lined spectroscopic binary, P ≈ 2 d, circular orbit, two similar A5 V stars; possible white-dwarf wide companion at ~1700 au (MSC)",
+  "variability": "rotating ellipsoidal variable (brightness varies at half the orbital period)",
+  "planets": null,
+  "fun_fact": "It is really two similar white stars that whirl around each other in about two days, so close that tides stretch them and the system's light wobbles slightly.",
+  "caveats": "Distance agrees with Hipparcos-based HYG (175.1 ly). Radius (1.5 vs 1.9 R☉), mass (1.76 vs 1.82 M☉) and v sin i (40 vs 60/65 km/s) differ between Wikipedia revisions and are omitted; Teff 8392 ± 285 K listed. Exact orbital period not obtained.",
+  "parallax_mas": 18.6293,
+  "parallax_err_mas": 0.1142,
+  "parallax_source": "Gaia DR3 (source 390019868412760832, RUWE 0.97; checked in the Gaia archive)",
+  "distance_ly": 175.1,
+  "distance_ly_err": 1.1,
+  "distance_method": "parallax",
+  "light_left_year": 1852,
+  "earth_event": "Harriet Beecher Stowe's novel 'Uncle Tom's Cabin' was published as a book (20 March 1852)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Uncle_Tom's_Cabin",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=390019868412760832"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Pi_Cassiopeiae",
+    "https://astro.ulb.ac.be/msc/system/00435+4701/"
+   ],
+   "variability": [
+    "https://en.wikipedia.org/wiki/Pi_Cassiopeiae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2
+  }
+ },
+ {
+  "hip": 113919,
+  "designation": "3 And",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 113919 resolves to *   3 And = HD 218031; Gaia DR3 1985791121590368640; SIMBAD spectral type K0IIIb.",
+  "spectral_type": "K0 IIIb",
+  "v_mag": 4.64,
+  "teff_k": 4668,
+  "radius_rsun": 10,
+  "radius_err": null,
+  "mass_msun": 1.71,
+  "luminosity_lsun": 49,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 2270,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is an orange giant in the 'red clump' stage, meaning it is fusing helium in its core.",
+  "caveats": "DISTANCE: Gaia DR3 (17.2629 ± 0.0918 mas, RUWE 0.92). The previous 17.98 mas (181.4 ly) was the Gaia DR2 value; Hipparcos 2007 gives 18.46 ± 0.19 mas. Teff from Luck (2015), mass from Massarotti et al. (2008) per Wikipedia. v sin i omitted: modern values disagree (2.9 km/s, Massarotti et al. 2008; < 1 km/s, De Medeiros & Mayor 1999).",
+  "parallax_mas": 17.2629,
+  "parallax_err_mas": 0.0918,
+  "parallax_source": "Gaia DR3 (source 1985791121590368640, RUWE 0.92; checked in the Gaia archive)",
+  "distance_ly": 188.9,
+  "distance_ly_err": 1.0,
+  "distance_method": "parallax",
+  "light_left_year": 1838,
+  "earth_event": "Friedrich Bessel published the first measurement of the distance to a star other than the Sun, 61 Cygni (1838)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/61_Cygni",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=1985791121590368640"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/3_Andromedae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/3_Andromedae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/3_Andromedae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/3_Andromedae"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/3_Andromedae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 7607,
+  "designation": "51 And",
+  "proper": "Nembus",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 7607 resolves to * ups Per = HD 9927; Gaia DR3 399402894487590144; SIMBAD spectral type K3-IIICN0.5.",
+  "spectral_type": "K3− III CN0.5",
+  "v_mag": 3.59,
+  "teff_k": null,
+  "radius_rsun": 20.9,
+  "radius_err": null,
+  "mass_msun": 1.8,
+  "luminosity_lsun": 142,
+  "vsini_kms": 2.78,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is an orange giant star roughly 20 times as wide as the Sun.",
+  "caveats": "DISTANCE: Gaia DR3 (18.55 ± 0.20 mas, RUWE 3.1) agrees with Hipparcos 2007 (18.41 ± 0.18 mas, 177.2 ly); the previous 19.25 mas (169 ly) was Gaia DR2. Radius 20.9–21.5 R☉ across versions (Baines et al. cited); Teff conflicting (4316 vs 4951 K) and omitted; mass 1.75–2.3 M☉ across versions. v sin i: 2.78 km/s (Hekker & Meléndez 2007) is the lower of two modern values (5.9 km/s, Massarotti et al. 2008).",
+  "parallax_mas": 18.5489,
+  "parallax_err_mas": 0.1999,
+  "parallax_source": "Gaia DR3 (source 399402894487590144, RUWE 3.11; checked in the Gaia archive); agrees with Hipparcos 2007, 18.41 ± 0.18 mas",
+  "distance_ly": 175.8,
+  "distance_ly_err": 1.9,
+  "distance_method": "parallax",
+  "light_left_year": 1851,
+  "earth_event": "The Great Exhibition, the first world's fair, opened in London's Crystal Palace (1 May 1851)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Great_Exhibition",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=399402894487590144",
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=7607"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/51_Andromedae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/51_Andromedae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/51_Andromedae"
+   ],
+   "vsini": [
+    "https://ui.adsabs.harvard.edu/abs/2007A%26A...475.1003H"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2
+  }
+ },
+ {
+  "hip": 9977,
+  "designation": "58 And",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 9977 resolves to *  58 And = HD 13041; Gaia DR3 332221252264204544; SIMBAD spectral type A5IV-V.",
+  "spectral_type": "A5 IV-V",
+  "v_mag": 4.78,
+  "teff_k": 8875,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": 2,
+  "luminosity_lsun": 36,
+  "vsini_kms": 133,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 425,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It spins at least 133 km/s at its equator, more than 60 times as fast as the Sun.",
+  "caveats": "DISTANCE: Gaia DR3 (17.25 ± 0.19 mas, RUWE 1.66) agrees with Hipparcos 2007 (17.04 ± 0.27 mas); the previous 17.53 mas (186 ly) was Gaia DR2. Teff 8875 ± 302 K, mass 2.00 M☉ and age 425 Myr (mean; 68% range 402–700 Myr) from David & Hillenbrand (2015), checked in their VizieR table J/ApJ/804/146 (row HIP 9977, HD 13041). Luminosity 36 L☉ from XHIP via Wikipedia. Wikipedia radius 1.9 R☉ is inconsistent with L = 36 L☉ at 8875 K and is omitted. v sin i 133 km/s from Royer et al. (2002, 2007).",
+  "parallax_mas": 17.2479,
+  "parallax_err_mas": 0.1932,
+  "parallax_source": "Gaia DR3 (source 332221252264204544, RUWE 1.66; checked in the Gaia archive); agrees with Hipparcos 2007, 17.04 ± 0.27 mas",
+  "distance_ly": 189.1,
+  "distance_ly_err": 2.1,
+  "distance_method": "parallax",
+  "light_left_year": 1838,
+  "earth_event": "Louis Daguerre's photographic process was presented to the world in Paris (19 August 1839)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Daguerreotype",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=332221252264204544",
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=9977"
+   ],
+   "teff": [
+    "https://ui.adsabs.harvard.edu/abs/2015ApJ...804..146D",
+    "https://en.wikipedia.org/wiki/58_Andromedae"
+   ],
+   "mass": [
+    "https://ui.adsabs.harvard.edu/abs/2015ApJ...804..146D",
+    "https://en.wikipedia.org/wiki/58_Andromedae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/58_Andromedae"
+   ],
+   "vsini": [
+    "https://ui.adsabs.harvard.edu/abs/2007A%26A...463..671R"
+   ],
+   "age": [
+    "https://ui.adsabs.harvard.edu/abs/2015ApJ...804..146D",
+    "https://en.wikipedia.org/wiki/58_Andromedae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 2
+  }
+ },
+ {
+  "hip": 6692,
+  "designation": "ψ Cas",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 6692 resolves to * psi Cas = HD 8491; Gaia DR3 531667443164972416; SIMBAD spectral type K0III-IIIbCN0.5.",
+  "spectral_type": "K0 III",
+  "v_mag": 4.72,
+  "teff_k": 4442,
+  "radius_rsun": 11,
+  "radius_err": null,
+  "mass_msun": 2.5,
+  "luminosity_lsun": 44,
+  "vsini_kms": 1.5,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 5200,
+  "multiplicity": "binary (primary ψ Cas A plus a faint companion)",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is an orange giant about 11 times the Sun's width, fusing helium in its core.",
+  "caveats": "DISTANCE: Hipparcos 2007 (16.72 ± 0.18 mas, 195.1 ly) is used because the Gaia DR3 solution has RUWE 2.24 and differs by 2.9% (2.3σ); AT-HYG uses the DR3 value (200.8 ly). Older values 12 R☉, 50 L☉, 4952 K. A 2.5 M☉ mass with a 5.2 Gyr age is internally inconsistent; treat mass/age as doubtful. Companion details not obtained. v sin i 1.5 ± 1.0 km/s (De Medeiros & Mayor 1999) is the only modern value.",
+  "parallax_mas": 16.72,
+  "parallax_err_mas": 0.18,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); Gaia DR3 16.2403 ± 0.1061 mas (200.8 ly) not used because its RUWE is 2.24",
+  "distance_ly": 195.1,
+  "distance_ly_err": 2.1,
+  "distance_method": "parallax",
+  "light_left_year": 1832,
+  "earth_event": "Charles Darwin set sail on HMS Beagle's voyage around the world (27 December 1831)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=6692"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Psi_Cassiopeiae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Psi_Cassiopeiae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Psi_Cassiopeiae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Psi_Cassiopeiae"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/Psi_Cassiopeiae"
+   ],
+   "vsini": [
+    "https://ui.adsabs.harvard.edu/abs/1999A%26AS..139..433D"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 5447,
+  "designation": "β And",
+  "proper": "Mirach",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 5447 resolves to * bet And = HD 6860; no Gaia DR3 entry linked to the system in SIMBAD; SIMBAD spectral type M0+IIIa.",
+  "spectral_type": "M0 III",
+  "v_mag": 2.07,
+  "teff_k": 3802,
+  "radius_rsun": 86.4,
+  "radius_err": null,
+  "mass_msun": 2.49,
+  "luminosity_lsun": 1675,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "substellar (likely brown-dwarf) companion from long-period radial-velocity variations (Lee et al. 2023, A&A 678, A106); a 14th-mag optical companion is also listed",
+  "variability": "semi-regular variable (suspected), V 2.01–2.10",
+  "planets": "candidate brown-dwarf companion (Lee et al. 2023), parameters not obtained",
+  "fun_fact": "It is the usual starting point for finding the Andromeda Galaxy: hop from Mirach through Mu Andromedae and the galaxy appears a little farther on.",
+  "caveats": "Radius 86–100 R☉ and luminosity 1675–2000 L☉ across sources; older mass estimates 3–4 M☉. Companion claim is from one RV study. Gaia not used (V = 2.07, saturated).",
+  "parallax_mas": 16.52,
+  "parallax_err_mas": 0.56,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); too bright for Gaia, which gives no DR3 parallax",
+  "distance_ly": 197.4,
+  "distance_ly_err": 6.7,
+  "distance_method": "parallax",
+  "light_left_year": 1830,
+  "earth_event": "Stephenson's 'Rocket' locomotive won the Rainhill steam trials in England (October 1829)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Rainhill_trials",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=5447"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Mirach"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Mirach"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Mirach"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Mirach"
+   ],
+   "variability": [
+    "https://en.wikipedia.org/wiki/Mirach"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Mirach"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 4422,
+  "designation": "Ups-22 Cas",
+  "proper": "Castula",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 4422 resolves to * ups02 Cas = HD 5395; Gaia DR3 425940947659705600; SIMBAD spectral type G8.5IIIbFe-0.5.",
+  "spectral_type": "G8 IIIb Fe−0.5",
+  "v_mag": 4.62,
+  "teff_k": null,
+  "radius_rsun": 10.44,
+  "radius_err": null,
+  "mass_msun": null,
+  "luminosity_lsun": 55.3,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "no companion detected (barium star; mass transfer from a companion suspected)",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Its atmosphere is unusually rich in barium, which astronomers think may have been dumped there by a companion star that has not been seen.",
+  "caveats": "Radius +0.24/−0.50 R☉ (asymmetric). Gaia DR2 gave 17.29 mas (189 ly). [Fe/H] = −0.35. Name Castula approved by WGSN on 5 Sep 2017 (from Bayer's Uranometria). v sin i 0.54 ± 0.38 km/s (Jofré et al. 2015); other modern values are 0 (Massarotti et al. 2008) and 2.16 km/s (Hekker & Meléndez 2007). v sin i omitted: 0.54 ± 0.38 km/s (Jofré et al. 2015) is consistent with zero.",
+  "parallax_mas": 16.6465,
+  "parallax_err_mas": 0.0859,
+  "parallax_source": "Gaia DR3 (source 425940947659705600, RUWE 0.85; checked in the Gaia archive)",
+  "distance_ly": 195.9,
+  "distance_ly_err": 1.0,
+  "distance_method": "parallax",
+  "light_left_year": 1831,
+  "earth_event": "Michael Faraday discovered electromagnetic induction (29 August 1831)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Electromagnetic_induction",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=425940947659705600"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Upsilon2_Cassiopeiae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Upsilon2_Cassiopeiae"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Upsilon2_Cassiopeiae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 115088,
+  "designation": "ο Cep",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 115088 resolves to * omi Cep = HD 219916; no Gaia DR3 entry linked to the system in SIMBAD; SIMBAD spectral type G8.5III-IIIbFe-0.5.",
+  "spectral_type": "G8.5 III-IIIb Fe−0.5",
+  "v_mag": 4.75,
+  "teff_k": null,
+  "radius_rsun": null,
+  "radius_err": null,
+  "mass_msun": 2.35,
+  "luminosity_lsun": 51,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": "visual binary: giant primary (2.35 ± 0.15 M☉) + F-type main-sequence secondary (1.29 M☉), P = 1505 ± 40 yr, e = 0.439",
+  "variability": null,
+  "planets": null,
+  "fun_fact": "Its giant star has a smaller companion that takes about 1,500 years to complete one orbit.",
+  "caveats": "Distance from ο Cep A's Gaia DR3 parallax, confirmed by ο Cep B (16.336 ± 0.049 mas) and Hipparcos 2007 (16.06 ± 0.36 mas). Spectral type from Keenan & McNeil (1989) via SIMBAD (others give G8 III or K0 III). No sourced radius or Teff. v sin i omitted: only an upper limit (< 2.1 km/s, De Medeiros & Mayor 1999) and 1970 values exist.",
+  "parallax_mas": 16.3251,
+  "parallax_err_mas": 0.0854,
+  "parallax_source": "Gaia DR3 of ο Cep A (source 2213911506286166400, RUWE 2.2); ο Cep B gives 16.336 ± 0.049 mas and Hipparcos 2007 16.06 ± 0.36 mas, both in agreement",
+  "distance_ly": 199.8,
+  "distance_ly_err": 1.0,
+  "distance_method": "parallax",
+  "light_left_year": 1827,
+  "earth_event": "John James Audubon began publishing 'The Birds of America' (1827)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/The_Birds_of_America",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=2213911506286166400",
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=2213911506281422208"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+115088"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Omicron_Cephei"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Omicron_Cephei"
+   ],
+   "multiplicity": [
+    "https://en.wikipedia.org/wiki/Omicron_Cephei"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 7294,
+  "designation": "χ Cas",
+  "proper": null,
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 7294 resolves to * chi Cas = HD 9408; Gaia DR3 509342237530006016; SIMBAD spectral type G9IIIb.",
+  "spectral_type": "G9 IIIb",
+  "v_mag": 4.68,
+  "teff_k": 4746,
+  "radius_rsun": 10.27,
+  "radius_err": 0.32,
+  "mass_msun": 2.04,
+  "luminosity_lsun": 67.6,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": 1000,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is a giant star about ten times the Sun's width, in the 'red clump' stage where it fuses helium in its core.",
+  "caveats": "Hipparcos 15.67 ± 0.39 mas (208 ly) vs Gaia DR3 16.26 (201 ly), within 1.5σ. Earth event (1825) is within ±1 yr of light-left year 1826. [Fe/H] −0.34. v sin i 0.44 ± 0.45 km/s (Jofré et al. 2015), the lowest modern value; others are 1.1 ± 1.0 (De Medeiros & Mayor 1999) and 2.2 (Massarotti et al. 2008). v sin i omitted: 0.44 ± 0.45 km/s (Jofré et al. 2015) is consistent with zero.",
+  "parallax_mas": 16.2553,
+  "parallax_err_mas": 0.095,
+  "parallax_source": "Gaia DR3 (source 509342237530006016, RUWE 1.71; checked in the Gaia archive); Hipparcos 2007 (15.67 ± 0.39 mas) agrees within 1.5σ",
+  "distance_ly": 200.6,
+  "distance_ly_err": 1.2,
+  "distance_method": "parallax",
+  "light_left_year": 1826,
+  "earth_event": "The Stockton and Darlington Railway, the first public railway to use steam locomotives, opened in England (27 September 1825)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=509342237530006016"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Chi_Cassiopeiae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Chi_Cassiopeiae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Chi_Cassiopeiae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Chi_Cassiopeiae"
+   ],
+   "age": [
+    "https://en.wikipedia.org/wiki/Chi_Cassiopeiae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 6411,
+  "designation": "ξ And",
+  "proper": "Adhil",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 6411 resolves to * ksi And = HD 8207; Gaia DR3 398030875774246656; SIMBAD spectral type K0-IIIb.",
+  "spectral_type": "K0 IIIb",
+  "v_mag": 4.87,
+  "teff_k": null,
+  "radius_rsun": 10,
+  "radius_err": null,
+  "mass_msun": 2.5,
+  "luminosity_lsun": 45.7,
+  "vsini_kms": null,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": null,
+  "planets": null,
+  "fun_fact": "It is an orange giant about ten times as wide as the Sun and roughly 46 times as luminous.",
+  "caveats": "Hipparcos 2007 15.21 ± 0.28 mas (214 ly) vs Gaia DR3 223 ly (4% apart); DR3 is used (RUWE 1.00). Teff conflicting (4656 vs 4842 K) and omitted. v sin i omitted: the only modern value is 0 km/s (Massarotti et al. 2008).",
+  "parallax_mas": 14.6042,
+  "parallax_err_mas": 0.1028,
+  "parallax_source": "Gaia DR3 (source 398030875774246656, RUWE 1.00; checked in the Gaia archive)",
+  "distance_ly": 223.3,
+  "distance_ly_err": 1.6,
+  "distance_method": "parallax",
+  "light_left_year": 1804,
+  "earth_event": "Richard Trevithick's engine made the first railway journey by a steam locomotive, in Wales (21 February 1804)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Richard_Trevithick",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/355/gaiadr3&Source=398030875774246656"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Xi_Andromedae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Xi_Andromedae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Xi_Andromedae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ },
+ {
+  "hip": 3179,
+  "designation": "α Cas",
+  "proper": "Schedar",
+  "identity_check": "SIMBAD (Harvard mirror, 2026-12-09): HIP 3179 resolves to * alf Cas = HD 3712; Gaia DR3 418551920284673408; SIMBAD spectral type K0-IIIa.",
+  "spectral_type": "K0 IIIa",
+  "v_mag": 2.24,
+  "teff_k": 4625,
+  "radius_rsun": 43.14,
+  "radius_err": 1.5,
+  "mass_msun": 4.98,
+  "luminosity_lsun": 734,
+  "vsini_kms": 4.9,
+  "rotation_period_days": null,
+  "rotation_method": null,
+  "age_myr": null,
+  "multiplicity": null,
+  "variability": "suspected variable; no variability detected in Hipparcos epoch photometry or 3 years of SMEI data",
+  "planets": null,
+  "fun_fact": "Reports from the 1800s claimed it changes brightness, but modern measurements, including from the Hipparcos satellite, show no significant variation.",
+  "caveats": "Spectral type K0 IIIa (Keenan & McNeil 1989, via SIMBAD and Wikipedia). Limb-darkened angular diameter 5.62 ± 0.06 mas (1998 interferometry) implies ~42 R☉ at this parallax, consistent with 43.1 R☉. Older listings: 45 R☉, 676–794 L☉, 3.98–4.5 M☉, 4476–4552 K. v sin i 4.9 ± 0.4 km/s (Gray & Toner 1986, Fourier analysis) is the lowest modern value; others are 5.1 ± 1.0 (De Medeiros & Mayor 1999), 6.71 (Hekker & Meléndez 2007) and 8.5 (Massarotti et al. 2008).",
+  "parallax_mas": 14.29,
+  "parallax_err_mas": 0.15,
+  "parallax_source": "Hipparcos 2007 (van Leeuwen); too bright for a reliable Gaia parallax (DR3 14.09 ± 0.50 mas, RUWE 3.3)",
+  "distance_ly": 228.2,
+  "distance_ly_err": 2.4,
+  "distance_method": "parallax",
+  "light_left_year": 1799,
+  "earth_event": "French soldiers in Egypt found the Rosetta Stone (15 July 1799)",
+  "earth_event_source": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+  "sources": {
+   "parallax": [
+    "https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=I/311/hip2&HIP=3179"
+   ],
+   "spectral_type": [
+    "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=HIP+3179",
+    "https://en.wikipedia.org/wiki/Alpha_Cassiopeiae"
+   ],
+   "teff": [
+    "https://en.wikipedia.org/wiki/Alpha_Cassiopeiae"
+   ],
+   "radius": [
+    "https://en.wikipedia.org/wiki/Alpha_Cassiopeiae"
+   ],
+   "mass": [
+    "https://en.wikipedia.org/wiki/Alpha_Cassiopeiae"
+   ],
+   "luminosity": [
+    "https://en.wikipedia.org/wiki/Alpha_Cassiopeiae"
+   ],
+   "vsini": [
+    "https://ui.adsabs.harvard.edu/abs/1986ApJ...310..277G"
+   ],
+   "variability": [
+    "https://arxiv.org/pdf/0905.4223",
+    "https://en.wikipedia.org/wiki/Alpha_Cassiopeiae"
+   ]
+  },
+  "confirmed_by": {
+   "distance": 1
+  }
+ }
+]

@@ -13,10 +13,12 @@ public/                    everything that is served, and nothing else
   assets/catalog.js        the objects and their sky coordinates, and what each photograph marks
   assets/solutions.js      which piece of sky each photograph shows; written by `npm run solve`
   assets/wcs.js            sky to picture and back, from a solution
-  assets/explorer.js       the zoomable picture, the objects table, the comparison slider
+  assets/explorer.js       the zoomable picture, the objects table, the layer of checked stars, the comparison slider
+  assets/stars/<slug>.json every star in a photograph that passed every check; written by analysis/
   assets/site.css          all styles
   img/                     the pictures
 tools/                     solve, label and lookup: the labelling tools, run from npm
+analysis/                  measures every catalogued star in each picture: the numbers behind the stars layer
 tests/                     end-to-end tests driven by the catalogue, and a check of the sky maths
 .agents/setup              prepares an Amp orb: dependencies, the plate solver, its star index
 vercel.json                hosting: serves public/, no build, no install
@@ -64,11 +66,36 @@ The rest of the catalogue follows the same idea:
 - `label` fails when a star marker is more than 0.125% of the picture's width from the star it measures (6 pixels at 4800 wide), or when any marker is outside the frame.
 - A star marker that fails is never fixed by nudging it. Check its coordinates with `npm run lookup`. If they are right, leave the star unmarked and say why. There are two known causes: the solution is weakest in the far corners of a wide picture (stars there land up to 11 pixels out at 17 mm), and the check measures the brightest star near the marker, so a star with a brighter neighbour within 0.6% of the picture's width is measured against the neighbour.
 
+## Checking the stars
+
+Each photograph's page can show every catalogued star that the picture really contains, and says how each one was checked. `analysis/` produces them in Python. The site only reads its output, and neither the site nor CI runs it.
+
+```sh
+cd analysis
+pip install -r requirements.txt
+./run.sh fetch    # the star catalogues, about 330 MB, into analysis/cat/
+./run.sh solve    # fits its own lens model to each picture, starting from the site's plate solution
+./run.sh check    # looks for every catalogued star in each picture and runs every check
+./run.sh site     # writes public/assets/stars/<slug>.json and the numbers in each page's Checked section
+./run.sh gaia     # optional, needs the network: checks against Gaia DR3 and NASA TESS, into analysis/research/
+```
+
+Run `solve`, `check` and `site` after `npm run solve` for a replaced picture. Run `./run.sh fetch` once.
+
+How a star passes, and what else was checked:
+- **Where it is.** A star passes only if there is light within 2 pixels of where the star was that night. That is its catalogue position moved on by its own motion through space.
+- **Is it real?** The light must also be bright enough to be sure of, as bright and as coloured as the catalogue says, and not confusable with a neighbour.
+- **Could chance pass it?** The same checks are run on catalogue stars moved to places they are not, to measure how often chance would pass one.
+- **Where is it drawn?** A star is drawn from its sky position with the photograph's plate solution, like every marker. A star the solution would place more than 6 pixels from the light that was measured is left out.
+- **What else is there?** Every source the catalogue does not explain is checked against Gaia DR3, to find supernovae, novae or anything new. The researched temperatures, rotation speeds and spin periods are checked against Gaia and NASA's TESS where those measured them.
+
+`analysis/README.md` has the details and the results, and `analysis/results.json` has every number. `npm test` checks that each page's Checked section shows the numbers in its star file.
+
 ## Adding or replacing a photograph
 
 1. Put the pictures in `public/img/`: full size, a 1600 px preview, the stacked comparison and the single frame. When replacing a file, change its `?v=` number wherever it is referenced.
 2. For a new photograph, add an entry to `photos` in `public/assets/catalog.js` shaped like the others, with `spots`, `tour`, `sides` and `minz` empty. Copy an existing photograph folder in `public/` to the new slug and edit its text, and add the entry to the top of the list in `public/index.html`.
-3. Run `npm run solve -- <slug>`, then label it as above. A replaced picture needs only the solve and the label check: its markers follow the new solution.
+3. Run `npm run solve -- <slug>`, then label it as above. A replaced picture needs only the solve and the label check: its markers follow the new solution. Then run `analysis/run.sh solve check site` for its stars (see Checking the stars).
 4. Run `npm test`. The tests read the catalogue, so a new page is covered without changing them.
 
 ## Working rules

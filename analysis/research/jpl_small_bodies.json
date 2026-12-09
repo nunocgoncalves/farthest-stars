@@ -1,0 +1,23 @@
+{
+ "source": "NASA/JPL Small-Body Identification API, two-pass, V<13, 2026-12-08 21:38 UT, seen from about 64 N 22 W",
+ "in_frame": [
+  {
+   "photo": "wide",
+   "name": "96 Aegle (A868 DA)",
+   "v": 12.7,
+   "ra": 33.8994,
+   "dec": 36.851,
+   "x": 3723,
+   "y": 3159
+  }
+ ],
+ "all_listed": [
+  "101 Helena (A868 PA)",
+  "192 Nausikaa (A879 DA)",
+  "375 Ursula (A893 SB)",
+  "61 Danae (A860 RC)",
+  "96 Aegle (A868 DA)",
+  "224 Oceana (A882 FA)",
+  "72 Feronia (A861 KA)"
+ ]
+}

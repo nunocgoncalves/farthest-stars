@@ -1,0 +1,552 @@
+[
+ {
+  "object": "page",
+  "claim": "Header: 8 December 2026, 21:30-21:45 UTC near Reykjavik, field around the zenith in Cassiopeia",
+  "verdict": "correct",
+  "correct_value": "Local sidereal time at Reykjavik (21.9 W) is 1h13m at 21:30 UTC and 1h28m at 21:45 UTC, so the zenith is at RA ~1h15m, Dec +64 deg, i.e. in Cassiopeia between Ruchbah and Segin.",
+  "suggested_text": null,
+  "sources": [
+   "computed (IAU GMST formula)"
+  ]
+ },
+ {
+  "object": "page",
+  "claim": "53 exposures = 23 + 30; '8:50 minutes of starlight'; '23 frames · 3 min 50 s'",
+  "verdict": "correct",
+  "correct_value": "23+30=53; 53 x 10 s = 530 s = 8 min 50 s; 23 x 10 s = 3 min 50 s.",
+  "suggested_text": null,
+  "sources": [
+   "arithmetic"
+  ]
+ },
+ {
+  "object": "page",
+  "claim": "Noise drops with the square root of the frame count, so 23 frames are about five times cleaner",
+  "verdict": "correct",
+  "correct_value": "sqrt(23) = 4.8 for uncorrelated noise.",
+  "suggested_text": null,
+  "sources": [
+   "arithmetic"
+  ]
+ },
+ {
+  "object": "page",
+  "claim": "'~1 deg the sky turned around the pole during each sequence' / 'The sky turned about a degree around the pole in five minutes'",
+  "verdict": "imprecise",
+  "correct_value": "Sidereal rate is 15.04 deg/h = 0.25 deg/min. Wide run (>=3 min 50 s of exposure) turned >=0.96 deg; close run (>=5 min) turned >=1.25 deg. Five minutes is 1.25 deg.",
+  "suggested_text": "The sky turned a little over a degree around the pole in five minutes, so frames are rotated as well as shifted.",
+  "sources": [
+   "arithmetic"
+  ]
+ },
+ {
+  "object": "page",
+  "claim": "Lede/numbers/footer: 'The oldest light here left its galaxy 2.7 million years ago' / '2.73M years the oldest light in these photos has been travelling' / M33 'This is the oldest light in these photos'",
+  "verdict": "imprecise",
+  "correct_value": "M33 is the most distant object labelled, but the wide frame includes Mirach, and the galaxy NGC 404 ('Mirach's Ghost', mag ~10.3, ~10 million ly, 7 arcmin from Mirach) is in that field; its photons almost certainly reached the sensor even if lost in Mirach's glare. 'Oldest light labelled' is defensible; 'oldest light in these photos' is not provably true.",
+  "suggested_text": "This is the oldest light labelled in these photos.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/NGC_404",
+   "https://en.wikipedia.org/wiki/Mirach"
+  ]
+ },
+ {
+  "object": "page",
+  "claim": "Ruler label 'Milky Way ends · ~100,000 ly'",
+  "verdict": "imprecise",
+  "correct_value": "~100,000 ly is the commonly quoted diameter of the Milky Way's disc, not the distance from us to its edge (the Sun is ~26,000 ly from the centre; the edge in the Cassiopeia direction is a few tens of thousands of ly away).",
+  "suggested_text": "Milky Way is ~100,000 ly across",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Milky_Way"
+  ]
+ },
+ {
+  "object": "milkyway",
+  "claim": "Looking outward, away from the centre of the galaxy, through the Perseus Arm; dark lanes are dust",
+  "verdict": "correct",
+  "correct_value": "Cassiopeia lies at galactic longitude ~115-130 deg, i.e. outward of the Sun's orbit, looking across the Perseus Arm (NGC 663, NGC 457, Double Cluster are Perseus Arm objects).",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Perseus_Arm",
+   "https://arxiv.org/abs/2507.14125"
+  ]
+ },
+ {
+  "object": "all",
+  "claim": "J2000 coordinates in 'coords' fields",
+  "verdict": "correct",
+  "correct_value": "All coordinates match SIMBAD J2000 positions to within 1 arcmin (rounded, not truncated): e.g. eta Cas 00h49m06s +57d48m55s, Polaris 02h31m49s +89d15m51s, M33 01h33m51s +30d39m37s, gamma And 02h03m54s +42d19m47s.",
+  "suggested_text": null,
+  "sources": [
+   "https://simbad.cds.unistra.fr/simbad/"
+  ]
+ },
+ {
+  "object": "all",
+  "claim": "'earth:' fields",
+  "verdict": "imprecise",
+  "correct_value": "The 'earth' strings are never rendered (pickRuler uses o.left only), so they are dead data; several also go stale if the distance corrections below are applied (Almach, Polaris, Segin, NGC 663, NGC 7789, NGC 457, M103). Ruler headline years are computed as round(2026 - dist) and match the 'left' text for every object in the page as written.",
+  "suggested_text": null,
+  "sources": [
+   "index.html (pickRuler)"
+  ]
+ },
+ {
+  "object": "achird",
+  "claim": "Distance 19.4 ly / '19 light-years'; light left in 2007, the year the first iPhone went on sale",
+  "verdict": "correct",
+  "correct_value": "19.32 +/- 0.02 ly (current parallax 168.8 mas); 2026-19.3 = 2006.7 -> 2007. iPhone went on sale 29 June 2007.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eta_Cassiopeiae",
+   "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+  ]
+ },
+ {
+  "object": "achird",
+  "claim": "Yellow star a little larger than the Sun (G0 V); nearest star labelled",
+  "verdict": "correct",
+  "correct_value": "G0 V, radius ~1.04 R_sun; nearest labelled object.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eta_Cassiopeiae"
+  ]
+ },
+ {
+  "object": "achird",
+  "claim": "Small orange companion that circles it about every 480 years",
+  "verdict": "imprecise",
+  "correct_value": "Companion is K7 V; current orbit solution P = 472 yr (a = 70.6 AU, e = 0.49). 480 yr is an older value.",
+  "suggested_text": "A yellow star a little larger than the Sun, with a small orange companion that circles it about every 470 years.",
+  "sources": [
+   "https://arxiv.org/abs/2509.12334",
+   "https://en.wikipedia.org/wiki/Eta_Cassiopeiae"
+  ]
+ },
+ {
+  "object": "caph",
+  "claim": "Distance 54.7 ly; light left in 1971 while Apollo 15 astronauts drove the first car on the Moon",
+  "verdict": "correct",
+  "correct_value": "54.7 +/- 0.3 ly; 2026-54.7 = 1971.3. Apollo 15 (July-Aug 1971) first used the Lunar Roving Vehicle.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beta_Cassiopeiae",
+   "https://en.wikipedia.org/wiki/Apollo_15"
+  ]
+ },
+ {
+  "object": "caph",
+  "claim": "Kind: 'White subgiant'",
+  "verdict": "imprecise",
+  "correct_value": "Spectral type F2 III (sometimes F2 III-IV): an evolved giant/subgiant of yellow-white colour, not a white subgiant proper.",
+  "suggested_text": "β Cassiopeiae · Yellow-white giant",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Beta_Cassiopeiae",
+   "https://www.daviddarling.info/encyclopedia/C/Caph.html"
+  ]
+ },
+ {
+  "object": "caph",
+  "claim": "Spins once in about 27 hours; the Sun takes about 25 days; western tip of the W",
+  "verdict": "correct",
+  "correct_value": "Interferometric rotation period 1.12 +/- 0.04 d = 26.9 h (Che et al. 2011); Sun ~25 d at the equator. Caph has the smallest RA of the W stars, so it is the western tip.",
+  "suggested_text": null,
+  "sources": [
+   "https://arxiv.org/abs/1105.0740",
+   "https://arxiv.org/abs/1611.04917"
+  ]
+ },
+ {
+  "object": "ruchbah",
+  "claim": "Distance 99 ly; light left in 1927, the year Lindbergh flew alone across the Atlantic; name from Arabic for 'knee'; white star",
+  "verdict": "correct",
+  "correct_value": "~99.4 ly (parallax 32.8 mas), A5 III-IV; Lindbergh's solo flight 20-21 May 1927; name from Arabic rukbah 'knee'.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delta_Cassiopeiae",
+   "https://en.wikipedia.org/wiki/Spirit_of_St._Louis"
+  ]
+ },
+ {
+  "object": "ruchbah",
+  "claim": "It is thought to be an eclipsing binary, dimming slightly when a companion passes in front of it",
+  "verdict": "imprecise",
+  "correct_value": "A 759-day eclipsing binary was reported from old observations (0.07 mag dips) and it remains listed as a suspected Algol variable, but modern photometry shows no variation larger than 0.01 mag, so the eclipses are unconfirmed.",
+  "suggested_text": "The name comes from the Arabic for “knee”. It has a companion star, and old observations suggested it dims when the companion passes in front, but modern measurements have not confirmed it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Delta_Cassiopeiae"
+  ]
+ },
+ {
+  "object": "mirach",
+  "claim": "Distance 197 ly; red giant; light left in 1829 when Stephenson's Rocket won the Rainhill trials; star-hop to M31",
+  "verdict": "correct",
+  "correct_value": "197 +/- 7 ly (Hipparcos 2007; Gaia-based ~199 ly), M0 III. Rainhill trials October 1829. Mirach -> mu And -> nu And -> M31 is the standard hop.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mirach",
+   "https://en.wikipedia.org/wiki/Rainhill_trials"
+  ]
+ },
+ {
+  "object": "schedar",
+  "claim": "Distance 228 ly; orange giant ~40x the Sun's width; light left in 1798",
+  "verdict": "correct",
+  "correct_value": "~228 ly, K0 IIIa; radius 42-45 R_sun depending on source; 2026-228 = 1798.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Alpha_Cassiopeiae"
+  ]
+ },
+ {
+  "object": "schedar",
+  "claim": "'the year Edward Jenner published the first vaccine' (also earth field)",
+  "verdict": "imprecise",
+  "correct_value": "In 1798 Jenner published 'An Inquiry into the Causes and Effects of the Variolae Vaccinae', his account of cowpox vaccination against smallpox. A vaccine is not published.",
+  "suggested_text": "Its light left in 1798, the year Edward Jenner published his work on the first vaccine, against smallpox.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edward_Jenner"
+  ]
+ },
+ {
+  "object": "almach",
+  "claim": "Distance 350 ly; light left around 1676, when Ole Rømer showed light has a finite speed",
+  "verdict": "imprecise",
+  "correct_value": "350 +/- 30 ly comes from the original 1997 Hipparcos parallax (9.19 mas). The 2007 Hipparcos re-reduction gives 8.30 +/- 1.04 mas, ~390 ly (Wikipedia now ~390 ly). Light left ~1636. Rømer 1676 is correct as history but no longer matches.",
+  "suggested_text": "Its light left around 1636, the year Harvard College was founded.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gamma_Andromedae",
+   "https://en.wikipedia.org/wiki/Harvard_University"
+  ]
+ },
+ {
+  "object": "almach",
+  "claim": "earth field: 'Ole Rømer first measured the speed of light'",
+  "verdict": "imprecise",
+  "correct_value": "Rømer (1676) showed light has a finite speed from Io's eclipses; the first numerical value was computed by Huygens from his data.",
+  "suggested_text": "Ole Rømer first showed that light has a finite speed",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rømer's_determination_of_the_speed_of_light"
+  ]
+ },
+ {
+  "object": "almach",
+  "claim": "Splits into a golden star and a blue one",
+  "verdict": "correct",
+  "correct_value": "Classic gold K3 II primary and blue companion, separation ~10 arcsec.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gamma_Andromedae"
+  ]
+ },
+ {
+  "object": "polaris",
+  "claim": "Distance 433 ly; light left around 1593, while Galileo was teaching mathematics in Padua",
+  "verdict": "imprecise",
+  "correct_value": "433 ly is the Hipparcos 2007 value. Gaia DR3 parallax of Polaris B (a physical companion; Polaris A is too bright for Gaia) gives 446.5 +/- 1.1 ly, the most precise distance. Light left ~1580, when Galileo was still a teenager (he taught at Padua 1592-1610). Drake returned from his circumnavigation in September 1580.",
+  "suggested_text": "~450 light-years. Its light left around 1580, the year Francis Drake returned from sailing around the world.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaris",
+   "https://www.cfa.harvard.edu/news/polaris-north-star",
+   "https://en.wikipedia.org/wiki/Francis_Drake%27s_circumnavigation"
+  ]
+ },
+ {
+  "object": "polaris",
+  "claim": "Sky turns around a point less than a degree from it; sky rotated about a degree during each sequence",
+  "verdict": "correct",
+  "correct_value": "Polaris is ~0.63 deg from the north celestial pole in 2026; 1 deg rotation in ~4 min.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polaris"
+  ]
+ },
+ {
+  "object": "segin",
+  "claim": "Distance ~440 ly; light left around 1586, about when Shakespeare arrived in London",
+  "verdict": "imprecise",
+  "correct_value": "Gaia DR3 parallax 7.00 +/- 0.16 mas -> ~466 ly (Wikipedia infobox 470 +/- 10 ly); older Hipparcos ~410 ly. Light left ~1556. Shakespeare's arrival in London is undated (between 1585 and 1592).",
+  "suggested_text": "~470 light-years. Its light left around 1556, the year of the Shaanxi earthquake in China, the deadliest on record.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Epsilon_Cassiopeiae",
+   "https://en.wikipedia.org/wiki/1556_Shaanxi_earthquake"
+  ]
+ },
+ {
+  "object": "segin",
+  "claim": "Kind 'Blue-white giant'; thousands of times more luminous than the Sun; eastern tip of the W",
+  "verdict": "imprecise",
+  "correct_value": "Luminosity ~2,500-3,000 L_sun is right and it is the eastern tip, but the luminosity class is disputed: B3 V (Wikipedia), B3 IV:p shell (SIMBAD-style), B3 III elsewhere. 'Giant' is not secure.",
+  "suggested_text": "ε Cassiopeiae · Blue-white star",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Epsilon_Cassiopeiae",
+   "https://esky.glyphweb.com/stars/segin.html"
+  ]
+ },
+ {
+  "object": "navi",
+  "claim": "Distance ~550 ly; light left around 1476, when Caxton set up the first printing press in England",
+  "verdict": "correct",
+  "correct_value": "Hipparcos parallax 5.94 +/- 0.12 mas -> 550 +/- 10 ly; 2026-550 = 1476. Caxton set up his press at Westminster in 1476.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gamma_Cassiopeiae",
+   "https://en.wikipedia.org/wiki/William_Caxton"
+  ]
+ },
+ {
+  "object": "navi",
+  "claim": "Named by Gus Grissom after his middle name Ivan spelled backwards, as a navigation star for Apollo",
+  "verdict": "correct",
+  "correct_value": "Grissom (Virgil Ivan) put 'Navi' on Apollo 1 star charts as a joke; after the Apollo 1 fire the names stayed on NASA navigation star lists.",
+  "suggested_text": null,
+  "sources": [
+   "https://www.space.com/35481-three-stars-commemorate-apollo-1.html",
+   "https://stardate.org/podcast/2021-02-17"
+  ]
+ },
+ {
+  "object": "navi",
+  "claim": "Kind 'Shell star'; spins so fast it throws off a disc of gas; brightness changes without warning",
+  "verdict": "imprecise",
+  "correct_value": "γ Cas is B0.5 IVe, the prototype Be star / γ Cas variable (decretion disc, irregular eruptive variability). It had shell episodes in the 1930s, but 'Be star' is the standard classification.",
+  "suggested_text": "γ Cassiopeiae · Be star",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gamma_Cassiopeiae",
+   "https://skyandtelescope.org/astronomy-news/meet-gamma-cassiopeiae-the-classic-eruptive-variable/"
+  ]
+ },
+ {
+  "object": "m52",
+  "claim": "Distance ~5,000 ly; light left around 3000 BC, when the first writing appeared in Mesopotamia",
+  "verdict": "imprecise",
+  "correct_value": "Gaia: Cantat-Gaudin et al. 2020 ~1.65-1.68 kpc (~5,400 ly); Hunt & Reffert 2023-based tables ~5,100 ly; Wikipedia 4,600 ly. Earliest proto-cuneiform (Uruk IV) is ~3300-3200 BC, so 'around 3000 BC' is late.",
+  "suggested_text": "~5,200 light-years. Its light left around 3200 BC, when the first writing appeared in Mesopotamia.",
+  "sources": [
+   "https://arxiv.org/abs/2107.03462",
+   "https://www.go-astronomy.com/star-clusters.php",
+   "https://en.wikipedia.org/wiki/Cuneiform"
+  ]
+ },
+ {
+  "object": "m52",
+  "claim": "A loose family of a few hundred stars",
+  "verdict": "correct",
+  "correct_value": "~200 members in membership studies.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Messier_52"
+  ]
+ },
+ {
+  "object": "ngc663",
+  "claim": "Distance ~6,800 ly; light left around 4800 BC as farming villages spread along the Danube",
+  "verdict": "wrong",
+  "correct_value": "6,800 ly (2.1 kpc) is an old photometric value. Gaia: Hunt & Reffert 2023 2,666 +/- 6 pc (~8,700 ly); Cantat-Gaudin 2020 2,950 pc (~9,600 ly). Light left ~6700 BC.",
+  "suggested_text": "~8,700 light-years. Its light left around 6700 BC, as the first farmers settled in Greece.",
+  "sources": [
+   "https://arxiv.org/abs/2507.14125",
+   "https://en.wikipedia.org/wiki/NGC_663",
+   "https://en.wikipedia.org/wiki/Neolithic_Greece"
+  ]
+ },
+ {
+  "object": "ngc663",
+  "claim": "Larger and richer than M103",
+  "verdict": "correct",
+  "correct_value": "~16 arcmin and several hundred stars vs ~6 arcmin for M103.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/NGC_663",
+   "https://en.wikipedia.org/wiki/Messier_103"
+  ]
+ },
+ {
+  "object": "double",
+  "claim": "Distance ~7,500 ly; light left around 5500 BC while farming was spreading across Europe",
+  "verdict": "correct",
+  "correct_value": "Hunt & Reffert: NGC 869 2,273-2,279 pc, NGC 884 2,286-2,293 pc (~7,450 ly). Linear Pottery farmers spread across central Europe from ~5500 BC.",
+  "suggested_text": null,
+  "sources": [
+   "https://www.aanda.org/articles/aa/full_html/2026/11/aa62926-26/aa62926-26.html",
+   "https://en.wikipedia.org/wiki/Linear_Pottery_culture"
+  ]
+ },
+ {
+  "object": "double",
+  "claim": "Each about 13 million years old; Hipparchus noted them around 130 BC",
+  "verdict": "correct",
+  "correct_value": "Currie et al. 2010: ~14 Myr for both (other studies 8-18 Myr); Hipparchus catalogued the 'cloudy spot' c. 130 BC (NASA APOD).",
+  "suggested_text": null,
+  "sources": [
+   "https://arxiv.org/abs/0911.5514",
+   "https://science.nasa.gov/image-article/apod-2022-november-22-a-double-star-cluster-in-perseus/"
+  ]
+ },
+ {
+  "object": "ngc7789",
+  "claim": "Distance ~7,600 ly; light left around 5600 BC",
+  "verdict": "wrong",
+  "correct_value": "7,600 ly (2.34 kpc) is pre-Gaia. Gaia DR3: Hunt & Reffert 2023 ~1.97 kpc (~6,400 ly); independent Gaia DR3 astrometry 2,082 +/- 142 pc. Light left ~4400 BC.",
+  "suggested_text": "~6,400 light-years. Its light left around 4400 BC.",
+  "sources": [
+   "https://arxiv.org/abs/2601.16265",
+   "https://go-astronomy.com/ngc.php?NGC=7789"
+  ]
+ },
+ {
+  "object": "ngc7789",
+  "claim": "earth field 'the Black Sea basin was flooding'",
+  "verdict": "imprecise",
+  "correct_value": "Refers to the contested Black Sea deluge hypothesis (~5600 BC); not displayed, and no longer matches the Gaia distance.",
+  "suggested_text": "the oldest known gold jewellery was being buried at Varna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Black_Sea_deluge_hypothesis",
+   "https://en.wikipedia.org/wiki/Varna_Necropolis"
+  ]
+ },
+ {
+  "object": "ngc7789",
+  "claim": "Discovered by Caroline Herschel in 1783",
+  "verdict": "correct",
+  "correct_value": "Discovered October/November 1783; William catalogued it as H VI.30.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/NGC_7789",
+   "https://apod.nasa.gov/apod/ap240706.html"
+  ]
+ },
+ {
+  "object": "ngc457",
+  "claim": "Distance ~7,900 ly; light left around 5900 BC",
+  "verdict": "wrong",
+  "correct_value": "7,900 ly (2.43 kpc) is pre-Gaia. Gaia DR3 (Hunt & Reffert 2023): ~9,100 ly (~2.8 kpc). Light left ~7100 BC.",
+  "suggested_text": "~9,100 light-years. Its light left around 7100 BC, when villagers at Jiahu in China brewed the oldest known fermented drink.",
+  "sources": [
+   "https://go-astronomy.com/cluster.php?Cluster=197",
+   "https://en.wikipedia.org/wiki/NGC_457",
+   "https://en.wikipedia.org/wiki/Jiahu"
+  ]
+ },
+ {
+  "object": "ngc457",
+  "claim": "Two bright stars make the eyes; owl or E.T.",
+  "verdict": "correct",
+  "correct_value": "φ Cas and HD 7902 form the 'eyes'; nicknamed Owl / E.T. Cluster.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/NGC_457"
+  ]
+ },
+ {
+  "object": "ngc281",
+  "claim": "Distance ~9,500 ly; light left around 7500 BC while Çatalhöyük was being built; hydrogen pink; star formation",
+  "verdict": "correct",
+  "correct_value": "Maser parallax 2.82 +/- 0.24 kpc (Sato et al. 2008) = ~9,200 ly (a methanol-maser value gives 2.38 kpc); ~9,500 is within errors. Çatalhöyük occupied c. 7500/7100-6400 BC.",
+  "suggested_text": null,
+  "sources": [
+   "https://arxiv.org/abs/0806.4635",
+   "https://en.wikipedia.org/wiki/NGC_281",
+   "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+  ]
+ },
+ {
+  "object": "m103",
+  "claim": "Distance ~10,000 ly; light left around 8000 BC, just after the last Ice Age ended",
+  "verdict": "wrong",
+  "correct_value": "Gaia distances are 2.3-2.5 kpc (~7,500-8,200 ly); go-astronomy (Gaia-era table) 8,240 ly; even the old photometric value is 2.88 kpc (9,400 ly). Light left ~6200 BC. Separately, the Ice Age ended ~9700 BC, 1,700 years before 8000 BC.",
+  "suggested_text": "~8,200 light-years. Its light left around 6200 BC, during a sudden cold snap that chilled the northern world for two centuries.",
+  "sources": [
+   "https://arxiv.org/abs/2211.12843",
+   "https://en.wikipedia.org/wiki/Messier_103",
+   "https://en.wikipedia.org/wiki/8.2-kiloyear_event"
+  ]
+ },
+ {
+  "object": "m103",
+  "claim": "The last entry in Messier's catalogue as he published it in 1781",
+  "verdict": "correct",
+  "correct_value": "Discovered by Méchain in March 1781 and added as the final entry of the catalogue published in 1781 (Connaissance des Temps for 1784); M104-M110 were added in the 20th century.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Messier_103",
+   "https://www.scienceblogs.com/startswithabang/2013/09/16/messier-monday-the-last-original-object-m103"
+  ]
+ },
+ {
+  "object": "m31",
+  "claim": "Distance 2.5 million ly; light left when the first members of Homo were appearing in Africa",
+  "verdict": "correct",
+  "correct_value": "~765 kpc = 2.5 Mly; earliest Homo fossil (Ledi-Geraru) ~2.8 Mya, Homo widespread from ~2.5 Mya.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+   "https://en.wikipedia.org/wiki/Homo"
+  ]
+ },
+ {
+  "object": "m31",
+  "claim": "About 220,000 light-years across",
+  "verdict": "imprecise",
+  "correct_value": "Standard D25 diameter is ~152,000 ly (46.6 kpc). 220,000 ly is the 2005 Keck measurement of a faint extended disk.",
+  "suggested_text": "About 150,000 light-years across, with roughly a trillion stars.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+   "https://keckobservatory.org/andromeda_galaxy_three_times_bigger_in_diameter_than_previously_thought/"
+  ]
+ },
+ {
+  "object": "m31",
+  "claim": "Roughly a trillion stars; heading our way at about 110 km/s",
+  "verdict": "correct",
+  "correct_value": "~1e12 stars; radial velocity relative to the Milky Way -109.3 +/- 4.4 km/s (van der Marel et al. 2012).",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+   "https://doi.org/10.1038/nature11482"
+  ]
+ },
+ {
+  "object": "m31",
+  "claim": "Will merge with the Milky Way in around 4.5 billion years",
+  "verdict": "wrong",
+  "correct_value": "No longer established. Sawala et al. 2025 (Nature Astronomy), using Hubble + Gaia data, find only ~50% chance of a merger within 10 billion years. Older models (2012) had a first collision in ~4 Gyr and full merger ~6 Gyr later.",
+  "suggested_text": "It is heading our way at about 110 km/s. A 2025 study puts the odds that it merges with the Milky Way in the next 10 billion years at about even.",
+  "sources": [
+   "https://esahubble.org/news/heic2508/",
+   "https://arxiv.org/abs/2408.00064"
+  ]
+ },
+ {
+  "object": "m31",
+  "claim": "Its two companion galaxies, M32 and M110, sit right beside it",
+  "verdict": "imprecise",
+  "correct_value": "M31 has dozens of satellite galaxies; M32 and M110 are just the two brightest.",
+  "suggested_text": "Two of its companion galaxies, M32 and M110, sit right beside it.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+  ]
+ },
+ {
+  "object": "m33",
+  "claim": "Distance 2.73 million ly; ~60,000 ly across; ~40 billion stars; naked-eye visible under dark skies",
+  "verdict": "correct",
+  "correct_value": "2.73 +/- 0.07 Mly is a standard value (recent Cepheid/TRGB 2.6-2.9 Mly); D25 diameter ~61,000 ly; ~40 billion stars.",
+  "suggested_text": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triangulum_Galaxy",
+   "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33"
+  ]
+ },
+ {
+  "object": "m33",
+  "claim": "Light left 2.73 Mya, 'when our ancestors were Australopithecus, walking upright across East Africa'",
+  "verdict": "imprecise",
+  "correct_value": "By 2.73 Mya the earliest known Homo (2.8 Mya) and Paranthropus aethiopicus were already in East Africa; Australopithecus afarensis had disappeared (~2.9 Mya), A. africanus lived in southern Africa. Which australopith was our ancestor is unknown.",
+  "suggested_text": "Its light left about 2.73 million years ago, when upright-walking Australopithecus still roamed Africa and the first of our own genus had only just appeared.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Australopithecus",
+   "https://en.wikipedia.org/wiki/LD_350-1"
+  ]
+ }
+]

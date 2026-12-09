@@ -1,0 +1,246 @@
+{
+ "source": "TESS SPOC 2-min light curves and the TESS Input Catalog, s3://stpubdata/tess (STScI)",
+ "stars": [
+  {
+   "hip": 114622,
+   "name": "HR 8832",
+   "tic": 283722336,
+   "claimed_days": 42,
+   "method": "Spectropolarimetry and Zeeman-Doppler imaging with Narval (Folsom et al. 2018, which confirms the 42-d period); also 41.3 \u00b1 2.8 d (Li et al. 2025)",
+   "sectors": [
+    "s0017",
+    "s0024",
+    "s0057",
+    "s0077",
+    "s0084"
+   ],
+   "strongest_periods": [
+    6.8303,
+    5.9689,
+    11.0506,
+    5.0611,
+    8.7632
+   ],
+   "strongest_power": 0.0424,
+   "at_claimed": {
+    "period": 30.0,
+    "power": 0.0025,
+    "power_rank": 4552
+   },
+   "at_half": {
+    "period": 20.5625,
+    "power": 0.0046,
+    "power_rank": 2680
+   },
+   "amplitude_ppm": 146
+  },
+  {
+   "hip": 8362,
+   "name": "HR 511",
+   "tic": 373694425,
+   "claimed_days": 22.32,
+   "method": "Gaussian-process fit to rotationally modulated activity in NEID radial velocities (Gupta et al. 2026, NEID Earth Twin Survey VI, arXiv 2609.32097, submitted); agrees with 22.14 \u00b1 0.55 d from Mount Wilson Ca II H&K (Olspert et al. 2018), 21.7 d from photometry (Gaidos et al. 2000) and 23 d (Baliunas et al. 1996), as quoted there",
+   "sectors": [
+    "s0018",
+    "s0024",
+    "s0025",
+    "s0052",
+    "s0058",
+    "s0085",
+    "s0086"
+   ],
+   "strongest_periods": [
+    5.8935,
+    10.3336,
+    6.9008,
+    13.6985,
+    4.8158
+   ],
+   "strongest_power": 0.0646,
+   "at_claimed": {
+    "period": 22.9363,
+    "power": 0.0028,
+    "power_rank": 4031
+   },
+   "at_half": {
+    "period": 11.0264,
+    "power": 0.0623,
+    "power_rank": 4
+   },
+   "amplitude_ppm": 263
+  },
+  {
+   "hip": 746,
+   "name": "\u03b2 Cas",
+   "tic": 396298498,
+   "claimed_days": 0.89,
+   "method": "Interferometric imaging with CHARA/MIRC (Che et al. 2011, ApJ 732, 68, Table 3): 1.12 (+0.03/\u22120.04) rotations per day, i.e. a period of 0.89 d (21.4 h); inclination 19.9 \u00b1 1.9\u00b0, 92 % of critical rotation",
+   "sectors": [
+    "s0017",
+    "s0018",
+    "s0024",
+    "s0057",
+    "s0058",
+    "s0077",
+    "s0078",
+    "s0084",
+    "s0085"
+   ],
+   "strongest_periods": [
+    0.101,
+    0.1008,
+    0.1013,
+    0.1004,
+    0.1017
+   ],
+   "strongest_power": 0.968,
+   "at_claimed": {
+    "period": 0.8696,
+    "power": 0.0,
+    "power_rank": 30433
+   },
+   "at_half": {
+    "period": 0.4564,
+    "power": 0.0,
+    "power_rank": 40984
+   },
+   "amplitude_ppm": 6934
+  },
+  {
+   "hip": 116584,
+   "name": "\u03bb And",
+   "tic": 176788601,
+   "claimed_days": 54.4,
+   "method": "starspot modulation (photometry ~54 d; 54.4 \u00b1 0.3 d from radial-velocity jitter, 2025 Doppler-imaging study)",
+   "sectors": [
+    "s0017"
+   ],
+   "strongest_periods": [
+    11.7357,
+    6.9995,
+    30.0,
+    9.5018,
+    5.1867
+   ],
+   "strongest_power": 0.6382,
+   "at_claimed": {
+    "period": 30.0,
+    "power": 0.406,
+    "power_rank": 864
+   },
+   "at_half": {
+    "period": 27.9913,
+    "power": 0.3827,
+    "power_rank": 981
+   },
+   "amplitude_ppm": 5030
+  },
+  {
+   "hip": 111169,
+   "name": "\u03b1 Lac",
+   "tic": 468816607,
+   "claimed_days": 0.7085,
+   "method": "TESS photometry (Kawaler 2021, RNAAS 5, 258)",
+   "sectors": [
+    "s0016",
+    "s0017",
+    "s0056",
+    "s0057",
+    "s0076",
+    "s0077",
+    "s0083",
+    "s0084"
+   ],
+   "strongest_periods": [
+    0.7078,
+    0.7657,
+    0.7524,
+    9.4171,
+    5.2906
+   ],
+   "strongest_power": 0.0192,
+   "at_claimed": {
+    "period": 0.7078,
+    "power": 0.0192,
+    "power_rank": 0
+   },
+   "at_half": {
+    "period": 0.3535,
+    "power": 0.0028,
+    "power_rank": 1039
+   },
+   "amplitude_ppm": 75
+  },
+  {
+   "hip": 11569,
+   "name": "\u03b9 Cas",
+   "tic": 279509403,
+   "claimed_days": 1.74,
+   "method": "photometric/magnetic period, assumed to be the rotation period (oblique rotator; Kuschnig et al. 1998 Doppler imaging)",
+   "sectors": [
+    "s0018",
+    "s0019",
+    "s0025",
+    "s0052",
+    "s0058",
+    "s0059",
+    "s0078",
+    "s0079",
+    "s0085",
+    "s0086"
+   ],
+   "strongest_periods": [
+    1.7403,
+    0.8701,
+    1.8218,
+    1.6656,
+    1.9866
+   ],
+   "strongest_power": 0.7644,
+   "at_claimed": {
+    "period": 1.7403,
+    "power": 0.7644,
+    "power_rank": 0
+   },
+   "at_half": {
+    "period": 0.8701,
+    "power": 0.1897,
+    "power_rank": 80
+   },
+   "amplitude_ppm": 10519
+  },
+  {
+   "hip": 2920,
+   "name": "\u03b6 Cas",
+   "tic": 240669906,
+   "claimed_days": 5.370447,
+   "method": "Modulation of UV wind-line profiles in IUE spectra (Neiner et al. 2003), confirmed by the sinusoidal variation of the longitudinal magnetic field with the same period; rotation period \u00b10.000078 d",
+   "sectors": [
+    "s0017",
+    "s0057",
+    "s0058",
+    "s0084",
+    "s0085"
+   ],
+   "strongest_periods": [
+    6.2967,
+    5.3685,
+    0.2729,
+    0.2849,
+    0.2613
+   ],
+   "strongest_power": 0.1845,
+   "at_claimed": {
+    "period": 5.3685,
+    "power": 0.1158,
+    "power_rank": 85
+   },
+   "at_half": {
+    "period": 2.6477,
+    "power": 0.0038,
+    "power_rank": 7807
+   },
+   "amplitude_ppm": 1200
+  }
+ ]
+}
